@@ -19,6 +19,7 @@ open Set TopologicalSpace Ordinal
 /-- **S000095** — Concentric circles: `X = C₁ ∪ C₂` (the circles of radii `1` and `2`) where
 every point of `C₂` is isolated, and a basic neighborhood of an arc on `C₁` is the arc
 together with the radial projection onto `C₂` of all its points except the midpoint. -/
+@[pibase topology S000095]
 structure ConcentricCircles where
   /-- a point of `C₁ ∪ C₂ ⊆ ℝ²` -/
   val : ℝ × ℝ
@@ -38,6 +39,7 @@ instance : TopologicalSpace ConcentricCircles :=
 `Option (OnePoint ℕ × ℕ)`, `none = ∞'`), where the points `(n,m)` with `n ∈ ω` are isolated,
 the points `(∞,m)` have neighborhoods cofinite in their column, and `∞'` has the
 neighborhoods `{∞'} ∪ ⋃_{m ≥ M} ({(∞,m)} ∪ {(n,m) : n ≥ f(m)})`. -/
+@[pibase topology S000156]
 structure ArensSpace where
   /-- a point of `((ω+1) × ω) ⊕ {∞'}` -/
   val : Option (OnePoint ℕ × ℕ)
@@ -54,6 +56,7 @@ instance : TopologicalSpace ArensSpace :=
 /-- **S000207** — Cohen's modification of `ω₁ × (ω₁+1)`: the product `ω₁ × (ω₁+1)` modified
 by declaring the points of `ω₁ × ω₁` isolated; the point `⟨α, ω₁⟩` with `α > 0` has the local
 base `(β, α] × (γ, ω₁]`, and `⟨0, ω₁⟩` has the local base `{0} × (γ, ω₁]`. -/
+@[pibase topology S000207]
 structure CohenModification where
   /-- a point of `ω₁ × (ω₁ + 1)` -/
   val : OrdinalOmega1 × OrdinalOmega1Plus1

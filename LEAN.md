@@ -1,0 +1,79 @@
+# Lean formalization
+
+The `PiBase/` directory contains a [Lean 4](https://lean-lang.org) / [Mathlib](https://github.com/leanprover-community/mathlib4)
+formalization of the π-Base data.
+
+```sh
+lake exe cache get   # download prebuilt Mathlib
+lake build
+```
+
+## Layout
+
+- `PiBase/Spaces/<SpaceName>.lean`: one file per space.
+- `PiBase/Theorems/<TheoremName>.lean`: one file per theorem.
+- `PiBase/Properties.lean`: links π-Base properties to existing Mathlib predicates.
+- `PiBase/Constructors.lean`: topologies shared by several spaces (particular point, Fort, …).
+- `PiBase/Unformalized.lean`: notes on why some entries are not formalized (yet).
+- `PiBase/Meta.lean`: the `pibase_link` and `pibase_unformalized` commands.
+- `scripts/PiBaseCli.lean`: the `lake exe pibase` tool.
+
+## Linking Lean declarations to π-Base entries
+
+The **Lean side is the source of truth**. A declaration is linked to a π-Base entry with
+Mathlib's cross-reference attribute:
+
+```lean
+/-- Sorgenfrey line: `ℝ` with basis the half-open intervals `[a, b)`. -/
+@[pibase topology S000043]
+def SorgenfreyLine := ...
+```
+
+The attribute also adds a link to the website to the declaration's docstring, so it shows up in
+hovers and in the API docs. Mathlib itself uses the same attribute (e.g. `BaireSpace` is tagged
+with `P000064`), and those tags are picked up too. To link an existing Mathlib declaration
+without changing Mathlib, use `pibase_link P000003 T2Space` (see `PiBase/Properties.lean`).
+Upstream the attribute to Mathlib when possible.
+
+What a linked declaration should be:
+
+| entry | Lean declaration |
+|---|---|
+| space `Sxxxxxx` | a type with a `TopologicalSpace` instance |
+| property `Pxxxxxx` | a predicate `(X : Type*) → [TopologicalSpace X] → Prop`, usually a class |
+| theorem `Txxxxxx` | a theorem stating the implication for all topological spaces |
+
+`lake exe pibase export` writes all links to `lean-links.json`:
+
+```json
+{
+  "spaces": {
+    "S000043": [{"module":"PiBase.Spaces.SorgenfreyLine","name":"PiBase.SorgenfreyLine"}],
+    ...
+  },
+  "properties": {...},
+  "theorems": {...}
+}
+```
+
+The website can turn `name`/`module` into links to the API docs or to the source. The commands
+fail if a link points to a nonexistent π-Base entry, if a declaration has the wrong shape (e.g. a
+"space" that is not a type), or if an entry is both linked and marked as unformalized.
+`lake exe pibase check` (run in CI) also fails if `lean-links.json` is out of date.
+
+### Why not add `lean:` fields to the Markdown front matter?
+
+- The pi-base compiler (`pi-base/web`, `packages/compile/src/validations.ts`) rejects unknown
+  front-matter keys, so new fields would break the website build until the compiler is updated.
+- Names in front matter go stale silently when Lean declarations are renamed or moved. An
+  attribute on the declaration moves with it, and the Lean build checks it.
+- Mathlib declarations can carry the link in Mathlib itself.
+
+Once the website supports Lean links, the compiler can read `lean-links.json` (or a script can
+copy its contents into the front matter, if that's preferred).
+
+## What is not formalized yet
+
+`lake exe pibase unformalized` regenerates [`UNFORMALIZED.md`](UNFORMALIZED.md), which lists every
+space, property and theorem without a linked Lean declaration, together with the notes from
+`PiBase/Unformalized.lean`.

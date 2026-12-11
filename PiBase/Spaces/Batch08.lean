@@ -27,12 +27,14 @@ noncomputable def cantorNonEndpoints : Set ℝ := cantorSet \ cantorEndpoints
 the union over `a ∈ [0,1]` of the segments `L(a)` from `(a,0)` to `p`, keeping the points
 with rational height over Cantor endpoints (`A`) and the points with irrational height over
 Cantor non-endpoints (`B`), as a subspace of `ℝ²`. -/
+@[pibase topology S000125]
 abbrev KnasterKuratowski :=
-  {p : ℝ × ℝ | ∃ (c t : ℝ), 0 ≤ t ∧ t ≤ 1 ∧ p = (c + t * (1 / 2 - c), t / 2) ∧
+  {p : ℝ × ℝ // ∃ (c t : ℝ), 0 ≤ t ∧ t ≤ 1 ∧ p = (c + t * (1 / 2 - c), t / 2) ∧
     ((c ∈ cantorEndpoints ∧ IsRatReal p.2) ∨ (c ∈ cantorNonEndpoints ∧ Irrational p.2))}
 
 /-- **S000126** — Punctured Knaster–Kuratowski fan (Cantor's teepee): the Knaster–Kuratowski
 fan (S000125) with the apex `(1/2, 1/2)` removed, with the subspace topology. -/
+@[pibase topology S000126]
 abbrev PuncturedKnasterKuratowski := {p : KnasterKuratowski // p.val ≠ (1 / 2, 1 / 2)}
 
 end PiBase

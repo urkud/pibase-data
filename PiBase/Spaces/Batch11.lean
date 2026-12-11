@@ -35,6 +35,7 @@ def radialIntervalSetoid : Setoid (Σ _ : ℝ, ℝ) where
 /-- **S000135** — Radial interval topology on `ℝ²`: homeomorphic to the quotient of the
 disjoint union of continuum-many copies of `ℝ` (S000025) with the points `0` of all copies
 identified to a single point. -/
+@[pibase topology S000135]
 abbrev RadialInterval := Quotient radialIntervalSetoid
 
 /-- The underlying ordered set of the two-sided long line: a reversed copy of the long ray
@@ -81,6 +82,7 @@ def twoSidedLongLineSetoid : Setoid TwoSidedLongOrder where
 /-- **S000149** — Two-sided long line: the long ray (S000038) together with a mirror copy
 extending in the opposite direction, obtained as the quotient of `L* ++ L` (a reversed long
 ray followed by a long ray) identifying `max(L*)` with `min(L)`. -/
+@[pibase topology S000149]
 abbrev TwoSidedLongLine := Quotient twoSidedLongLineSetoid
 
 end PiBase

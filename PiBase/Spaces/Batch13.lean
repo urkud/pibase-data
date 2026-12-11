@@ -23,6 +23,7 @@ def arensS (v : ℝ × ℝ) : Prop :=
 /-- **S000072** — Arens square: `X = S ∪ {⟨0,0⟩, ⟨1,0⟩} ∪ {⟨1/2, r√2⟩ : r ∈ (0, 1/√2)_ℚ}`,
 where the points of `S` have their Euclidean (subspace) neighborhoods and the three kinds of
 special points have the local bases `U_n` described in the pi-base entry. -/
+@[pibase topology S000072]
 structure ArensSquare where
   /-- a point of `X ⊆ ℝ²` -/
   val : ℝ × ℝ

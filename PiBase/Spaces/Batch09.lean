@@ -29,6 +29,7 @@ instance : TopologicalSpace BoxProductOmegaPlus :=
 
 /-- **S000138** — Rudin's Dowker space: the subspace of the box product `∏ₙ (ω_{n+1}+1)`
 consisting of the functions `f` such that, for some `i`, `ω < cf(f(n)) < ω_i` for all `n`. -/
+@[pibase topology S000138]
 abbrev RudinDowker :=
   {f : BoxProductOmegaPlus // ∃ i : ℕ, ∀ n,
     Cardinal.aleph0 < (f.val n).val.cof ∧ (f.val n).val.cof < Cardinal.aleph i}
@@ -36,6 +37,7 @@ abbrev RudinDowker :=
 /-- **S000208** — Hewitt realcompactification of Rudin's Dowker space: the subspace of the
 box product `∏ₙ (ω_{n+1}+1)` consisting of the functions `f` such that `ω < cf(f(n))` for
 all `n`. -/
+@[pibase topology S000208]
 abbrev HewittRealcompactDowker :=
   {f : BoxProductOmegaPlus // ∀ n, Cardinal.aleph0 < (f.val n).val.cof}
 
@@ -49,6 +51,7 @@ instance : TopologicalSpace MHOrder := Preorder.topology MHOrder
 `(A × ω) ⊕ {a, -a}`), where `A = ω + 1 + ω*` and the ideal points `a`, `-a` have the
 neighborhoods `M_n^+(a) = {a} ∪ {(i,j) : i < ω, j > n}` and
 `M_n^-(-a) = {-a} ∪ {(i,j) : i > ω, j > n}`. -/
+@[pibase topology S000098]
 structure MinimalHausdorff where
   /-- a point of `(A × ω) ⊕ {a, -a}` -/
   val : (MHOrder × ℕ) ⊕ Bool

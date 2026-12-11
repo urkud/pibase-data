@@ -20,6 +20,7 @@ open Set TopologicalSpace
 with `none = -1`, `inl false = 0_a`, `inl true = 0_b`, `inr k = 1/(k+1)`) with the Alexandrov
 topology: `-1` is below everything, `0_a` and `0_b` are incomparable and below every `1/n`,
 and the `1/n` have their usual order. The open sets are the upper sets. -/
+@[pibase topology S000152]
 structure PosetMinusOne where
   /-- a point of `{-1, 0_a, 0_b} ∪ {1/n}` -/
   val : Option (Bool ⊕ ℕ)
@@ -34,6 +35,7 @@ instance : TopologicalSpace PosetMinusOne :=
 `B = {(i,0)}`, every point of `A` is open, the point `(i,0)` (`i > 0`) has the local basis
 `U_n(i) = {(i,k) : k = 0 or k ≥ n}`, and `(0,0)` has the local basis
 `V_n = {(i,k) : i = k = 0 or i, k ≥ n}`. -/
+@[pibase topology S000071]
 structure IrregularLattice where
   /-- a point of `ℕ²` -/
   val : ℕ × ℕ

@@ -10,4 +10,11 @@ rev = "a34390aebd667cc115cbcbf722db8d5fc51c866e"
 
 [[lean_lib]]
 name = "PiBase"
-globs = ["PiBase.+"]
+globs = ["PiBase", "PiBase.+"]
+
+# `lake exe pibase (export | check | unformalized)`, see `scripts/PiBaseCli.lean`.
+[[lean_exe]]
+name = "pibase"
+srcDir = "scripts"
+root = "PiBaseCli"
+supportInterpreter = true

@@ -37,6 +37,7 @@ def integerBroomSetoid : Setoid (RightRayNat × OnePoint ℕ) where
 /-- **S000118** — Integer broom: the quotient of the product of S000200 (right ray topology
 on `ω`) and S000020 (the convergent sequence `ω + 1`) identifying all points whose first
 component is `0`. -/
+@[pibase topology S000118]
 abbrev IntegerBroom := Quotient integerBroomSetoid
 
 /-- The equivalence relation on `ℝ` identifying all integers to a single point. -/
@@ -55,6 +56,7 @@ def bouquetSetoid : Setoid ℝ where
 
 /-- **S000139** — Countable bouquet of circles: the quotient `ℝ / ℤ` of `ℝ` (with its
 Euclidean topology) obtained by identifying all the integers to a single point. -/
+@[pibase topology S000139]
 abbrev CountableBouquetCircles := Quotient bouquetSetoid
 
 /-- The minimum point `↑(0,0)` of the closed long ray (S000039). -/
@@ -92,6 +94,7 @@ def longCircleSetoid : Setoid ClosedLongRay where
 
 /-- **S000196** — Long circle: the quotient of the closed long ray (S000039) identifying its
 initial and final points. -/
+@[pibase topology S000196]
 abbrev LongCircle := Quotient longCircleSetoid
 
 end PiBase

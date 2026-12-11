@@ -25,7 +25,7 @@ public import PiBase.Spaces.Quotients
 # pi-base spaces — master import
 
 This module imports every file defining the topological spaces catalogued in the
-`spaces/*/README.md` directory of the pi-base database. See `spaces/UNFORMALIZED.md`
+`spaces/*/README.md` directory of the pi-base database. See `UNFORMALIZED.md` and `PiBase/Unformalized.lean`
 for the handful of spaces that are not (yet) formalized and the reasons why.
 -/
 

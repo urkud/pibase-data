@@ -22,6 +22,7 @@ open scoped Classical
 where `S` has its Euclidean subspace topology and the two extra points have the local bases
 `U_n(0,0) = {(0,0)} ∪ {(x,y) : x < 1/2, y < 1/n}` and
 `U_n(1,0) = {(1,0)} ∪ {(x,y) : 1/2 < x, y < 1/n}`. -/
+@[pibase topology S000073]
 structure SimplifiedArensSquare where
   /-- a point of `S ∪ {(0,0), (1,0)}` -/
   val : ℝ × ℝ
@@ -42,6 +43,7 @@ instance : TopologicalSpace SimplifiedArensSquare :=
 `(x,y)` (`x ≠ y`) has the vertical-segment neighborhoods `{x} × (y-ε, y+ε)`, and a diagonal
 point `(x,x)` has neighborhoods `S × (x-ε, x+ε)` with `S` a cofinite subset of `[0,1]`
 containing `x`. -/
+@[pibase topology S000099]
 structure AlexandroffSquare where
   /-- a point of `[0,1]²` -/
   val : ℝ × ℝ
@@ -61,6 +63,7 @@ noncomputable def bingPoint (r : ℝ) : Set ℝ → Bool := fun lam => if r ∈ 
 /-- **S000136** — Bing's Example G: `X = 2^(2^ℝ)` (modeled by `Set ℝ → Bool`) where the
 points of `M = {x_r : r ∈ ℝ}` have their usual product neighborhoods and all points of
 `X ∖ M` are isolated. -/
+@[pibase topology S000136]
 structure BingExampleG where
   /-- a point of `2^(2^ℝ) = (Set ℝ → Bool)` -/
   val : Set ℝ → Bool
@@ -72,6 +75,7 @@ instance : TopologicalSpace BingExampleG :=
 
 /-- **S000137** — Michael's subspace of Bing's Example G: the subspace `Y = M ∪ F` of
 S000136, where `F = {x : x(λ) = 1 for only finitely many λ}`. -/
+@[pibase topology S000137]
 abbrev MichaelBingSubspace :=
   {x : BingExampleG // (∃ r : ℝ, x.val = bingPoint r) ∨ {lam | x.val lam = true}.Finite}
 
@@ -79,6 +83,7 @@ abbrev MichaelBingSubspace :=
 compactification of the sequential fan (S000097), the space `X = (Y × ω) ∪ {∞}` (modeled by
 `Option (Y × ℕ)`, `none = ∞`), where `Y × ω` is open with the product topology and the basic
 neighborhoods of `∞` are `(Y × {m ≥ n}) ∪ {∞}`. -/
+@[pibase topology S000186]
 structure ConvergingNonHausdorff where
   /-- a point of `(Y × ω) ⊕ {∞}`, with `Y =` S000097 -/
   val : Option (OnePointSequentialFan × ℕ)
@@ -93,6 +98,7 @@ instance : TopologicalSpace ConvergingNonHausdorff :=
 /-- **S000223** — Ellentuck topology on `[ω]^ω` (the infinite subsets of `ω`): the topology
 with basis the sets `[s, A] = {B : s ⊆ B ⊆ s ∪ A and max(s) < min(B ∖ s)}` for `s ⊆ ω`
 finite and `A ⊆ ω` infinite. -/
+@[pibase topology S000223]
 structure Ellentuck where
   /-- an infinite subset of `ω` -/
   val : Set ℕ
