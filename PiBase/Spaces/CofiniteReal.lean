@@ -15,10 +15,6 @@ open Set TopologicalSpace
 
 /-- **S000016** — Cofinite topology on `ℝ`. -/
 @[pibase topology S000016]
-structure CofiniteReal where
-  /-- the underlying real number -/
-  val : ℝ
-
-instance : TopologicalSpace CofiniteReal := cofiniteTopology CofiniteReal
+abbrev CofiniteReal := WithTopology ℝ (cofiniteTopology ℝ)
 
 end PiBase

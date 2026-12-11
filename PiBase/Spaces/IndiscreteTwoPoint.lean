@@ -14,10 +14,6 @@ open Set TopologicalSpace
 
 /-- **S000004** — Indiscrete topology on `{0,1}`. -/
 @[pibase topology S000004]
-structure IndiscreteTwoPoint where
-  /-- the underlying point of `Fin 2` -/
-  val : Fin 2
-
-instance : TopologicalSpace IndiscreteTwoPoint := ⊤
+abbrev IndiscreteTwoPoint := WithTopology (Fin 2) ⊤
 
 end PiBase

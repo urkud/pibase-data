@@ -19,15 +19,11 @@ compactification of the sequential fan (S000097), the space `X = (Y × ω) ∪ {
 `Option (Y × ℕ)`, `none = ∞`), where `Y × ω` is open with the product topology and the basic
 neighborhoods of `∞` are `(Y × {m ≥ n}) ∪ {∞}`. -/
 @[pibase topology S000186]
-structure ConvergingNonHausdorff where
-  /-- a point of `(Y × ω) ⊕ {∞}`, with `Y =` S000097 -/
-  val : Option (OnePointSequentialFan × ℕ)
-
-instance : TopologicalSpace ConvergingNonHausdorff :=
+abbrev ConvergingNonHausdorff := WithTopology (Option (OnePointSequentialFan × ℕ)) <|
   generateFrom
     ({S | ∃ V : Set (OnePointSequentialFan × ℕ), IsOpen V ∧
-        S = {x : ConvergingNonHausdorff | ∃ p ∈ V, x.val = some p}} ∪
-      {S | ∃ n : ℕ, S = {x : ConvergingNonHausdorff | x.val = none ∨
-        ∃ (y : OnePointSequentialFan) (m : ℕ), n ≤ m ∧ x.val = some (y, m)}})
+        S = {x : (Option (OnePointSequentialFan × ℕ)) | ∃ p ∈ V, x = some p}} ∪
+      {S | ∃ n : ℕ, S = {x : (Option (OnePointSequentialFan × ℕ)) | x = none ∨
+        ∃ (y : OnePointSequentialFan) (m : ℕ), n ≤ m ∧ x = some (y, m)}})
 
 end PiBase

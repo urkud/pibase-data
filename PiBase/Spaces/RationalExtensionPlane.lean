@@ -20,14 +20,10 @@ def IsRatPt (p : ℝ × ℝ) : Prop := IsRatReal p.1 ∧ IsRatReal p.2
 declaring each point of `ℚ²` open, together with all sets `{x} ∪ (ℚ² ∩ U)` for `x ∈ U`
 Euclidean open. -/
 @[pibase topology S000064]
-structure RationalExtensionPlane where
-  /-- a point of `ℝ²` -/
-  val : ℝ × ℝ
-
-instance : TopologicalSpace RationalExtensionPlane :=
+abbrev RationalExtensionPlane := WithTopology (ℝ × ℝ) <|
   generateFrom
-    ({S | ∃ p : ℝ × ℝ, IsRatPt p ∧ S = {x : RationalExtensionPlane | x.val = p}} ∪
+    ({S | ∃ p : ℝ × ℝ, IsRatPt p ∧ S = {x : (ℝ × ℝ) | x = p}} ∪
       {S | ∃ (x : ℝ × ℝ) (V : Set (ℝ × ℝ)), IsOpen V ∧ x ∈ V ∧
-        S = {y : RationalExtensionPlane | y.val = x ∨ (y.val ∈ V ∧ IsRatPt y.val)}})
+        S = {y : (ℝ × ℝ) | y = x ∨ (y ∈ V ∧ IsRatPt y)}})
 
 end PiBase

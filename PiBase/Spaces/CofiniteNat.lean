@@ -15,10 +15,6 @@ open Set TopologicalSpace
 
 /-- **S000015** — Cofinite topology on `ω`. -/
 @[pibase topology S000015]
-structure CofiniteNat where
-  /-- the underlying natural number -/
-  val : ℕ
-
-instance : TopologicalSpace CofiniteNat := cofiniteTopology CofiniteNat
+abbrev CofiniteNat := WithTopology ℕ (cofiniteTopology ℕ)
 
 end PiBase

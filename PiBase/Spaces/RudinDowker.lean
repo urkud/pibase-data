@@ -18,6 +18,6 @@ consisting of the functions `f` such that, for some `i`, `ω < cf(f(n)) < ω_i` 
 @[pibase topology S000138]
 abbrev RudinDowker :=
   {f : BoxProductOmegaPlus // ∃ i : ℕ, ∀ n,
-    Cardinal.aleph0 < (f.val n).val.cof ∧ (f.val n).val.cof < Cardinal.aleph i}
+    Cardinal.aleph0 < (f.ofTopology n).val.cof ∧ (f.ofTopology n).val.cof < Cardinal.aleph i}
 
 end PiBase

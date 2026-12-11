@@ -14,10 +14,6 @@ open Set TopologicalSpace
 
 /-- **S000193** — Indiscrete topology on `ω`. -/
 @[pibase topology S000193]
-structure IndiscreteNat where
-  /-- the underlying natural number -/
-  val : ℕ
-
-instance : TopologicalSpace IndiscreteNat := ⊤
+abbrev IndiscreteNat := WithTopology ℕ ⊤
 
 end PiBase

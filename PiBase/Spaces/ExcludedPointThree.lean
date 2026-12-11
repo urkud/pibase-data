@@ -15,10 +15,6 @@ open Set TopologicalSpace
 
 /-- **S000011** — Excluded point topology on a three-point set (`p = 0`). -/
 @[pibase topology S000011]
-structure ExcludedPointThree where
-  /-- the underlying point of `Fin 3` -/
-  val : Fin 3
-
-instance : TopologicalSpace ExcludedPointThree := excludedPointTopology (⟨0⟩ : ExcludedPointThree)
+abbrev ExcludedPointThree := WithTopology (Fin 3) (excludedPointTopology (0 : Fin 3))
 
 end PiBase

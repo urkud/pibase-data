@@ -17,16 +17,12 @@ open Set TopologicalSpace
 `U_n(i) = {(i,k) : k = 0 or k ≥ n}`, and `(0,0)` has the local basis
 `V_n = {(i,k) : i = k = 0 or i, k ≥ n}`. -/
 @[pibase topology S000071]
-structure IrregularLattice where
-  /-- a point of `ℕ²` -/
-  val : ℕ × ℕ
-
-instance : TopologicalSpace IrregularLattice :=
+abbrev IrregularLattice := WithTopology (ℕ × ℕ) <|
   generateFrom
-    ({S | ∃ p : ℕ × ℕ, 0 < p.1 ∧ S = {x : IrregularLattice | x.val = p}} ∪
+    ({S | ∃ p : ℕ × ℕ, 0 < p.1 ∧ S = {x : (ℕ × ℕ) | x = p}} ∪
       {S | ∃ i n : ℕ, 0 < i ∧
-        S = {x : IrregularLattice | x.val.1 = i ∧ (x.val.2 = 0 ∨ n ≤ x.val.2)}} ∪
-      {S | ∃ n : ℕ, S = {x : IrregularLattice |
-        (x.val.1 = 0 ∧ x.val.2 = 0) ∨ (n ≤ x.val.1 ∧ n ≤ x.val.2)}})
+        S = {x : (ℕ × ℕ) | x.1 = i ∧ (x.2 = 0 ∨ n ≤ x.2)}} ∪
+      {S | ∃ n : ℕ, S = {x : (ℕ × ℕ) |
+        (x.1 = 0 ∧ x.2 = 0) ∨ (n ≤ x.1 ∧ n ≤ x.2)}})
 
 end PiBase

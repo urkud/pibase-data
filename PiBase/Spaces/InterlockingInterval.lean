@@ -12,20 +12,15 @@ namespace PiBase
 
 open Set TopologicalSpace
 
+/-- The underlying set of `InterlockingInterval`. -/
+abbrev InterlockingInterval.Carrier := {x : ℝ // 0 < x ∧ ∀ k : ℤ, (k : ℝ) ≠ x}
+
 /-- **S000046** — Interlocking interval topology on `(0,∞) ∖ ℤ`:
 the topology with subbasis `S_n = (0, 1/n) ∪ (n, n+1)` for `n ≥ 1`. -/
 @[pibase topology S000046]
-structure InterlockingInterval where
-  /-- a positive non-integer real number -/
-  val : ℝ
-  /-- proof the value is positive -/
-  pos : 0 < val
-  /-- proof the value is not an integer -/
-  not_int : ∀ k : ℤ, (k : ℝ) ≠ val
-
-instance : TopologicalSpace InterlockingInterval :=
+abbrev InterlockingInterval := WithTopology InterlockingInterval.Carrier <|
   generateFrom
-    {S | ∃ n : ℕ, 1 ≤ n ∧ S = {x : InterlockingInterval |
+    {S | ∃ n : ℕ, 1 ≤ n ∧ S = {x : InterlockingInterval.Carrier |
       (x.val < 1 / (n : ℝ)) ∨ ((n : ℝ) < x.val ∧ x.val < n + 1)}}
 
 end PiBase

@@ -15,11 +15,7 @@ open Set TopologicalSpace
 /-- **S000050** — `ℚ` extended by a focal point `∞` (modeled by `none : Option ℚ`):
 `ℚ` is open with its usual topology and the only neighborhood of `∞` is the whole space. -/
 @[pibase topology S000050]
-structure RationalFocalPoint where
-  /-- a point of `Option ℚ` (`none` is the focal point `∞`) -/
-  val : Option ℚ
-
-instance : TopologicalSpace RationalFocalPoint :=
-  generateFrom {S | ∃ V : Set ℚ, IsOpen V ∧ S = {x : RationalFocalPoint | ∃ q ∈ V, x.val = some q}}
+abbrev RationalFocalPoint := WithTopology (Option ℚ) <|
+  generateFrom {S | ∃ V : Set ℚ, IsOpen V ∧ S = {x : (Option ℚ) | ∃ q ∈ V, x = some q}}
 
 end PiBase

@@ -16,14 +16,10 @@ open Set TopologicalSpace Ordinal
 (modeled by `Option ℝ`, `none = ∞`): `ℝ` is open with its Euclidean topology, and
 neighborhoods of `∞` are `U ∪ {∞}` with `U` co-countable and Euclidean open. -/
 @[pibase topology S000140]
-structure RealCocountablePoint where
-  /-- a point of `Option ℝ` (`none = ∞`) -/
-  val : Option ℝ
-
-instance : TopologicalSpace RealCocountablePoint :=
+abbrev RealCocountablePoint := WithTopology (Option ℝ) <|
   generateFrom
-    ({S | ∃ V : Set ℝ, IsOpen V ∧ S = {x : RealCocountablePoint | ∃ r ∈ V, x.val = some r}} ∪
+    ({S | ∃ V : Set ℝ, IsOpen V ∧ S = {x : (Option ℝ) | ∃ r ∈ V, x = some r}} ∪
       {S | ∃ V : Set ℝ, IsOpen V ∧ Vᶜ.Countable ∧
-        S = {x : RealCocountablePoint | x.val = none ∨ ∃ r ∈ V, x.val = some r}})
+        S = {x : (Option ℝ) | x = none ∨ ∃ r ∈ V, x = some r}})
 
 end PiBase

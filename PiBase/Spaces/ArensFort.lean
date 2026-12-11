@@ -16,14 +16,10 @@ open Set TopologicalSpace
 and a set containing `(0,0)` is open iff it contains all but finitely many points in
 all but finitely many columns. -/
 @[pibase topology S000023]
-structure ArensFort where
-  /-- the underlying pair of natural numbers -/
-  val : ℕ × ℕ
-
-instance : TopologicalSpace ArensFort :=
+abbrev ArensFort := WithTopology (ℕ × ℕ) <|
   generateFrom
-    ({S | ∃ p : ℕ × ℕ, p ≠ (0, 0) ∧ S = {x : ArensFort | x.val = p}} ∪
+    ({S | ∃ p : ℕ × ℕ, p ≠ (0, 0) ∧ S = {x : (ℕ × ℕ) | x = p}} ∪
       {S | ∃ (F : Finset ℕ) (g : ℕ → Finset ℕ),
-        S = {x : ArensFort | x.val = (0, 0) ∨ (x.val.1 ∉ F ∧ x.val.2 ∉ g x.val.1)}})
+        S = {x : (ℕ × ℕ) | x = (0, 0) ∨ (x.1 ∉ F ∧ x.2 ∉ g x.1)}})
 
 end PiBase

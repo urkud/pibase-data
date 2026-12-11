@@ -14,12 +14,8 @@ open Set TopologicalSpace
 
 /-- **S000107** — Countable box product of reals: `ℝ^ω` with the box topology. -/
 @[pibase topology S000107]
-structure BoxProductReals where
-  /-- a sequence of real numbers -/
-  val : ℕ → ℝ
-
-instance : TopologicalSpace BoxProductReals :=
+abbrev BoxProductReals := WithTopology (ℕ → ℝ) <|
   generateFrom
-    {S | ∃ U : ℕ → Set ℝ, (∀ i, IsOpen (U i)) ∧ S = {f : BoxProductReals | ∀ i, f.val i ∈ U i}}
+    {S | ∃ U : ℕ → Set ℝ, (∀ i, IsOpen (U i)) ∧ S = {f : (ℕ → ℝ) | ∀ i, f i ∈ U i}}
 
 end PiBase

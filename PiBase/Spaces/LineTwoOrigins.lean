@@ -15,14 +15,10 @@ open Set TopologicalSpace Ordinal
 /-- **S000083** — Line with two origins: `ℝ` with the origin `0` replaced by two points
 `0₁, 0₂` (modeled by `ℝ ⊕ Unit`, with `inl 0 = 0₁` and `inr () = 0₂`). -/
 @[pibase topology S000083]
-structure LineTwoOrigins where
-  /-- a point of `ℝ ⊕ {0₂}` -/
-  val : ℝ ⊕ Unit
-
-instance : TopologicalSpace LineTwoOrigins :=
+abbrev LineTwoOrigins := WithTopology (ℝ ⊕ Unit) <|
   generateFrom
-    ({S | ∃ V : Set ℝ, IsOpen V ∧ S = {x : LineTwoOrigins | ∃ r ∈ V, x.val = Sum.inl r}} ∪
+    ({S | ∃ V : Set ℝ, IsOpen V ∧ S = {x : (ℝ ⊕ Unit) | ∃ r ∈ V, x = Sum.inl r}} ∪
       {S | ∃ V : Set ℝ, IsOpen V ∧ (0 : ℝ) ∈ V ∧
-        S = {x : LineTwoOrigins | (∃ r ∈ V, r ≠ 0 ∧ x.val = Sum.inl r) ∨ x.val = Sum.inr ()}})
+        S = {x : (ℝ ⊕ Unit) | (∃ r ∈ V, r ≠ 0 ∧ x = Sum.inl r) ∨ x = Sum.inr ()}})
 
 end PiBase

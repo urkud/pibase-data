@@ -16,12 +16,8 @@ open Set TopologicalSpace
 a nonempty set is open iff it contains `p` and has finite complement. The generic point `p`
 is modeled by `none : Option ℕ`. This is homeomorphic to `Spec ℤ`. -/
 @[pibase topology S000048]
-structure GenericPointCofinite where
-  /-- a point of `Option ℕ` (`none` is the generic point) -/
-  val : Option ℕ
-
-instance : TopologicalSpace GenericPointCofinite :=
+abbrev GenericPointCofinite := WithTopology (Option ℕ) <|
   generateFrom
-    {S | (∃ x ∈ S, x.val = none) ∧ Sᶜ.Finite}
+    {S | none ∈ S ∧ Sᶜ.Finite}
 
 end PiBase

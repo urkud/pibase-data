@@ -14,10 +14,6 @@ open Set TopologicalSpace
 
 /-- **S000194** — Indiscrete topology on `ℝ`. -/
 @[pibase topology S000194]
-structure IndiscreteReal where
-  /-- the underlying real number -/
-  val : ℝ
-
-instance : TopologicalSpace IndiscreteReal := ⊤
+abbrev IndiscreteReal := WithTopology ℝ ⊤
 
 end PiBase

@@ -15,10 +15,6 @@ open Set TopologicalSpace
 
 /-- **S000007** — Particular point topology on a three-point set (`p = 0`). -/
 @[pibase topology S000007]
-structure ParticularPointThree where
-  /-- the underlying point of `Fin 3` -/
-  val : Fin 3
-
-instance : TopologicalSpace ParticularPointThree := particularPointTopology (⟨0⟩ : ParticularPointThree)
+abbrev ParticularPointThree := WithTopology (Fin 3) (particularPointTopology (0 : Fin 3))
 
 end PiBase

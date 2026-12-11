@@ -21,16 +21,12 @@ topology by declaring the dyadic rationals `A` and the non-dyadic rationals `B` 
 with the sets `{c} ∪ ((c-δ, c+δ) ∖ C)` for `c` irrational and `δ > 0` (here `C` is the set of
 irrationals). -/
 @[pibase topology S000130]
-structure TangoraSpace where
-  /-- the underlying real number -/
-  val : ℝ
-
-instance : TopologicalSpace TangoraSpace :=
+abbrev TangoraSpace := WithTopology ℝ <|
   generateFrom
-    ({S | ∃ V : Set ℝ, IsOpen V ∧ S = {x : TangoraSpace | x.val ∈ V}} ∪
-      {{x : TangoraSpace | IsDyadic x.val}} ∪
-      {{x : TangoraSpace | IsRatReal x.val ∧ ¬ IsDyadic x.val}} ∪
+    ({S | ∃ V : Set ℝ, IsOpen V ∧ S = {x : ℝ | x ∈ V}} ∪
+      {{x : ℝ | IsDyadic x}} ∪
+      {{x : ℝ | IsRatReal x ∧ ¬ IsDyadic x}} ∪
       {S | ∃ (c δ : ℝ), Irrational c ∧ 0 < δ ∧
-        S = {x : TangoraSpace | x.val = c ∨ (c - δ < x.val ∧ x.val < c + δ ∧ ¬ Irrational x.val)}})
+        S = {x : ℝ | x = c ∨ (c - δ < x ∧ x < c + δ ∧ ¬ Irrational x)}})
 
 end PiBase

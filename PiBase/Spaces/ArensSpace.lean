@@ -17,17 +17,13 @@ open Set TopologicalSpace Ordinal
 the points `(∞,m)` have neighborhoods cofinite in their column, and `∞'` has the
 neighborhoods `{∞'} ∪ ⋃_{m ≥ M} ({(∞,m)} ∪ {(n,m) : n ≥ f(m)})`. -/
 @[pibase topology S000156]
-structure ArensSpace where
-  /-- a point of `((ω+1) × ω) ⊕ {∞'}` -/
-  val : Option (OnePoint ℕ × ℕ)
-
-instance : TopologicalSpace ArensSpace :=
+abbrev ArensSpace := WithTopology (Option (OnePoint ℕ × ℕ)) <|
   generateFrom
-    ({S | ∃ n m : ℕ, S = {x : ArensSpace | x.val = some ((n : OnePoint ℕ), m)}} ∪
-      {S | ∃ m N : ℕ, S = {x : ArensSpace |
-        x.val = some (OnePoint.infty, m) ∨ ∃ n : ℕ, N ≤ n ∧ x.val = some ((n : OnePoint ℕ), m)}} ∪
-      {S | ∃ (M : ℕ) (f : ℕ → ℕ), S = {x : ArensSpace | x.val = none ∨
-        ∃ m : ℕ, M ≤ m ∧ (x.val = some (OnePoint.infty, m) ∨
-          ∃ n : ℕ, f m ≤ n ∧ x.val = some ((n : OnePoint ℕ), m))}})
+    ({S | ∃ n m : ℕ, S = {x : (Option (OnePoint ℕ × ℕ)) | x = some ((n : OnePoint ℕ), m)}} ∪
+      {S | ∃ m N : ℕ, S = {x : (Option (OnePoint ℕ × ℕ)) |
+        x = some (OnePoint.infty, m) ∨ ∃ n : ℕ, N ≤ n ∧ x = some ((n : OnePoint ℕ), m)}} ∪
+      {S | ∃ (M : ℕ) (f : ℕ → ℕ), S = {x : (Option (OnePoint ℕ × ℕ)) | x = none ∨
+        ∃ m : ℕ, M ≤ m ∧ (x = some (OnePoint.infty, m) ∨
+          ∃ n : ℕ, f m ≤ n ∧ x = some ((n : OnePoint ℕ), m))}})
 
 end PiBase

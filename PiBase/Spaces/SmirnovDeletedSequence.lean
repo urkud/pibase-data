@@ -15,13 +15,9 @@ open Set TopologicalSpace
 /-- **S000056** — Smirnov's deleted sequence topology on `ℝ`: open sets are `U ∖ B` where
 `U` is Euclidean open and `B ⊆ K = {1/n : n ≥ 1}`. -/
 @[pibase topology S000056]
-structure SmirnovDeletedSequence where
-  /-- the underlying real number -/
-  val : ℝ
-
-instance : TopologicalSpace SmirnovDeletedSequence :=
+abbrev SmirnovDeletedSequence := WithTopology ℝ <|
   generateFrom
     {S | ∃ (U B : Set ℝ), IsOpen U ∧ (B ⊆ {x : ℝ | ∃ n : ℕ, 0 < n ∧ x = 1 / n}) ∧
-      S = {x : SmirnovDeletedSequence | x.val ∈ U ∧ x.val ∉ B}}
+      S = {x : ℝ | x ∈ U ∧ x ∉ B}}
 
 end PiBase

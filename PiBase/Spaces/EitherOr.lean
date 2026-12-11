@@ -12,18 +12,15 @@ namespace PiBase
 
 open Set TopologicalSpace
 
+/-- The underlying set of `EitherOr`. -/
+abbrev EitherOr.Carrier := {x : ℝ // -1 ≤ x ∧ x ≤ 1}
+
 /-- **S000014** — Either-Or topology on `[-1,1]`:
 `U` is open iff `0 ∉ U` or `(-1,1) ⊆ U`. -/
 @[pibase topology S000014]
-structure EitherOr where
-  /-- a real number in `[-1,1]` -/
-  val : ℝ
-  /-- proof that the value lies in `[-1,1]` -/
-  mem : -1 ≤ val ∧ val ≤ 1
-
-instance : TopologicalSpace EitherOr :=
+abbrev EitherOr := WithTopology EitherOr.Carrier <|
   generateFrom
-    ({S | ∃ x : ℝ, x ≠ 0 ∧ S = {p : EitherOr | p.val = x}} ∪
-      {{p : EitherOr | -1 < p.val ∧ p.val < 1}})
+    ({S | ∃ x : ℝ, x ≠ 0 ∧ S = {p : EitherOr.Carrier | p.val = x}} ∪
+      {{p : EitherOr.Carrier | -1 < p.val ∧ p.val < 1}})
 
 end PiBase

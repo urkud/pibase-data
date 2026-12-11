@@ -15,11 +15,7 @@ open Set TopologicalSpace
 /-- **S000042** — Right ray topology on `ℝ`: the topology with basis the open right rays
 `(y, ∞)`. -/
 @[pibase topology S000042]
-structure RightRayReal where
-  /-- the underlying real number -/
-  val : ℝ
-
-instance : TopologicalSpace RightRayReal :=
-  generateFrom {S | ∃ y : ℝ, S = {x : RightRayReal | y < x.val}}
+abbrev RightRayReal := WithTopology ℝ <|
+  generateFrom {S | ∃ y : ℝ, S = {x : ℝ | y < x}}
 
 end PiBase

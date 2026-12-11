@@ -17,19 +17,15 @@ open Set TopologicalSpace
 have their usual punctured-plane neighborhoods; the two origins have the upper/lower
 half-disc neighborhoods. -/
 @[pibase topology S000066]
-structure DoubleOriginPlane where
-  /-- a point of `(ℝ × ℝ) ⊕ Unit` -/
-  val : (ℝ × ℝ) ⊕ Unit
-
-instance : TopologicalSpace DoubleOriginPlane :=
+abbrev DoubleOriginPlane := WithTopology ((ℝ × ℝ) ⊕ Unit) <|
   generateFrom
     ({S | ∃ V : Set (ℝ × ℝ), IsOpen V ∧ (0, 0) ∉ V ∧
-        S = {x : DoubleOriginPlane | ∃ p ∈ V, x.val = Sum.inl p}} ∪
+        S = {x : ((ℝ × ℝ) ⊕ Unit) | ∃ p ∈ V, x = Sum.inl p}} ∪
       {S | ∃ n : ℕ, 0 < n ∧
-        S = {x : DoubleOriginPlane | x.val = Sum.inl (0, 0) ∨
-          ∃ p : ℝ × ℝ, x.val = Sum.inl p ∧ p.1 ^ 2 + p.2 ^ 2 < 1 / (n : ℝ) ^ 2 ∧ 0 < p.2}} ∪
+        S = {x : ((ℝ × ℝ) ⊕ Unit) | x = Sum.inl (0, 0) ∨
+          ∃ p : ℝ × ℝ, x = Sum.inl p ∧ p.1 ^ 2 + p.2 ^ 2 < 1 / (n : ℝ) ^ 2 ∧ 0 < p.2}} ∪
       {S | ∃ n : ℕ, 0 < n ∧
-        S = {x : DoubleOriginPlane | x.val = Sum.inr () ∨
-          ∃ p : ℝ × ℝ, x.val = Sum.inl p ∧ p.1 ^ 2 + p.2 ^ 2 < 1 / (n : ℝ) ^ 2 ∧ p.2 < 0}})
+        S = {x : ((ℝ × ℝ) ⊕ Unit) | x = Sum.inr () ∨
+          ∃ p : ℝ × ℝ, x = Sum.inl p ∧ p.1 ^ 2 + p.2 ^ 2 < 1 / (n : ℝ) ^ 2 ∧ p.2 < 0}})
 
 end PiBase

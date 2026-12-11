@@ -15,10 +15,6 @@ open Set TopologicalSpace
 
 /-- **S000008** — Particular point topology on a countably infinite set (`p = 0`). -/
 @[pibase topology S000008]
-structure ParticularPointNat where
-  /-- the underlying natural number -/
-  val : ℕ
-
-instance : TopologicalSpace ParticularPointNat := particularPointTopology (⟨0⟩ : ParticularPointNat)
+abbrev ParticularPointNat := WithTopology ℕ (particularPointTopology (0 : ℕ))
 
 end PiBase

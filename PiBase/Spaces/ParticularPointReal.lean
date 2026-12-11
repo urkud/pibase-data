@@ -15,10 +15,6 @@ open Set TopologicalSpace
 
 /-- **S000009** — Particular point topology on `ℝ` (`p = 0`). -/
 @[pibase topology S000009]
-structure ParticularPointReal where
-  /-- the underlying real number -/
-  val : ℝ
-
-instance : TopologicalSpace ParticularPointReal := particularPointTopology (⟨0⟩ : ParticularPointReal)
+abbrev ParticularPointReal := WithTopology ℝ (particularPointTopology (0 : ℝ))
 
 end PiBase

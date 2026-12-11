@@ -15,12 +15,8 @@ open Set TopologicalSpace
 /-- **S000055** — Countable complement extension topology on `ℝ`: the join of the Euclidean
 topology (S000025) and the cocountable topology (S000017). -/
 @[pibase topology S000055]
-structure CountableComplementExtension where
-  /-- the underlying real number -/
-  val : ℝ
-
-instance : TopologicalSpace CountableComplementExtension :=
+abbrev CountableComplementExtension := WithTopology ℝ <|
   generateFrom
-    {S | ∃ V : Set ℝ, (IsOpen V ∨ Vᶜ.Countable) ∧ S = {x : CountableComplementExtension | x.val ∈ V}}
+    {S | ∃ V : Set ℝ, (IsOpen V ∨ Vᶜ.Countable) ∧ S = {x : ℝ | x ∈ V}}
 
 end PiBase

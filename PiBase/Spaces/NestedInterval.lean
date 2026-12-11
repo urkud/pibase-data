@@ -12,17 +12,14 @@ namespace PiBase
 
 open Set TopologicalSpace
 
+/-- The underlying set of `NestedInterval`. -/
+abbrev NestedInterval.Carrier := {x : ℝ // 0 < x ∧ x < 1}
+
 /-- **S000044** — Nested interval topology on `(0,1)`:
 the topology `{∅, X} ∪ {(0, n/(n+1)) : n ≥ 1}`. -/
 @[pibase topology S000044]
-structure NestedInterval where
-  /-- a real number in `(0,1)` -/
-  val : ℝ
-  /-- proof the value lies in `(0,1)` -/
-  mem : 0 < val ∧ val < 1
-
-instance : TopologicalSpace NestedInterval :=
+abbrev NestedInterval := WithTopology NestedInterval.Carrier <|
   generateFrom
-    {S | ∃ n : ℕ, 1 ≤ n ∧ S = {x : NestedInterval | x.val < (n : ℝ) / (n + 1)}}
+    {S | ∃ n : ℕ, 1 ≤ n ∧ S = {x : NestedInterval.Carrier | x.val < (n : ℝ) / (n + 1)}}
 
 end PiBase

@@ -12,16 +12,13 @@ namespace PiBase
 
 open Set TopologicalSpace
 
+/-- The underlying set of `DeletedInteger`. -/
+abbrev DeletedInteger.Carrier := {x : ℝ // ∀ n : ℤ, (n : ℝ) ≠ x}
+
 /-- **S000006** — Deleted integer topology on `ℝ ∖ ℤ`:
 the topology with basis the open unit intervals `(n, n+1)` for `n ∈ ℤ`. -/
 @[pibase topology S000006]
-structure DeletedInteger where
-  /-- a real number that is not an integer -/
-  val : ℝ
-  /-- proof that the value is not an integer -/
-  not_int : ∀ n : ℤ, (n : ℝ) ≠ val
-
-instance : TopologicalSpace DeletedInteger :=
-  generateFrom {S | ∃ n : ℤ, S = {x : DeletedInteger | (n : ℝ) < x.val ∧ x.val < n + 1}}
+abbrev DeletedInteger := WithTopology DeletedInteger.Carrier <|
+  generateFrom {S | ∃ n : ℤ, S = {x : DeletedInteger.Carrier | (n : ℝ) < x.val ∧ x.val < n + 1}}
 
 end PiBase

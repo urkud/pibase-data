@@ -18,10 +18,7 @@ open Set TopologicalSpace Ordinal
 point `p` (modeled by `none`), where every other point is isolated and the neighborhoods of
 `p` are the cocountable sets containing it. -/
 @[pibase topology S000155]
-structure FortissimoAleph1 where
-  /-- a point of `Option [0, ω₁)` (`none` is the distinguished point `p`) -/
-  val : Option OrdinalOmega1
-
-instance : TopologicalSpace FortissimoAleph1 := fortissimoTopology (⟨none⟩ : FortissimoAleph1)
+abbrev FortissimoAleph1 :=
+  WithTopology (Option OrdinalOmega1) (fortissimoTopology (none : (Option OrdinalOmega1)))
 
 end PiBase

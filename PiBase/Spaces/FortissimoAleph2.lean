@@ -16,10 +16,7 @@ open Set TopologicalSpace Ordinal
 /-- **S000157** — Fortissimo space of size `ℵ₂`: a set of size `ℵ₂` with a distinguished
 point `p` (modeled by `none`), as in S000155. -/
 @[pibase topology S000157]
-structure FortissimoAleph2 where
-  /-- a point of `Option [0, ω₂)` (`none` is the distinguished point `p`) -/
-  val : Option {o : Ordinal.{0} // o < ω_ 2}
-
-instance : TopologicalSpace FortissimoAleph2 := fortissimoTopology (⟨none⟩ : FortissimoAleph2)
+abbrev FortissimoAleph2 :=
+  WithTopology (Option {o : Ordinal.{0} // o < ω_ 2}) (fortissimoTopology (none : (Option {o : Ordinal.{0} // o < ω_ 2})))
 
 end PiBase

@@ -15,11 +15,7 @@ open Set TopologicalSpace
 /-- **S000019** — Compact complement topology on `ℝ`:
 `U` is open iff `U = ∅` or its (Euclidean) complement is compact. -/
 @[pibase topology S000019]
-structure CompactComplementReal where
-  /-- the underlying real number -/
-  val : ℝ
-
-instance : TopologicalSpace CompactComplementReal :=
-  generateFrom {S | ∃ K : Set ℝ, IsCompact K ∧ S = {x : CompactComplementReal | x.val ∉ K}}
+abbrev CompactComplementReal := WithTopology ℝ <|
+  generateFrom {S | ∃ K : Set ℝ, IsCompact K ∧ S = {x : ℝ | x ∉ K}}
 
 end PiBase

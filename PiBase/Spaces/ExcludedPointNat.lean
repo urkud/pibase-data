@@ -15,10 +15,6 @@ open Set TopologicalSpace
 
 /-- **S000012** — Excluded point topology on a countably infinite set (`p = 0`). -/
 @[pibase topology S000012]
-structure ExcludedPointNat where
-  /-- the underlying natural number -/
-  val : ℕ
-
-instance : TopologicalSpace ExcludedPointNat := excludedPointTopology (⟨0⟩ : ExcludedPointNat)
+abbrev ExcludedPointNat := WithTopology ℕ (excludedPointTopology (0 : ℕ))
 
 end PiBase

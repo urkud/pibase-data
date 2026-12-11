@@ -19,6 +19,6 @@ open scoped Classical
 S000136, where `F = {x : x(λ) = 1 for only finitely many λ}`. -/
 @[pibase topology S000137]
 abbrev MichaelBingSubspace :=
-  {x : BingExampleG // (∃ r : ℝ, x.val = bingPoint r) ∨ {lam | x.val lam = true}.Finite}
+  {x : BingExampleG // (∃ r : ℝ, x.ofTopology = bingPoint r) ∨ {lam | x.ofTopology lam = true}.Finite}
 
 end PiBase

@@ -16,13 +16,9 @@ open Set TopologicalSpace Ordinal
 
 /-- The box product `∏ₙ (ω_{n+1} + 1)` (each factor an ordinal interval with its order
 topology, the whole given the box topology). -/
-structure BoxProductOmegaPlus where
-  /-- a function `n ↦ f(n) ∈ [0, ω_{n+1}]` -/
-  val : ∀ n : ℕ, {o : Ordinal.{0} // o ≤ ω_ (n + 1 : Ordinal)}
-
-instance : TopologicalSpace BoxProductOmegaPlus :=
+abbrev BoxProductOmegaPlus := WithTopology (∀ n : ℕ, {o : Ordinal.{0} // o ≤ ω_ (n + 1 : Ordinal)}) <|
   generateFrom
     {S | ∃ U : ∀ n : ℕ, Set {o : Ordinal.{0} // o ≤ ω_ (n + 1 : Ordinal)},
-      (∀ n, IsOpen (U n)) ∧ S = {f : BoxProductOmegaPlus | ∀ n, f.val n ∈ U n}}
+      (∀ n, IsOpen (U n)) ∧ S = {f : (∀ n : ℕ, {o : Ordinal.{0} // o ≤ ω_ (n + 1 : Ordinal)}) | ∀ n, f n ∈ U n}}
 
 end PiBase

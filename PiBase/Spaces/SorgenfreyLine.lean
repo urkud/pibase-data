@@ -14,11 +14,7 @@ open Set TopologicalSpace
 
 /-- **S000043** — Sorgenfrey line: `ℝ` with basis the half-open intervals `[a, b)`. -/
 @[pibase topology S000043]
-structure SorgenfreyLine where
-  /-- the underlying real number -/
-  val : ℝ
-
-instance : TopologicalSpace SorgenfreyLine :=
-  generateFrom {S | ∃ a b : ℝ, S = {x : SorgenfreyLine | a ≤ x.val ∧ x.val < b}}
+abbrev SorgenfreyLine := WithTopology ℝ <|
+  generateFrom {S | ∃ a b : ℝ, S = {x : ℝ | a ≤ x ∧ x < b}}
 
 end PiBase

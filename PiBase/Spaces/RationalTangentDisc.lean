@@ -19,6 +19,6 @@ open Set TopologicalSpace
 `x`-axis. -/
 @[pibase topology S000075]
 abbrev RationalTangentDisc :=
-  {p : NiemytzkiPlane // 0 < p.val.2 ∨ (p.val.2 = 0 ∧ IsRatReal p.val.1)}
+  {p : NiemytzkiPlane // 0 < p.ofTopology.val.2 ∨ (p.ofTopology.val.2 = 0 ∧ IsRatReal p.ofTopology.val.1)}
 
 end PiBase

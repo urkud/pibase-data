@@ -15,10 +15,6 @@ open Set TopologicalSpace
 
 /-- **S000017** — Cocountable topology on `ℝ`. -/
 @[pibase topology S000017]
-structure CocountableReal where
-  /-- the underlying real number -/
-  val : ℝ
-
-instance : TopologicalSpace CocountableReal := cocountableTopology CocountableReal
+abbrev CocountableReal := WithTopology ℝ (cocountableTopology ℝ)
 
 end PiBase

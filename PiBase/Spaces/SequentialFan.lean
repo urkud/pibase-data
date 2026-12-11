@@ -16,14 +16,10 @@ open Set TopologicalSpace Ordinal
 `Option (ℕ × ℕ)`, with `none = ∞`), the points of `ω × ω` isolated and the neighborhoods of
 `∞` the sets `U_f = {∞} ∪ {(m,n) : n ≥ f(m)}` for `f : ω → ω`. -/
 @[pibase topology S000131]
-structure SequentialFan where
-  /-- a point of `Option (ℕ × ℕ)` (`none` is the limit point `∞`) -/
-  val : Option (ℕ × ℕ)
-
-instance : TopologicalSpace SequentialFan :=
+abbrev SequentialFan := WithTopology (Option (ℕ × ℕ)) <|
   generateFrom
-    ({S | ∃ p : ℕ × ℕ, S = {x : SequentialFan | x.val = some p}} ∪
+    ({S | ∃ p : ℕ × ℕ, S = {x : (Option (ℕ × ℕ)) | x = some p}} ∪
       {S | ∃ f : ℕ → ℕ,
-        S = {x : SequentialFan | x.val = none ∨ ∃ m n : ℕ, x.val = some (m, n) ∧ f m ≤ n}})
+        S = {x : (Option (ℕ × ℕ)) | x = none ∨ ∃ m n : ℕ, x = some (m, n) ∧ f m ≤ n}})
 
 end PiBase

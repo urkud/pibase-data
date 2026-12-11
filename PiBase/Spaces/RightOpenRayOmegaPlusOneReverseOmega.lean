@@ -15,12 +15,8 @@ open Set TopologicalSpace Ordinal
 /-- **S000167** — Right "open-ray" topology on `(ω + 1) + ω*`: the open sets are `X` and the
 rays `(a, →)`, where `ω*` is `ω` with the reverse order. -/
 @[pibase topology S000167]
-structure RightOpenRayOmegaPlusOneReverseOmega where
-  /-- a point of `(ω + 1) + ω*` -/
-  val : Lex (WithTop ℕ ⊕ ℕᵒᵈ)
-
-instance : TopologicalSpace RightOpenRayOmegaPlusOneReverseOmega :=
+abbrev RightOpenRayOmegaPlusOneReverseOmega := WithTopology (Lex (WithTop ℕ ⊕ ℕᵒᵈ)) <|
   generateFrom {S | ∃ a : Lex (WithTop ℕ ⊕ ℕᵒᵈ),
-    S = {x : RightOpenRayOmegaPlusOneReverseOmega | a < x.val}}
+    S = {x : (Lex (WithTop ℕ ⊕ ℕᵒᵈ)) | a < x}}
 
 end PiBase

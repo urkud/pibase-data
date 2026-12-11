@@ -17,15 +17,11 @@ open Set TopologicalSpace Ordinal
 its maximum (modeled by `[0,ω₁] ⊕ Unit`, `inr () = ω₁'`), where `ω₁'` has the local basis
 `(β, ω₁) ∪ {ω₁'}`. -/
 @[pibase topology S000037]
-structure Omega1Plus1Doubled where
-  /-- a point of `[0, ω₁] ⊕ {ω₁'}` -/
-  val : OrdinalOmega1Plus1 ⊕ Unit
-
-instance : TopologicalSpace Omega1Plus1Doubled :=
+abbrev Omega1Plus1Doubled := WithTopology (OrdinalOmega1Plus1 ⊕ Unit) <|
   generateFrom
     ({S | ∃ V : Set OrdinalOmega1Plus1, IsOpen V ∧
-        S = {x : Omega1Plus1Doubled | ∃ o ∈ V, x.val = Sum.inl o}} ∪
-      {S | ∃ β : Ordinal.{0}, S = {x : Omega1Plus1Doubled | x.val = Sum.inr () ∨
-        ∃ o : OrdinalOmega1Plus1, x.val = Sum.inl o ∧ β < o.val ∧ o.val < ω₁}})
+        S = {x : (OrdinalOmega1Plus1 ⊕ Unit) | ∃ o ∈ V, x = Sum.inl o}} ∪
+      {S | ∃ β : Ordinal.{0}, S = {x : (OrdinalOmega1Plus1 ⊕ Unit) | x = Sum.inr () ∨
+        ∃ o : OrdinalOmega1Plus1, x = Sum.inl o ∧ β < o.val ∧ o.val < ω₁}})
 
 end PiBase

@@ -18,13 +18,9 @@ open scoped Classical
 points of `M = {x_r : r ∈ ℝ}` have their usual product neighborhoods and all points of
 `X ∖ M` are isolated. -/
 @[pibase topology S000136]
-structure BingExampleG where
-  /-- a point of `2^(2^ℝ) = (Set ℝ → Bool)` -/
-  val : Set ℝ → Bool
-
-instance : TopologicalSpace BingExampleG :=
+abbrev BingExampleG := WithTopology (Set ℝ → Bool) <|
   generateFrom
-    ({S | ∃ V : Set (Set ℝ → Bool), IsOpen V ∧ S = {x : BingExampleG | x.val ∈ V}} ∪
-      {S | ∃ f : Set ℝ → Bool, (¬ ∃ r : ℝ, f = bingPoint r) ∧ S = {x : BingExampleG | x.val = f}})
+    ({S | ∃ V : Set (Set ℝ → Bool), IsOpen V ∧ S = {x : (Set ℝ → Bool) | x ∈ V}} ∪
+      {S | ∃ f : Set ℝ → Bool, (¬ ∃ r : ℝ, f = bingPoint r) ∧ S = {x : (Set ℝ → Bool) | x = f}})
 
 end PiBase

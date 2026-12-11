@@ -17,6 +17,6 @@ open Set TopologicalSpace Ordinal
 point `(ω₁, ω)` removed, with the subspace topology. -/
 @[pibase topology S000087]
 abbrev DeletedDieudonnePlank :=
-  {p : DieudonnePlank // ¬ (p.1 = ⟨none⟩ ∧ p.2 = OnePoint.infty)}
+  {p : DieudonnePlank // ¬ (p.1 = .toTopology _ none ∧ p.2 = OnePoint.infty)}
 
 end PiBase

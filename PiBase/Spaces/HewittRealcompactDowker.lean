@@ -18,6 +18,6 @@ box product `∏ₙ (ω_{n+1}+1)` consisting of the functions `f` such that `ω 
 all `n`. -/
 @[pibase topology S000208]
 abbrev HewittRealcompactDowker :=
-  {f : BoxProductOmegaPlus // ∀ n, Cardinal.aleph0 < (f.val n).val.cof}
+  {f : BoxProductOmegaPlus // ∀ n, Cardinal.aleph0 < (f.ofTopology n).val.cof}
 
 end PiBase

@@ -15,11 +15,7 @@ open Set TopologicalSpace Ordinal
 /-- **S000159** — Right "open-ray" topology on `[0,1]`: the open sets are `X` and the rays
 `(a, 1]`. -/
 @[pibase topology S000159]
-structure RightOpenRayUnitInterval where
-  /-- a point of `[0,1]` -/
-  val : unitInterval
-
-instance : TopologicalSpace RightOpenRayUnitInterval :=
-  generateFrom {S | ∃ a : ℝ, S = {x : RightOpenRayUnitInterval | a < x.val.val}}
+abbrev RightOpenRayUnitInterval := WithTopology unitInterval <|
+  generateFrom {S | ∃ a : ℝ, S = {x : unitInterval | a < x.val}}
 
 end PiBase

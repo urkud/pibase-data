@@ -15,11 +15,7 @@ open Set TopologicalSpace Ordinal
 /-- **S000160** — Right "open-ray" topology on `ω + 1`: the open sets are `X` and the rays
 `(a, ω]`. -/
 @[pibase topology S000160]
-structure RightOpenRayOmegaPlus1 where
-  /-- a point of `ω + 1 = WithTop ℕ` -/
-  val : WithTop ℕ
-
-instance : TopologicalSpace RightOpenRayOmegaPlus1 :=
-  generateFrom {S | ∃ a : WithTop ℕ, S = {x : RightOpenRayOmegaPlus1 | a < x.val}}
+abbrev RightOpenRayOmegaPlus1 := WithTopology (WithTop ℕ) <|
+  generateFrom {S | ∃ a : WithTop ℕ, S = {x : (WithTop ℕ) | a < x}}
 
 end PiBase

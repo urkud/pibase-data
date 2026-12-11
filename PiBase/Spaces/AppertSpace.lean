@@ -20,13 +20,9 @@ def HasDensityOne (A : Set ℕ) : Prop :=
 /-- **S000096** — Appert space on the positive integers: `U` is open iff `1 ∉ U`, or `1 ∈ U`
 and `U` has natural density `1`. -/
 @[pibase topology S000096]
-structure AppertSpace where
-  /-- a positive integer -/
-  val : ℕ
-
-instance : TopologicalSpace AppertSpace :=
+abbrev AppertSpace := WithTopology ℕ <|
   generateFrom
-    ({S | ∃ n : ℕ, n ≠ 1 ∧ S = {x : AppertSpace | x.val = n}} ∪
-      {S | ∃ A : Set ℕ, 1 ∈ A ∧ HasDensityOne A ∧ S = {x : AppertSpace | x.val ∈ A}})
+    ({S | ∃ n : ℕ, n ≠ 1 ∧ S = {x : ℕ | x = n}} ∪
+      {S | ∃ A : Set ℕ, 1 ∈ A ∧ HasDensityOne A ∧ S = {x : ℕ | x ∈ A}})
 
 end PiBase
