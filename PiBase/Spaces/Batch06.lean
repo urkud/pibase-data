@@ -1,6 +1,8 @@
-import Mathlib
-import RequestProject.PiBase.Constructors
-import RequestProject.PiBase.Spaces.Batch04
+module
+
+public import Mathlib
+public import PiBase.Constructors
+public import PiBase.Spaces.Batch04
 
 /-!
 # pi-base spaces: Batch 06
@@ -8,6 +10,8 @@ import RequestProject.PiBase.Spaces.Batch04
 Simplified Arens square, the Alexandroff square, Bing's Example G and Michael's subspace,
 a converging sequence of non-Hausdorff spaces, and the Ellentuck topology.
 -/
+
+@[expose] public section
 
 namespace PiBase
 

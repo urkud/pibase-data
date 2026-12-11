@@ -1,12 +1,16 @@
-import Mathlib
-import RequestProject.PiBase.Constructors
-import RequestProject.PiBase.Spaces.Ordinals
+module
+
+public import Mathlib
+public import PiBase.Constructors
+public import PiBase.Spaces.Ordinals
 
 /-!
 # pi-base spaces: Batch 10
 
 Concentric circles, the Arens space, and Cohen's modification of `ω₁ × (ω₁+1)`.
 -/
+
+@[expose] public section
 
 namespace PiBase
 

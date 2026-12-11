@@ -1,5 +1,7 @@
-import Mathlib
-import RequestProject.PiBase.Constructors
+module
+
+public import Mathlib
+public import PiBase.Constructors
 
 /-!
 # pi-base Euclidean subspaces
@@ -8,6 +10,8 @@ Spaces defined as subsets of `ℝ`, `ℝ²` or `ℝ³` with the subspace topolog
 `S000112`–`S000117`, `S000158`, `S000169`, `S000170`, `S000176`, `S000201`,
 `S000202`, `S000205`, `S000210`, `S000225`.
 -/
+
+@[expose] public section
 
 namespace PiBase
 

@@ -1,14 +1,18 @@
-import Mathlib
-import RequestProject.PiBase.Constructors
-import RequestProject.PiBase.Spaces.Ordinals
-import RequestProject.PiBase.Spaces.FiniteAlexandrov
-import RequestProject.PiBase.Spaces.Batch07
+module
+
+public import Mathlib
+public import PiBase.Constructors
+public import PiBase.Spaces.Ordinals
+public import PiBase.Spaces.FiniteAlexandrov
+public import PiBase.Spaces.Batch07
 
 /-!
 # pi-base quotient spaces
 
 Spaces defined as topological quotients: `S000118`, `S000139`, `S000196`.
 -/
+
+@[expose] public section
 
 namespace PiBase
 

@@ -1,6 +1,8 @@
-import Mathlib
-import RequestProject.PiBase.Constructors
-import RequestProject.PiBase.Spaces.Batch01
+module
+
+public import Mathlib
+public import PiBase.Constructors
+public import PiBase.Spaces.Batch01
 
 /-!
 # pi-base spaces S000049 – S000063
@@ -9,6 +11,8 @@ Integer arithmetic topologies and extensions of the Euclidean real line.
 (S000057, the rational sequence topology, requires a choice of converging
 sequences and is defined in `Advanced.lean`.)
 -/
+
+@[expose] public section
 
 namespace PiBase
 

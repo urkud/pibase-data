@@ -1,10 +1,12 @@
-import Mathlib
-import RequestProject.PiBase.Constructors
-import RequestProject.PiBase.Spaces.Batch01
-import RequestProject.PiBase.Spaces.Batch02
-import RequestProject.PiBase.Spaces.Batch03
-import RequestProject.PiBase.Spaces.Ordinals
-import RequestProject.PiBase.Spaces.EuclideanSubspaces
+module
+
+public import Mathlib
+public import PiBase.Constructors
+public import PiBase.Spaces.Batch01
+public import PiBase.Spaces.Batch02
+public import PiBase.Spaces.Batch03
+public import PiBase.Spaces.Ordinals
+public import PiBase.Spaces.EuclideanSubspaces
 
 /-!
 # pi-base spaces: Batch 04
@@ -13,6 +15,8 @@ A collection of further spaces: Tychonoff cube and Helly space, Sorgenfrey/Micha
 products, Fort/Fortissimo variants, ray topologies on intervals, the double arrow space,
 sequential fans, and several real-line and half-plane variants.
 -/
+
+@[expose] public section
 
 namespace PiBase
 

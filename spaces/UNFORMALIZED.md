@@ -1,8 +1,8 @@
 # Spaces not yet formalized
 
 Of the 222 spaces in `spaces/*/README.md`, **196** are formalized in
-`RequestProject/PiBase/` (each as a carrier type with a `TopologicalSpace`
-instance, no properties proved yet — see `RequestProject/PiBase/Spaces.lean`).
+`PiBase/` (each as a carrier type with a `TopologicalSpace`
+instance, no properties proved yet — see `PiBase/Spaces.lean`).
 
 The following **26** spaces are not yet formalized. They all require either
 a transfinite/choice-based construction (so no concrete carrier can be written

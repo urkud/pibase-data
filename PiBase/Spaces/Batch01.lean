@@ -1,5 +1,7 @@
-import Mathlib
-import RequestProject.PiBase.Constructors
+module
+
+public import Mathlib
+public import PiBase.Constructors
 
 /-!
 # pi-base spaces S000001 – S000024
@@ -8,6 +10,8 @@ Definitions of the carrier sets and topologies of the spaces
 `spaces/S000001` through `spaces/S000024` of the pi-base database.
 Only the spaces (set + topology) are defined here; no properties are proved.
 -/
+
+@[expose] public section
 
 namespace PiBase
 

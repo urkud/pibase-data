@@ -1,5 +1,7 @@
-import Mathlib
-import RequestProject.PiBase.Constructors
+module
+
+public import Mathlib
+public import PiBase.Constructors
 
 /-!
 # pi-base ordinal and order-topology spaces
@@ -14,6 +16,8 @@ topology coming from `Ordinal`'s order topology (this agrees with the order
 topology on the order-convex interval). For lexicographic concatenations and
 products we use `Preorder.topology`.
 -/
+
+@[expose] public section
 
 namespace PiBase
 
@@ -109,7 +113,7 @@ instance : TopologicalSpace LexHilbertCube := Preorder.topology LexHilbertCube
 /-- **S000214** — Lexicographically ordered `ℤ^{ω₁}` with the order topology. -/
 abbrev LexZOmega1 := Lex (OrdinalOmega1 → ℤ)
 
-instance : TopologicalSpace LexZOmega1 := Preorder.topology LexZOmega1
+noncomputable instance : TopologicalSpace LexZOmega1 := Preorder.topology LexZOmega1
 
 /-- **S000217** — Left ray topology on `ω₁`: the open sets are the downward-closed sets
 (the Alexandrov topology for the reverse order). -/

@@ -1,5 +1,7 @@
-import Mathlib
-import RequestProject.PiBase.Constructors
+module
+
+public import Mathlib
+public import PiBase.Constructors
 
 /-!
 # pi-base spaces S000025 – S000048 (standard carriers)
@@ -7,6 +9,8 @@ import RequestProject.PiBase.Constructors
 Definitions for the spaces `S000025`–`S000048`, excluding the ordinal/long-line
 spaces `S000033`–`S000041`, which are defined in `Ordinals.lean`.
 -/
+
+@[expose] public section
 
 namespace PiBase
 

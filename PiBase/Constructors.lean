@@ -1,4 +1,6 @@
-import Mathlib
+module
+
+public import Mathlib
 
 /-!
 # Reusable topology constructors for the pi-base spaces
@@ -12,12 +14,15 @@ merely package the data of a topology so that the individual space definitions
 stay short and readable.
 -/
 
+@[expose] public section
+
 namespace PiBase
 
 open Set
 
 /-- The **particular point topology** with distinguished point `p`:
 a set is open iff it is empty or contains `p`. -/
+@[instance_reducible]
 def particularPointTopology {X : Type*} (p : X) : TopologicalSpace X where
   IsOpen U := U = ∅ ∨ p ∈ U
   isOpen_univ := Or.inr (Set.mem_univ p)
@@ -31,7 +36,7 @@ def particularPointTopology {X : Type*} (p : X) : TopologicalSpace X where
     by_cases h : ∃ s ∈ S, p ∈ s
     · obtain ⟨s, hsS, hps⟩ := h
       exact Or.inr ⟨s, hsS, hps⟩
-    · push_neg at h
+    · push Not at h
       left
       apply Set.eq_empty_iff_forall_notMem.2
       intro x hx
@@ -43,6 +48,7 @@ def particularPointTopology {X : Type*} (p : X) : TopologicalSpace X where
 
 /-- The **excluded point topology** with distinguished point `p`:
 a set is open iff it is the whole space or does not contain `p`. -/
+@[instance_reducible]
 def excludedPointTopology {X : Type*} (p : X) : TopologicalSpace X where
   IsOpen U := U = univ ∨ p ∉ U
   isOpen_univ := Or.inl rfl
@@ -57,16 +63,17 @@ def excludedPointTopology {X : Type*} (p : X) : TopologicalSpace X where
     · obtain ⟨s, hsS, rfl⟩ := h
       left
       exact Set.eq_univ_of_univ_subset (subset_sUnion_of_mem hsS)
-    · push_neg at h
+    · push Not at h
       right
       rw [Set.mem_sUnion]
-      push_neg
+      push Not
       intro s hsS
       rcases hS s hsS with heq | hps'
       · exact absurd heq (h s hsS)
       · exact hps'
 
 /-- The **cofinite topology**: a set is open iff it is empty or has finite complement. -/
+@[instance_reducible]
 def cofiniteTopology (X : Type*) : TopologicalSpace X where
   IsOpen U := U = ∅ ∨ Uᶜ.Finite
   isOpen_univ := Or.inr (by simp)
@@ -86,7 +93,7 @@ def cofiniteTopology (X : Type*) : TopologicalSpace X where
       apply hsfin.subset
       rw [Set.compl_subset_compl]
       exact subset_sUnion_of_mem hsS
-    · push_neg at h
+    · push Not at h
       left
       apply Set.eq_empty_iff_forall_notMem.2
       intro x hx
@@ -96,6 +103,7 @@ def cofiniteTopology (X : Type*) : TopologicalSpace X where
       exact hxs
 
 /-- The **cocountable topology**: a set is open iff it is empty or has countable complement. -/
+@[instance_reducible]
 def cocountableTopology (X : Type*) : TopologicalSpace X where
   IsOpen U := U = ∅ ∨ Uᶜ.Countable
   isOpen_univ := Or.inr (by simp)
@@ -115,7 +123,7 @@ def cocountableTopology (X : Type*) : TopologicalSpace X where
       apply hscount.mono
       rw [Set.compl_subset_compl]
       exact subset_sUnion_of_mem hsS
-    · push_neg at h
+    · push Not at h
       left
       apply Set.eq_empty_iff_forall_notMem.2
       intro x hx
@@ -128,6 +136,7 @@ def cocountableTopology (X : Type*) : TopologicalSpace X where
 neighborhoods of `p` are the cofinite sets containing `p`.
 This is the one-point compactification of a discrete space (a *Fort space*):
 a set is open iff it omits `p` or has finite complement. -/
+@[instance_reducible]
 def fortTopology {X : Type*} (p : X) : TopologicalSpace X where
   IsOpen U := p ∉ U ∨ Uᶜ.Finite
   isOpen_univ := Or.inr (by simp)
@@ -146,7 +155,7 @@ def fortTopology {X : Type*} (p : X) : TopologicalSpace X where
       exact subset_sUnion_of_mem hsS
     · left
       rw [Set.mem_sUnion]
-      push_neg
+      push Not
       intro s hsS
       rcases hS s hsS with hps | hsfin
       · exact hps
@@ -156,6 +165,7 @@ def fortTopology {X : Type*} (p : X) : TopologicalSpace X where
 neighborhoods of `p` are the cocountable sets containing `p`.
 This is the one-point Lindelöfication of a discrete space (a *Fortissimo space*):
 a set is open iff it omits `p` or has countable complement. -/
+@[instance_reducible]
 def fortissimoTopology {X : Type*} (p : X) : TopologicalSpace X where
   IsOpen U := p ∉ U ∨ Uᶜ.Countable
   isOpen_univ := Or.inr (by simp)
@@ -174,7 +184,7 @@ def fortissimoTopology {X : Type*} (p : X) : TopologicalSpace X where
       exact subset_sUnion_of_mem hsS
     · left
       rw [Set.mem_sUnion]
-      push_neg
+      push Not
       intro s hsS
       rcases hS s hsS with hps | hscount
       · exact hps

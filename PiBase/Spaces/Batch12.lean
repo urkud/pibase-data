@@ -1,5 +1,7 @@
-import Mathlib
-import RequestProject.PiBase.Constructors
+module
+
+public import Mathlib
+public import PiBase.Constructors
 
 /-!
 # pi-base spaces: Batch 12
@@ -7,6 +9,8 @@ import RequestProject.PiBase.Constructors
 The poset `{-1, 0_a, 0_b} ∪ {1/n}` with its Alexandrov topology, and the irregular lattice
 topology.
 -/
+
+@[expose] public section
 
 namespace PiBase
 

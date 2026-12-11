@@ -1,5 +1,7 @@
-import Mathlib
-import RequestProject.PiBase.Constructors
+module
+
+public import Mathlib
+public import PiBase.Constructors
 
 /-!
 # pi-base ultrafilter spaces
@@ -7,6 +9,8 @@ import RequestProject.PiBase.Constructors
 The Stone–Čech compactification of `ω` and related ultrafilter topologies:
 `S000108`, `S000110`, `S000111`, `S000145`.
 -/
+
+@[expose] public section
 
 namespace PiBase
 

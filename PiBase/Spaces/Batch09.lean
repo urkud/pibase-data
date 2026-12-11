@@ -1,5 +1,7 @@
-import Mathlib
-import RequestProject.PiBase.Constructors
+module
+
+public import Mathlib
+public import PiBase.Constructors
 
 /-!
 # pi-base spaces: Batch 09
@@ -7,6 +9,8 @@ import RequestProject.PiBase.Constructors
 Rudin's Dowker space and its Hewitt realcompactification (box products with cofinality
 conditions), and the minimal Hausdorff topology.
 -/
+
+@[expose] public section
 
 namespace PiBase
 

@@ -1,7 +1,9 @@
-import Mathlib
-import RequestProject.PiBase.Constructors
-import RequestProject.PiBase.Spaces.Batch01
-import RequestProject.PiBase.Spaces.Batch02
+module
+
+public import Mathlib
+public import PiBase.Constructors
+public import PiBase.Spaces.Batch01
+public import PiBase.Spaces.Batch02
 
 /-!
 # pi-base finite spaces, Alexandrov spaces, products, sums and powers
@@ -13,6 +15,8 @@ and various products, powers and disjoint unions of previously defined spaces:
 `S000193`, `S000194`, `S000198`–`S000200`, `S000203`, `S000204`, `S000213`,
 `S000219`, `S000222`.
 -/
+
+@[expose] public section
 
 namespace PiBase
 

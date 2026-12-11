@@ -1,6 +1,8 @@
-import Mathlib
-import RequestProject.PiBase.Constructors
-import RequestProject.PiBase.Spaces.Batch03
+module
+
+public import Mathlib
+public import PiBase.Constructors
+public import PiBase.Spaces.Batch03
 
 /-!
 # pi-base plane topologies
@@ -8,6 +10,8 @@ import RequestProject.PiBase.Spaces.Batch03
 Non-standard topologies on (subsets of) the plane: `S000064`, `S000066`, `S000068`,
 `S000069`, `S000070`, `S000074`, `S000075`, `S000134`, `S000175`.
 -/
+
+@[expose] public section
 
 namespace PiBase
 

@@ -1,8 +1,10 @@
-import Mathlib
-import RequestProject.PiBase.Constructors
-import RequestProject.PiBase.Spaces.Batch01
-import RequestProject.PiBase.Spaces.Ordinals
-import RequestProject.PiBase.Spaces.Batch04
+module
+
+public import Mathlib
+public import PiBase.Constructors
+public import PiBase.Spaces.Batch01
+public import PiBase.Spaces.Ordinals
+public import PiBase.Spaces.Batch04
 
 /-!
 # pi-base spaces: Batch 05
@@ -11,6 +13,8 @@ Doubled-point and doubled-origin lines, the telophase variants, the Alexandroff 
 Dieudonné planks, the Thomas plank, the strong parallel line topology, the infinite cage,
 and the wheel without its hub.
 -/
+
+@[expose] public section
 
 namespace PiBase
 

@@ -1,6 +1,8 @@
-import Mathlib
-import RequestProject.PiBase.Constructors
-import RequestProject.PiBase.Spaces.Batch03
+module
+
+public import Mathlib
+public import PiBase.Constructors
+public import PiBase.Spaces.Batch03
 
 /-!
 # pi-base spaces: Batch 08
@@ -8,16 +10,18 @@ import RequestProject.PiBase.Spaces.Batch03
 The Knaster–Kuratowski fan (Cantor's leaky tent) and its punctured version.
 -/
 
+@[expose] public section
+
 namespace PiBase
 
 open Set
 
 /-- The endpoints of the intervals removed in the middle-thirds construction of the Cantor
 set: the points of the Cantor set of the form `k / 3^n`. -/
-def cantorEndpoints : Set ℝ := {x | x ∈ cantorSet ∧ ∃ (k : ℤ) (n : ℕ), x = (k : ℝ) / 3 ^ n}
+noncomputable def cantorEndpoints : Set ℝ := {x | x ∈ cantorSet ∧ ∃ (k : ℤ) (n : ℕ), x = (k : ℝ) / 3 ^ n}
 
 /-- The non-endpoint points of the Cantor set. -/
-def cantorNonEndpoints : Set ℝ := cantorSet \ cantorEndpoints
+noncomputable def cantorNonEndpoints : Set ℝ := cantorSet \ cantorEndpoints
 
 /-- **S000125** — Knaster–Kuratowski fan (Cantor's leaky tent): with apex `p = (1/2, 1/2)`,
 the union over `a ∈ [0,1]` of the segments `L(a)` from `(a,0)` to `p`, keeping the points

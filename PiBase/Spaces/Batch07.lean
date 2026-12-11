@@ -1,7 +1,9 @@
-import Mathlib
-import RequestProject.PiBase.Constructors
-import RequestProject.PiBase.Spaces.Ordinals
-import RequestProject.PiBase.Spaces.EuclideanSubspaces
+module
+
+public import Mathlib
+public import PiBase.Constructors
+public import PiBase.Spaces.Ordinals
+public import PiBase.Spaces.EuclideanSubspaces
 
 /-!
 # pi-base spaces: Batch 07
@@ -10,6 +12,8 @@ Weak topology on Hilbert space, the altered long ray, the irrational slope topol
 Appert space, nested angles, the open long ray, the real projective plane (as a quotient of
 the sphere), and Pol's `T₆` non-paracompact space.
 -/
+
+@[expose] public section
 
 namespace PiBase
 

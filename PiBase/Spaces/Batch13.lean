@@ -1,12 +1,16 @@
-import Mathlib
-import RequestProject.PiBase.Constructors
-import RequestProject.PiBase.Spaces.Batch03
+module
+
+public import Mathlib
+public import PiBase.Constructors
+public import PiBase.Spaces.Batch03
 
 /-!
 # pi-base spaces: Batch 13
 
 The Arens square (S000072).
 -/
+
+@[expose] public section
 
 namespace PiBase
 

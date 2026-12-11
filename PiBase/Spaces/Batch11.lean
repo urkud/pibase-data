@@ -1,13 +1,17 @@
-import Mathlib
-import RequestProject.PiBase.Constructors
-import RequestProject.PiBase.Spaces.Ordinals
-import RequestProject.PiBase.Spaces.Batch07
+module
+
+public import Mathlib
+public import PiBase.Constructors
+public import PiBase.Spaces.Ordinals
+public import PiBase.Spaces.Batch07
 
 /-!
 # pi-base spaces: Batch 11
 
 The radial interval topology and the two-sided long line, both defined as quotients.
 -/
+
+@[expose] public section
 
 namespace PiBase
 
