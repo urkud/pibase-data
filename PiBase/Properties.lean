@@ -17,7 +17,8 @@ definition on the website. Some caveats:
   while Mathlib's `PathConnectedSpace` requires nonemptiness, so it is not linked.
 
 These links should eventually move to Mathlib as `@[pibase topology Pxxxxxx]` attributes
-(as was done for `BaireSpace`/P000064); delete a line here once that happens.
+(as was done for `BaireSpace`/P000064), see leanprover-community/mathlib4#47238.
+Once that PR lands, delete this file and rerun `lake exe pibase export`.
 -/
 
 pibase_link P000001 T0Space
