@@ -11,7 +11,8 @@ lake build
 ## Layout
 
 - `PiBase/Spaces/<SpaceName>.lean`: one file per space.
-- `PiBase/Theorems/<TheoremName>.lean`: one file per theorem.
+- `PiBase/Spaces/Common/<Name>.lean`: auxiliary constructions used by several spaces.
+- `PiBase/Theorems/<TheoremName>.lean`: one file per theorem (none yet).
 - `PiBase/Properties.lean`: links π-Base properties to existing Mathlib predicates.
 - `PiBase/Constructors.lean`: topologies shared by several spaces (particular point, Fort, …).
 - `PiBase/Unformalized.lean`: notes on why some entries are not formalized (yet).
