@@ -15,7 +15,7 @@ namespace PiBase
 
 /-- Continuum ⇒ Connected -/
 @[pibase topology T000483]
-theorem preconnectedSpace_of_continuumSpace (X : Type*) [TopologicalSpace X] [PiBase.ContinuumSpace X] :
+theorem preconnectedSpace_of_continuumSpace (X : Type*) [TopologicalSpace X] [ContinuumSpace X] :
     PreconnectedSpace X :=
   inferInstance
 

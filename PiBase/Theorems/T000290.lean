@@ -16,8 +16,9 @@ namespace PiBase
 
 /-- Topological $n$-manifold with boundary ⇒ Locally an $n$-Euclidean half-space -/
 @[pibase topology T000290]
-theorem locallyNEuclideanHalfSpace_of_topologicalManifoldWithBoundary (X : Type*) [TopologicalSpace X] [PiBase.TopologicalManifoldWithBoundary X] :
-    PiBase.LocallyNEuclideanHalfSpace X :=
+theorem locallyNEuclideanHalfSpace_of_topologicalManifoldWithBoundary (X : Type*)
+    [TopologicalSpace X] [TopologicalManifoldWithBoundary X] :
+    LocallyNEuclideanHalfSpace X :=
   inferInstance
 
 end PiBase

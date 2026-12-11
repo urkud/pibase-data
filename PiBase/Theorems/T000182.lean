@@ -16,8 +16,9 @@ namespace PiBase
 
 /-- $\aleph$-space ⇒ Has a $\sigma$-locally finite $k$-network -/
 @[pibase topology T000182]
-theorem hasSigmaLocallyFiniteKNetwork_of_alephSpace (X : Type*) [TopologicalSpace X] [PiBase.AlephSpace X] :
-    PiBase.HasSigmaLocallyFiniteKNetwork X :=
+theorem hasSigmaLocallyFiniteKNetwork_of_alephSpace (X : Type*) [TopologicalSpace X]
+    [AlephSpace X] :
+    HasSigmaLocallyFiniteKNetwork X :=
   inferInstance
 
 end PiBase

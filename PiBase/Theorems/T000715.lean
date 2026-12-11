@@ -16,8 +16,8 @@ namespace PiBase
 
 /-- Moore space ⇒ Developable -/
 @[pibase topology T000715]
-theorem developableSpace_of_mooreSpace (X : Type*) [TopologicalSpace X] [PiBase.MooreSpace X] :
-    PiBase.DevelopableSpace X :=
+theorem developableSpace_of_mooreSpace (X : Type*) [TopologicalSpace X] [MooreSpace X] :
+    DevelopableSpace X :=
   inferInstance
 
 end PiBase

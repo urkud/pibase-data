@@ -16,8 +16,9 @@ namespace PiBase
 
 /-- Topological $n$-manifold ⇒ Locally $n$-Euclidean -/
 @[pibase topology T000025]
-theorem locallyNEuclideanSpace_of_topologicalManifold (X : Type*) [TopologicalSpace X] [PiBase.TopologicalManifold X] :
-    PiBase.LocallyNEuclideanSpace X :=
+theorem locallyNEuclideanSpace_of_topologicalManifold (X : Type*) [TopologicalSpace X]
+    [TopologicalManifold X] :
+    LocallyNEuclideanSpace X :=
   inferInstance
 
 end PiBase

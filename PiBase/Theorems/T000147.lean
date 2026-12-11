@@ -16,8 +16,8 @@ namespace PiBase
 
 /-- $\sigma$-space ⇒ Has a $\sigma$-locally finite network -/
 @[pibase topology T000147]
-theorem hasSigmaLocallyFiniteNetwork_of_sigmaSpace (X : Type*) [TopologicalSpace X] [PiBase.SigmaSpace X] :
-    PiBase.HasSigmaLocallyFiniteNetwork X :=
+theorem hasSigmaLocallyFiniteNetwork_of_sigmaSpace (X : Type*) [TopologicalSpace X] [SigmaSpace X] :
+    HasSigmaLocallyFiniteNetwork X :=
   inferInstance
 
 end PiBase

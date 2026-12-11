@@ -14,7 +14,8 @@ namespace PiBase
 
 /-- Weakly locally compact ⇒ $k_1$-space -/
 @[pibase topology T000058]
-theorem compactlyCoherentSpace_of_weaklyLocallyCompactSpace (X : Type*) [TopologicalSpace X] [WeaklyLocallyCompactSpace X] :
+theorem compactlyCoherentSpace_of_weaklyLocallyCompactSpace (X : Type*) [TopologicalSpace X]
+    [WeaklyLocallyCompactSpace X] :
     CompactlyCoherentSpace X :=
   inferInstance
 

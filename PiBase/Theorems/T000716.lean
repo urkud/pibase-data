@@ -15,7 +15,7 @@ namespace PiBase
 
 /-- Moore space ⇒ $T_3$ -/
 @[pibase topology T000716]
-theorem t3Space_of_mooreSpace (X : Type*) [TopologicalSpace X] [PiBase.MooreSpace X] :
+theorem t3Space_of_mooreSpace (X : Type*) [TopologicalSpace X] [MooreSpace X] :
     T3Space X :=
   inferInstance
 

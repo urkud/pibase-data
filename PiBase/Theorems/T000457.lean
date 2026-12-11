@@ -15,7 +15,7 @@ namespace PiBase
 
 /-- Corson compact ⇒ Compact -/
 @[pibase topology T000457]
-theorem compactSpace_of_corsonCompactSpace (X : Type*) [TopologicalSpace X] [PiBase.CorsonCompactSpace X] :
+theorem compactSpace_of_corsonCompactSpace (X : Type*) [TopologicalSpace X] [CorsonCompactSpace X] :
     CompactSpace X :=
   inferInstance
 

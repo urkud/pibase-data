@@ -15,7 +15,7 @@ namespace PiBase
 
 /-- $\sigma$-space ⇒ $T_3$ -/
 @[pibase topology T000084]
-theorem t3Space_of_sigmaSpace (X : Type*) [TopologicalSpace X] [PiBase.SigmaSpace X] :
+theorem t3Space_of_sigmaSpace (X : Type*) [TopologicalSpace X] [SigmaSpace X] :
     T3Space X :=
   inferInstance
 

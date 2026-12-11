@@ -14,7 +14,8 @@ namespace PiBase
 
 /-- First countable ⇒ Fréchet Urysohn -/
 @[pibase topology T000183]
-theorem frechetUrysohnSpace_of_firstCountableTopology (X : Type*) [TopologicalSpace X] [FirstCountableTopology X] :
+theorem frechetUrysohnSpace_of_firstCountableTopology (X : Type*) [TopologicalSpace X]
+    [FirstCountableTopology X] :
     FrechetUrysohnSpace X :=
   inferInstance
 

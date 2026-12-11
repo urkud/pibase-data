@@ -14,7 +14,8 @@ namespace PiBase
 
 /-- Second countable ⇒ First countable -/
 @[pibase topology T000270]
-theorem firstCountableTopology_of_secondCountableTopology (X : Type*) [TopologicalSpace X] [SecondCountableTopology X] :
+theorem firstCountableTopology_of_secondCountableTopology (X : Type*) [TopologicalSpace X]
+    [SecondCountableTopology X] :
     FirstCountableTopology X :=
   inferInstance
 

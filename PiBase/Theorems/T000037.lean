@@ -14,7 +14,8 @@ namespace PiBase
 
 /-- Normal ∧ $R_0$ ⇒ Completely regular -/
 @[pibase topology T000037]
-theorem completelyRegularSpace_of_normalSpace_of_r0Space (X : Type*) [TopologicalSpace X] [NormalSpace X] [R0Space X] :
+theorem completelyRegularSpace_of_normalSpace_of_r0Space (X : Type*) [TopologicalSpace X]
+    [NormalSpace X] [R0Space X] :
     CompletelyRegularSpace X :=
   inferInstance
 

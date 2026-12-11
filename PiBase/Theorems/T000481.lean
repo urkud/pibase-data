@@ -15,7 +15,7 @@ namespace PiBase
 
 /-- Continuum ⇒ $T_2$ -/
 @[pibase topology T000481]
-theorem t2Space_of_continuumSpace (X : Type*) [TopologicalSpace X] [PiBase.ContinuumSpace X] :
+theorem t2Space_of_continuumSpace (X : Type*) [TopologicalSpace X] [ContinuumSpace X] :
     T2Space X :=
   inferInstance
 

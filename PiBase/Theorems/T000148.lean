@@ -14,7 +14,8 @@ namespace PiBase
 
 /-- Regular ∧ $T_0$ ⇒ $T_3$ -/
 @[pibase topology T000148]
-theorem t3Space_of_regularSpace_of_t0Space (X : Type*) [TopologicalSpace X] [RegularSpace X] [T0Space X] :
+theorem t3Space_of_regularSpace_of_t0Space (X : Type*) [TopologicalSpace X] [RegularSpace X]
+    [T0Space X] :
     T3Space X :=
   inferInstance
 

@@ -15,7 +15,7 @@ namespace PiBase
 
 /-- Stone space ⇒ Totally separated -/
 @[pibase topology T000532]
-theorem totallySeparatedSpace_of_stoneSpace (X : Type*) [TopologicalSpace X] [PiBase.StoneSpace X] :
+theorem totallySeparatedSpace_of_stoneSpace (X : Type*) [TopologicalSpace X] [StoneSpace X] :
     TotallySeparatedSpace X :=
   inferInstance
 

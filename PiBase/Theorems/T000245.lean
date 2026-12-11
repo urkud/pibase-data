@@ -14,7 +14,8 @@ namespace PiBase
 
 /-- Locally compact ⇒ Weakly locally compact -/
 @[pibase topology T000245]
-theorem weaklyLocallyCompactSpace_of_locallyCompactSpace (X : Type*) [TopologicalSpace X] [LocallyCompactSpace X] :
+theorem weaklyLocallyCompactSpace_of_locallyCompactSpace (X : Type*) [TopologicalSpace X]
+    [LocallyCompactSpace X] :
     WeaklyLocallyCompactSpace X :=
   inferInstance
 

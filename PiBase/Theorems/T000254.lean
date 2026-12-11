@@ -14,7 +14,8 @@ namespace PiBase
 
 /-- Hereditarily Lindelöf ⇒ Lindelöf -/
 @[pibase topology T000254]
-theorem lindelofSpace_of_hereditarilyLindelofSpace (X : Type*) [TopologicalSpace X] [HereditarilyLindelofSpace X] :
+theorem lindelofSpace_of_hereditarilyLindelofSpace (X : Type*) [TopologicalSpace X]
+    [HereditarilyLindelofSpace X] :
     LindelofSpace X :=
   inferInstance
 

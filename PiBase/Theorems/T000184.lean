@@ -14,7 +14,8 @@ namespace PiBase
 
 /-- Fréchet Urysohn ⇒ Sequential -/
 @[pibase topology T000184]
-theorem sequentialSpace_of_frechetUrysohnSpace (X : Type*) [TopologicalSpace X] [FrechetUrysohnSpace X] :
+theorem sequentialSpace_of_frechetUrysohnSpace (X : Type*) [TopologicalSpace X]
+    [FrechetUrysohnSpace X] :
     SequentialSpace X :=
   inferInstance
 

@@ -16,8 +16,8 @@ namespace PiBase
 
 /-- Cosmic ⇒ Has a countable network -/
 @[pibase topology T000055]
-theorem hasCountableNetwork_of_cosmicSpace (X : Type*) [TopologicalSpace X] [PiBase.CosmicSpace X] :
-    PiBase.HasCountableNetwork X :=
+theorem hasCountableNetwork_of_cosmicSpace (X : Type*) [TopologicalSpace X] [CosmicSpace X] :
+    HasCountableNetwork X :=
   inferInstance
 
 end PiBase

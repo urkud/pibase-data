@@ -15,7 +15,7 @@ namespace PiBase
 
 /-- Sober ⇒ $T_0$ -/
 @[pibase topology T000174]
-theorem t0Space_of_soberSpace (X : Type*) [TopologicalSpace X] [PiBase.SoberSpace X] :
+theorem t0Space_of_soberSpace (X : Type*) [TopologicalSpace X] [SoberSpace X] :
     T0Space X :=
   inferInstance
 

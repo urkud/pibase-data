@@ -14,7 +14,8 @@ namespace PiBase
 
 /-- Sequentially compact ⇒ Countably compact -/
 @[pibase topology T000003]
-theorem countablyCompactSpace_of_seqCompactSpace (X : Type*) [TopologicalSpace X] [SeqCompactSpace X] :
+theorem countablyCompactSpace_of_seqCompactSpace (X : Type*) [TopologicalSpace X]
+    [SeqCompactSpace X] :
     CountablyCompactSpace X :=
   inferInstance
 

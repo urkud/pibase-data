@@ -14,7 +14,8 @@ namespace PiBase
 
 /-- Polish ⇒ Completely metrizable -/
 @[pibase topology T000200]
-theorem isCompletelyMetrizableSpace_of_polishSpace (X : Type*) [TopologicalSpace X] [PolishSpace X] :
+theorem isCompletelyMetrizableSpace_of_polishSpace (X : Type*) [TopologicalSpace X]
+    [PolishSpace X] :
     TopologicalSpace.IsCompletelyMetrizableSpace X :=
   inferInstance
 

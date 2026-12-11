@@ -15,7 +15,8 @@ namespace PiBase
 
 /-- Exhaustible by compacts ⇒ Weakly locally compact -/
 @[pibase topology T000008]
-theorem weaklyLocallyCompactSpace_of_exhaustibleByCompacts (X : Type*) [TopologicalSpace X] [PiBase.ExhaustibleByCompacts X] :
+theorem weaklyLocallyCompactSpace_of_exhaustibleByCompacts (X : Type*) [TopologicalSpace X]
+    [ExhaustibleByCompacts X] :
     WeaklyLocallyCompactSpace X :=
   inferInstance
 

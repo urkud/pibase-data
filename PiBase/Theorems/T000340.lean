@@ -15,7 +15,8 @@ namespace PiBase
 
 /-- Topological $n$-manifold with boundary ⇒ Second countable -/
 @[pibase topology T000340]
-theorem secondCountableTopology_of_topologicalManifoldWithBoundary (X : Type*) [TopologicalSpace X] [PiBase.TopologicalManifoldWithBoundary X] :
+theorem secondCountableTopology_of_topologicalManifoldWithBoundary (X : Type*)
+    [TopologicalSpace X] [TopologicalManifoldWithBoundary X] :
     SecondCountableTopology X :=
   inferInstance
 

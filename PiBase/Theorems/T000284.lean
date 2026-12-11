@@ -14,7 +14,8 @@ namespace PiBase
 
 /-- Alexandrov ⇒ Locally compact -/
 @[pibase topology T000284]
-theorem locallyCompactSpace_of_alexandrovDiscrete (X : Type*) [TopologicalSpace X] [AlexandrovDiscrete X] :
+theorem locallyCompactSpace_of_alexandrovDiscrete (X : Type*) [TopologicalSpace X]
+    [AlexandrovDiscrete X] :
     LocallyCompactSpace X :=
   inferInstance
 

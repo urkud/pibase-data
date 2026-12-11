@@ -15,7 +15,8 @@ namespace PiBase
 
 /-- Biconnected ⇒ Connected -/
 @[pibase topology T000078]
-theorem preconnectedSpace_of_biconnectedSpace (X : Type*) [TopologicalSpace X] [PiBase.BiconnectedSpace X] :
+theorem preconnectedSpace_of_biconnectedSpace (X : Type*) [TopologicalSpace X]
+    [BiconnectedSpace X] :
     PreconnectedSpace X :=
   inferInstance
 

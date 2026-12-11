@@ -15,7 +15,8 @@ namespace PiBase
 
 /-- Topological $n$-manifold with boundary ⇒ $T_2$ -/
 @[pibase topology T000333]
-theorem t2Space_of_topologicalManifoldWithBoundary (X : Type*) [TopologicalSpace X] [PiBase.TopologicalManifoldWithBoundary X] :
+theorem t2Space_of_topologicalManifoldWithBoundary (X : Type*) [TopologicalSpace X]
+    [TopologicalManifoldWithBoundary X] :
     T2Space X :=
   inferInstance
 

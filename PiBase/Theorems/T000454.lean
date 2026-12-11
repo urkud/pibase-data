@@ -15,7 +15,7 @@ namespace PiBase
 
 /-- Countably infinite ⇒ Countable -/
 @[pibase topology T000454]
-theorem countable_of_countablyInfinite (X : Type*) [TopologicalSpace X] [PiBase.CountablyInfinite X] :
+theorem countable_of_countablyInfinite (X : Type*) [TopologicalSpace X] [CountablyInfinite X] :
     Countable X :=
   inferInstance
 

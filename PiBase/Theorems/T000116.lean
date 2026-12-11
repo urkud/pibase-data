@@ -16,8 +16,8 @@ namespace PiBase
 
 /-- $\aleph_0$-space ⇒ Has a countable $k$-network -/
 @[pibase topology T000116]
-theorem hasCountableKNetwork_of_alephZeroSpace (X : Type*) [TopologicalSpace X] [PiBase.AlephZeroSpace X] :
-    PiBase.HasCountableKNetwork X :=
+theorem hasCountableKNetwork_of_alephZeroSpace (X : Type*) [TopologicalSpace X] [AlephZeroSpace X] :
+    HasCountableKNetwork X :=
   inferInstance
 
 end PiBase

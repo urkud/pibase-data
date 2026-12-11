@@ -15,7 +15,7 @@ namespace PiBase
 
 /-- Stonean ⇒ Extremally disconnected -/
 @[pibase topology T000803]
-theorem extremallyDisconnected_of_stoneanSpace (X : Type*) [TopologicalSpace X] [PiBase.StoneanSpace X] :
+theorem extremallyDisconnected_of_stoneanSpace (X : Type*) [TopologicalSpace X] [StoneanSpace X] :
     ExtremallyDisconnected X :=
   inferInstance
 

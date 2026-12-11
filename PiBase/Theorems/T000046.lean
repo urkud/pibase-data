@@ -14,7 +14,8 @@ namespace PiBase
 
 /-- Totally separated ⇒ Totally disconnected -/
 @[pibase topology T000046]
-theorem totallyDisconnectedSpace_of_totallySeparatedSpace (X : Type*) [TopologicalSpace X] [TotallySeparatedSpace X] :
+theorem totallyDisconnectedSpace_of_totallySeparatedSpace (X : Type*) [TopologicalSpace X]
+    [TotallySeparatedSpace X] :
     TotallyDisconnectedSpace X :=
   inferInstance
 

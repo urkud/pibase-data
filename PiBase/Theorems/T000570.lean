@@ -15,7 +15,7 @@ namespace PiBase
 
 /-- Proximal ⇒ Completely regular -/
 @[pibase topology T000570]
-theorem completelyRegularSpace_of_proximalSpace (X : Type*) [TopologicalSpace X] [PiBase.ProximalSpace X] :
+theorem completelyRegularSpace_of_proximalSpace (X : Type*) [TopologicalSpace X] [ProximalSpace X] :
     CompletelyRegularSpace X :=
   inferInstance
 

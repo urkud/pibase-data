@@ -14,7 +14,8 @@ namespace PiBase
 
 /-- $k_2$-space ⇒ $k_1$-space -/
 @[pibase topology T000325]
-theorem compactlyCoherentSpace_of_compactlyGeneratedSpace (X : Type*) [TopologicalSpace X] [CompactlyGeneratedSpace X] :
+theorem compactlyCoherentSpace_of_compactlyGeneratedSpace (X : Type*) [TopologicalSpace X]
+    [CompactlyGeneratedSpace X] :
     CompactlyCoherentSpace X :=
   inferInstance
 

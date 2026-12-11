@@ -14,7 +14,8 @@ namespace PiBase
 
 /-- Hyperconnected ⇒ Extremally disconnected -/
 @[pibase topology T000096]
-theorem extremallyDisconnected_of_preirreducibleSpace (X : Type*) [TopologicalSpace X] [PreirreducibleSpace X] :
+theorem extremallyDisconnected_of_preirreducibleSpace (X : Type*) [TopologicalSpace X]
+    [PreirreducibleSpace X] :
     ExtremallyDisconnected X :=
   inferInstance
 

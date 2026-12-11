@@ -16,8 +16,8 @@ namespace PiBase
 
 /-- Fully $T_4$ ⇒ Fully normal -/
 @[pibase topology T000337]
-theorem fullyNormalSpace_of_fullyT4Space (X : Type*) [TopologicalSpace X] [PiBase.FullyT4Space X] :
-    PiBase.FullyNormalSpace X :=
+theorem fullyNormalSpace_of_fullyT4Space (X : Type*) [TopologicalSpace X] [FullyT4Space X] :
+    FullyNormalSpace X :=
   inferInstance
 
 end PiBase

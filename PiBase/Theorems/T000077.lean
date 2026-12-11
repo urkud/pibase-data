@@ -14,7 +14,8 @@ namespace PiBase
 
 /-- Completely metrizable ⇒ Metrizable -/
 @[pibase topology T000077]
-theorem metrizableSpace_of_isCompletelyMetrizableSpace (X : Type*) [TopologicalSpace X] [TopologicalSpace.IsCompletelyMetrizableSpace X] :
+theorem metrizableSpace_of_isCompletelyMetrizableSpace (X : Type*) [TopologicalSpace X]
+    [TopologicalSpace.IsCompletelyMetrizableSpace X] :
     TopologicalSpace.MetrizableSpace X :=
   inferInstance
 

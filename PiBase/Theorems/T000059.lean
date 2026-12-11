@@ -14,7 +14,8 @@ namespace PiBase
 
 /-- Sequential ⇒ $k_2$-space -/
 @[pibase topology T000059]
-theorem compactlyGeneratedSpace_of_sequentialSpace (X : Type*) [TopologicalSpace X] [SequentialSpace X] :
+theorem compactlyGeneratedSpace_of_sequentialSpace (X : Type*) [TopologicalSpace X]
+    [SequentialSpace X] :
     CompactlyGeneratedSpace X :=
   inferInstance
 

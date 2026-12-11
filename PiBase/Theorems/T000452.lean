@@ -15,7 +15,7 @@ namespace PiBase
 
 /-- Has a cut point ⇒ Connected -/
 @[pibase topology T000452]
-theorem preconnectedSpace_of_hasCutPoint (X : Type*) [TopologicalSpace X] [PiBase.HasCutPoint X] :
+theorem preconnectedSpace_of_hasCutPoint (X : Type*) [TopologicalSpace X] [HasCutPoint X] :
     PreconnectedSpace X :=
   inferInstance
 

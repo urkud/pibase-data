@@ -14,7 +14,8 @@ namespace PiBase
 
 /-- Pseudometrizable ⇒ Perfectly normal -/
 @[pibase topology T000268]
-theorem perfectlyNormalSpace_of_pseudoMetrizableSpace (X : Type*) [TopologicalSpace X] [TopologicalSpace.PseudoMetrizableSpace X] :
+theorem perfectlyNormalSpace_of_pseudoMetrizableSpace (X : Type*) [TopologicalSpace X]
+    [TopologicalSpace.PseudoMetrizableSpace X] :
     PerfectlyNormalSpace X :=
   inferInstance
 

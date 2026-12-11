@@ -15,7 +15,7 @@ namespace PiBase
 
 /-- Dowker ⇒ $T_4$ -/
 @[pibase topology T000157]
-theorem t4Space_of_dowkerSpace (X : Type*) [TopologicalSpace X] [PiBase.DowkerSpace X] :
+theorem t4Space_of_dowkerSpace (X : Type*) [TopologicalSpace X] [DowkerSpace X] :
     T4Space X :=
   inferInstance
 

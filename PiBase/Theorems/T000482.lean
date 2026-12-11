@@ -15,7 +15,7 @@ namespace PiBase
 
 /-- Continuum ⇒ Compact -/
 @[pibase topology T000482]
-theorem compactSpace_of_continuumSpace (X : Type*) [TopologicalSpace X] [PiBase.ContinuumSpace X] :
+theorem compactSpace_of_continuumSpace (X : Type*) [TopologicalSpace X] [ContinuumSpace X] :
     CompactSpace X :=
   inferInstance
 

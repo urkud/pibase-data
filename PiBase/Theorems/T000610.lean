@@ -15,7 +15,7 @@ namespace PiBase
 
 /-- Čech complete ⇒ $T_{3 \\frac{1}{2}}$ -/
 @[pibase topology T000610]
-theorem t35Space_of_cechCompleteSpace (X : Type*) [TopologicalSpace X] [PiBase.CechCompleteSpace X] :
+theorem t35Space_of_cechCompleteSpace (X : Type*) [TopologicalSpace X] [CechCompleteSpace X] :
     T35Space X :=
   inferInstance
 

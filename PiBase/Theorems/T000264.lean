@@ -14,7 +14,8 @@ namespace PiBase
 
 /-- Metrizable ⇒ Pseudometrizable -/
 @[pibase topology T000264]
-theorem pseudoMetrizableSpace_of_metrizableSpace (X : Type*) [TopologicalSpace X] [TopologicalSpace.MetrizableSpace X] :
+theorem pseudoMetrizableSpace_of_metrizableSpace (X : Type*) [TopologicalSpace X]
+    [TopologicalSpace.MetrizableSpace X] :
     TopologicalSpace.PseudoMetrizableSpace X :=
   inferInstance
 

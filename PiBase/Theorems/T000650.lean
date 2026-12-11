@@ -14,7 +14,8 @@ namespace PiBase
 
 /-- Noetherian ⇒ Compact -/
 @[pibase topology T000650]
-theorem compactSpace_of_noetherianSpace (X : Type*) [TopologicalSpace X] [TopologicalSpace.NoetherianSpace X] :
+theorem compactSpace_of_noetherianSpace (X : Type*) [TopologicalSpace X]
+    [TopologicalSpace.NoetherianSpace X] :
     CompactSpace X :=
   inferInstance
 

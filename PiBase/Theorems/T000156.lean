@@ -14,7 +14,8 @@ namespace PiBase
 
 /-- Perfectly normal ⇒ Completely normal -/
 @[pibase topology T000156]
-theorem completelyNormalSpace_of_perfectlyNormalSpace (X : Type*) [TopologicalSpace X] [PerfectlyNormalSpace X] :
+theorem completelyNormalSpace_of_perfectlyNormalSpace (X : Type*) [TopologicalSpace X]
+    [PerfectlyNormalSpace X] :
     CompletelyNormalSpace X :=
   inferInstance
 

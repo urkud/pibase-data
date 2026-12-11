@@ -10,7 +10,7 @@ then rerun `lake exe pibase unformalized`.
 |---|---|---|
 | spaces | 195 | 222 |
 | properties | 243 | 243 |
-| theorems | 98 | 906 |
+| theorems | 150 | 906 |
 | traits (asserted) | 61 | 2102 |
 
 ## Spaces (27)
@@ -50,18 +50,13 @@ then rerun `lake exe pibase unformalized`.
 | uid | name | notes |
 |---|---|---|
 
-## Theorems (808)
+## Theorems (756)
 
 | uid | statement | notes |
 |---|---|---|
-| [T000002](https://topology.pi-base.org/theorems/T000002) | Countably compact ⇒ Weakly countably compact |  |
 | [T000004](https://topology.pi-base.org/theorems/T000004) | Countably compact ⇒ Pseudocompact |  |
 | [T000005](https://topology.pi-base.org/theorems/T000005) | Exhaustible by compacts ⇒ Hemicompact |  |
-| [T000006](https://topology.pi-base.org/theorems/T000006) | Compact ⇒ Locally relatively compact |  |
-| [T000007](https://topology.pi-base.org/theorems/T000007) | Locally relatively compact ⇒ Weakly locally compact |  |
-| [T000009](https://topology.pi-base.org/theorems/T000009) | Compact ⇒ Exhaustible by compacts |  |
 | [T000010](https://topology.pi-base.org/theorems/T000010) | Extremally disconnected ∧ Locally Hausdorff ⇒ Sequentially discrete |  |
-| [T000011](https://topology.pi-base.org/theorems/T000011) | Has a countable $k$-network ⇒ Has a countable network |  |
 | [T000012](https://topology.pi-base.org/theorems/T000012) | Fully normal ⇒ Paracompact |  |
 | [T000013](https://topology.pi-base.org/theorems/T000013) | Compact ⇒ Strongly paracompact |  |
 | [T000014](https://topology.pi-base.org/theorems/T000014) | Paracompact ⇒ Metacompact |  |
@@ -71,7 +66,6 @@ then rerun `lake exe pibase unformalized`.
 | [T000018](https://topology.pi-base.org/theorems/T000018) | Countably paracompact ⇒ Countably metacompact |  |
 | [T000019](https://topology.pi-base.org/theorems/T000019) | $T_1$ ∧ Weakly countably compact ⇒ Countably compact |  |
 | [T000020](https://topology.pi-base.org/theorems/T000020) | Pseudometrizable ⇒ Has a $\sigma$-locally finite base |  |
-| [T000021](https://topology.pi-base.org/theorems/T000021) | Separable ⇒ Countable chain condition |  |
 | [T000022](https://topology.pi-base.org/theorems/T000022) | Anticompact ∧ Countable ⇒ Has a countable $k$-network |  |
 | [T000023](https://topology.pi-base.org/theorems/T000023) | Regular ∧ Has a $\sigma$-locally finite base ⇒ Pseudometrizable |  |
 | [T000024](https://topology.pi-base.org/theorems/T000024) | Meta-Lindelöf ∧ Separable ⇒ Lindelöf |  |
@@ -79,16 +73,10 @@ then rerun `lake exe pibase unformalized`.
 | [T000028](https://topology.pi-base.org/theorems/T000028) | $T_2$ ∧ Countably compact ∧ First countable ⇒ $T_3$ |  |
 | [T000029](https://topology.pi-base.org/theorems/T000029) | Has a countable network ⇒ Has a $\sigma$-locally finite network |  |
 | [T000030](https://topology.pi-base.org/theorems/T000030) | Regular ∧ Lindelöf ⇒ Strongly paracompact |  |
-| [T000031](https://topology.pi-base.org/theorems/T000031) | Locally $n$-Euclidean ∧ $T_2$ ∧ Second countable ⇒ Topological $n$-manifold |  |
 | [T000034](https://topology.pi-base.org/theorems/T000034) | Has a $\sigma$-locally finite $k$-network ⇒ Has a $\sigma$-locally finite network |  |
 | [T000038](https://topology.pi-base.org/theorems/T000038) | Ultraconnected ⇒ Path connected |  |
-| [T000039](https://topology.pi-base.org/theorems/T000039) | Injectively path connected ⇒ Path connected |  |
-| [T000040](https://topology.pi-base.org/theorems/T000040) | Path connected ⇒ Connected |  |
-| [T000041](https://topology.pi-base.org/theorems/T000041) | Has a dispersion point ⇒ ¬(Empty) |  |
 | [T000043](https://topology.pi-base.org/theorems/T000043) | $T_1$ ∧ Scattered ⇒ Totally disconnected |  |
 | [T000044](https://topology.pi-base.org/theorems/T000044) | Partition topology ⇒ Extremally disconnected |  |
-| [T000047](https://topology.pi-base.org/theorems/T000047) | Totally disconnected ⇒ Totally path disconnected |  |
-| [T000048](https://topology.pi-base.org/theorems/T000048) | Totally separated ⇒ Functionally Hausdorff |  |
 | [T000049](https://topology.pi-base.org/theorems/T000049) | Totally path disconnected ⇒ $T_1$ |  |
 | [T000050](https://topology.pi-base.org/theorems/T000050) | $T_2$ ∧ Separable ⇒ Cardinality $\leq 2^{\mathfrak c}$ |  |
 | [T000051](https://topology.pi-base.org/theorems/T000051) | Hyperconnected ⇒ Locally connected |  |
@@ -98,22 +86,17 @@ then rerun `lake exe pibase unformalized`.
 | [T000056](https://topology.pi-base.org/theorems/T000056) | Pseudometrizable ⇒ Fully normal |  |
 | [T000057](https://topology.pi-base.org/theorems/T000057) | Locally pseudometrizable ⇒ First countable |  |
 | [T000060](https://topology.pi-base.org/theorems/T000060) | $k_1$-space ∧ $k_1$-Hausdorff ⇒ $k_3$-space |  |
-| [T000061](https://topology.pi-base.org/theorems/T000061) | Has a countable network ∧ $T_3$ ⇒ Cosmic |  |
 | [T000062](https://topology.pi-base.org/theorems/T000062) | Has a $\sigma$-locally finite base ∧ Weakly Lindelöf ⇒ Second countable |  |
 | [T000063](https://topology.pi-base.org/theorems/T000063) | Locally injectively path connected ⇒ Locally path connected |  |
 | [T000065](https://topology.pi-base.org/theorems/T000065) | Weakly locally compact ∧ Metrizable ⇒ Completely metrizable |  |
 | [T000066](https://topology.pi-base.org/theorems/T000066) | LOTS ⇒ GO-space |  |
-| [T000067](https://topology.pi-base.org/theorems/T000067) | Countable ⇒ Cardinality $\lt\mathfrak c$ |  |
-| [T000068](https://topology.pi-base.org/theorems/T000068) | Cardinality $\lt\mathfrak c$ ⇒ Cardinality $\leq\mathfrak c$ |  |
 | [T000069](https://topology.pi-base.org/theorems/T000069) | CGWH ⇒ $k_3$-space |  |
 | [T000070](https://topology.pi-base.org/theorems/T000070) | $k_3$-space ⇒ $T_1$ |  |
 | [T000071](https://topology.pi-base.org/theorems/T000071) | Hyperconnected ⇒ Strongly connected |  |
 | [T000072](https://topology.pi-base.org/theorems/T000072) | Ultraconnected ⇒ Collectionwise normal |  |
 | [T000073](https://topology.pi-base.org/theorems/T000073) | Zero dimensional ∧ $T_0$ ⇒ Totally separated |  |
-| [T000074](https://topology.pi-base.org/theorems/T000074) | Countable ⇒ $\sigma$-compact |  |
 | [T000075](https://topology.pi-base.org/theorems/T000075) | Injectively path connected ∧ Has multiple points ⇒ ¬(Cardinality $\lt\mathfrak c$) |  |
 | [T000076](https://topology.pi-base.org/theorems/T000076) | Strongly connected ⇒ Pseudocompact |  |
-| [T000079](https://topology.pi-base.org/theorems/T000079) | Strongly connected ⇒ Connected |  |
 | [T000080](https://topology.pi-base.org/theorems/T000080) | Functionally Hausdorff ∧ Has multiple points ⇒ ¬(Strongly connected) |  |
 | [T000081](https://topology.pi-base.org/theorems/T000081) | Weakly locally compact ∧ KC ⇒ Locally relatively compact |  |
 | [T000082](https://topology.pi-base.org/theorems/T000082) | Locally a Euclidean half-space ⇒ Locally arc connected |  |
@@ -129,25 +112,17 @@ then rerun `lake exe pibase unformalized`.
 | [T000094](https://topology.pi-base.org/theorems/T000094) | Injectively path connected ∧ Has multiple points ⇒ ¬(Biconnected) |  |
 | [T000095](https://topology.pi-base.org/theorems/T000095) | Connected ∧ Has open path components ⇒ Path connected |  |
 | [T000097](https://topology.pi-base.org/theorems/T000097) | Extremally disconnected ∧ Connected ⇒ Hyperconnected |  |
-| [T000101](https://topology.pi-base.org/theorems/T000101) | $T_1$ ∧ Completely normal ⇒ $T_5$ |  |
-| [T000102](https://topology.pi-base.org/theorems/T000102) | First countable ⇒ Well-based |  |
 | [T000103](https://topology.pi-base.org/theorems/T000103) | Well-based ⇒ Radial |  |
-| [T000105](https://topology.pi-base.org/theorems/T000105) | $T_1$ ∧ Fully normal ⇒ Fully $T_4$ |  |
-| [T000106](https://topology.pi-base.org/theorems/T000106) | Lindelöf ∧ Countably compact ⇒ Compact |  |
 | [T000107](https://topology.pi-base.org/theorems/T000107) | Countably compact ∧ Meta-Lindelöf ⇒ Compact |  |
 | [T000108](https://topology.pi-base.org/theorems/T000108) | Has open connected components ∧ Totally disconnected ⇒ Discrete |  |
 | [T000109](https://topology.pi-base.org/theorems/T000109) | Ultraconnected ∧ $R_0$ ⇒ Indiscrete |  |
 | [T000110](https://topology.pi-base.org/theorems/T000110) | Normal ∧ Pseudocompact ⇒ Weakly countably compact |  |
 | [T000111](https://topology.pi-base.org/theorems/T000111) | Biconnected ∧ Cardinality $\geq 4$ ⇒ $T_0$ |  |
-| [T000114](https://topology.pi-base.org/theorems/T000114) | $T_{3 \frac{1}{2}}$ ⇒ Functionally Hausdorff |  |
-| [T000117](https://topology.pi-base.org/theorems/T000117) | Has a countable $k$-network ∧ $T_3$ ⇒ $\aleph_0$-space |  |
 | [T000120](https://topology.pi-base.org/theorems/T000120) | Embeddable in $\mathbb R$ ⇒ GO-space |  |
 | [T000123](https://topology.pi-base.org/theorems/T000123) | Lindelöf ∧ Countably paracompact ⇒ Paracompact |  |
 | [T000124](https://topology.pi-base.org/theorems/T000124) | Lindelöf ∧ Countably metacompact ⇒ Metacompact |  |
 | [T000125](https://topology.pi-base.org/theorems/T000125) | GO-space ∧ Compact ⇒ LOTS |  |
-| [T000126](https://topology.pi-base.org/theorems/T000126) | Compact ∧ $T_2$ ∧ Extremally disconnected ⇒ Stonean |  |
 | [T000127](https://topology.pi-base.org/theorems/T000127) | Homogeneous ∧ Lindelöf ∧ Locally Hausdorff ∧ Baire ⇒ $T_2$ |  |
-| [T000128](https://topology.pi-base.org/theorems/T000128) | Lindelöf ⇒ Weakly Lindelöf |  |
 | [T000129](https://topology.pi-base.org/theorems/T000129) | Countable chain condition ⇒ Weakly Lindelöf |  |
 | [T000130](https://topology.pi-base.org/theorems/T000130) | Has a $\sigma$-locally finite base ⇒ First countable |  |
 | [T000131](https://topology.pi-base.org/theorems/T000131) | GO-space ∧ Connected ⇒ LOTS |  |
@@ -156,52 +131,33 @@ then rerun `lake exe pibase unformalized`.
 | [T000134](https://topology.pi-base.org/theorems/T000134) | Baire ∧ ¬(Empty) ⇒ ¬(Meager) |  |
 | [T000135](https://topology.pi-base.org/theorems/T000135) | Strongly Choquet ⇒ Baire |  |
 | [T000137](https://topology.pi-base.org/theorems/T000137) | Has a $\sigma$-locally finite base ⇒ Has a $\sigma$-locally finite $k$-network |  |
-| [T000138](https://topology.pi-base.org/theorems/T000138) | Cardinality $=\mathfrak c$ ⇒ ¬(Cardinality $\lt\mathfrak c$) |  |
-| [T000139](https://topology.pi-base.org/theorems/T000139) | Cardinality $=\mathfrak c$ ⇒ Cardinality $\leq\mathfrak c$ |  |
-| [T000140](https://topology.pi-base.org/theorems/T000140) | Menger ⇒ Lindelöf |  |
 | [T000141](https://topology.pi-base.org/theorems/T000141) | $\sigma$-compact ⇒ Markov Menger |  |
 | [T000142](https://topology.pi-base.org/theorems/T000142) | Countable chain condition ∧ Completely regular ⇒ Cozero complemented |  |
 | [T000143](https://topology.pi-base.org/theorems/T000143) | Door ⇒ $T_0$ |  |
-| [T000144](https://topology.pi-base.org/theorems/T000144) | Discrete ⇒ Door |  |
 | [T000145](https://topology.pi-base.org/theorems/T000145) | Door ∧ $T_2$ ⇒ Scattered |  |
-| [T000150](https://topology.pi-base.org/theorems/T000150) | Has a $\sigma$-locally finite network ∧ $T_3$ ⇒ $\sigma$-space |  |
-| [T000151](https://topology.pi-base.org/theorems/T000151) | Completely regular ∧ $T_0$ ⇒ $T_{3 \frac{1}{2}}$ |  |
-| [T000153](https://topology.pi-base.org/theorems/T000153) | $T_1$ ∧ Perfectly normal ⇒ $T_6$ |  |
 | [T000155](https://topology.pi-base.org/theorems/T000155) | Regular ⇒ Semiregular |  |
 | [T000158](https://topology.pi-base.org/theorems/T000158) | Dowker ⇒ ¬(Countably paracompact) |  |
 | [T000159](https://topology.pi-base.org/theorems/T000159) | $T_4$ ∧ ¬(Countably paracompact) ⇒ Dowker |  |
-| [T000160](https://topology.pi-base.org/theorems/T000160) | Rothberger ⇒ Menger |  |
-| [T000161](https://topology.pi-base.org/theorems/T000161) | Strategic Menger ⇒ Menger |  |
-| [T000162](https://topology.pi-base.org/theorems/T000162) | Markov Menger ⇒ 2-Markov Menger |  |
-| [T000163](https://topology.pi-base.org/theorems/T000163) | $\sigma$-compact ⇒ $\sigma$-relatively-compact |  |
 | [T000164](https://topology.pi-base.org/theorems/T000164) | Regular ∧ $\sigma$-relatively-compact ⇒ $\sigma$-compact |  |
 | [T000165](https://topology.pi-base.org/theorems/T000165) | Markov Menger ⇒ $\sigma$-relatively-compact |  |
 | [T000166](https://topology.pi-base.org/theorems/T000166) | $\sigma$-relatively-compact ⇒ Markov Menger |  |
 | [T000167](https://topology.pi-base.org/theorems/T000167) | Second countable ∧ Strategic Menger ⇒ Markov Menger |  |
 | [T000168](https://topology.pi-base.org/theorems/T000168) | 2-Markov Menger ⇒ Strategic Menger |  |
-| [T000169](https://topology.pi-base.org/theorems/T000169) | Scattered ⇒ $T_0$ |  |
 | [T000170](https://topology.pi-base.org/theorems/T000170) | $R_1$ ∧ Paracompact ⇒ Fully normal |  |
 | [T000171](https://topology.pi-base.org/theorems/T000171) | Locally a Euclidean half-space ∧ Has multiple points ⇒ ¬(Hyperconnected) |  |
 | [T000172](https://topology.pi-base.org/theorems/T000172) | Locally a Euclidean half-space ⇒ Strongly Choquet |  |
 | [T000173](https://topology.pi-base.org/theorems/T000173) | Locally Hausdorff ⇒ Sober |  |
 | [T000175](https://topology.pi-base.org/theorems/T000175) | Locally a Euclidean half-space ∧ Lindelöf ⇒ Second countable |  |
-| [T000176](https://topology.pi-base.org/theorems/T000176) | Spectral ⇒ Sober |  |
 | [T000177](https://topology.pi-base.org/theorems/T000177) | Pseudometrizable ⇒ Proximal |  |
 | [T000178](https://topology.pi-base.org/theorems/T000178) | Corson compact ⇒ Proximal |  |
 | [T000179](https://topology.pi-base.org/theorems/T000179) | $T_2$ ∧ Compact ∧ Proximal ⇒ Corson compact |  |
 | [T000180](https://topology.pi-base.org/theorems/T000180) | Perfectly normal ⇒ Cozero complemented |  |
-| [T000181](https://topology.pi-base.org/theorems/T000181) | Metrizable ⇒ Locally metrizable |  |
 | [T000185](https://topology.pi-base.org/theorems/T000185) | Sequential ⇒ Countably tight |  |
-| [T000186](https://topology.pi-base.org/theorems/T000186) | Locally countable ⇒ Countably tight |  |
 | [T000188](https://topology.pi-base.org/theorems/T000188) | Sequentially compact ∧ Sequentially discrete ⇒ Finite |  |
-| [T000190](https://topology.pi-base.org/theorems/T000190) | Cardinality $=\aleph_1$ ⇒ Cardinality $\leq\mathfrak c$ |  |
-| [T000191](https://topology.pi-base.org/theorems/T000191) | Cardinality $=\aleph_1$ ⇒ ¬(Countable) |  |
 | [T000192](https://topology.pi-base.org/theorems/T000192) | $k_2$-space ∧ $k_2$-Hausdorff ⇒ CGWH |  |
-| [T000193](https://topology.pi-base.org/theorems/T000193) | $T_2$ ⇒ Locally Hausdorff |  |
 | [T000194](https://topology.pi-base.org/theorems/T000194) | CGWH ⇒ KC |  |
 | [T000195](https://topology.pi-base.org/theorems/T000195) | Locally Hausdorff ⇒ $T_1$ |  |
 | [T000196](https://topology.pi-base.org/theorems/T000196) | Weakly locally compact ∧ $T_2$ ⇒ Čech complete |  |
-| [T000197](https://topology.pi-base.org/theorems/T000197) | Has a $\sigma$-locally finite $k$-network ∧ $T_3$ ⇒ $\aleph$-space |  |
 | [T000202](https://topology.pi-base.org/theorems/T000202) | Locally pseudometrizable ∧ $R_1$ ∧ Paracompact ⇒ Pseudometrizable |  |
 | [T000203](https://topology.pi-base.org/theorems/T000203) | GO-space ∧ Locally connected ⇒ Weakly locally compact |  |
 | [T000204](https://topology.pi-base.org/theorems/T000204) | Discrete ⇒ Homogeneous |  |
@@ -296,7 +252,6 @@ then rerun `lake exe pibase unformalized`.
 | [T000313](https://topology.pi-base.org/theorems/T000313) | Hyperconnected ⇒ Countable chain condition |  |
 | [T000314](https://topology.pi-base.org/theorems/T000314) | Has an isolated point ⇒ ¬(Meager) |  |
 | [T000315](https://topology.pi-base.org/theorems/T000315) | Empty ⇒ Meager |  |
-| [T000316](https://topology.pi-base.org/theorems/T000316) | Locally an $n$-Euclidean half-space ∧ $T_2$ ∧ Second countable ⇒ Topological $n$-manifold with boundary |  |
 | [T000317](https://topology.pi-base.org/theorems/T000317) | Scattered ⇒ Strongly Choquet |  |
 | [T000318](https://topology.pi-base.org/theorems/T000318) | Anticompact ∧ $T_1$ ⇒ $k_1$-Hausdorff |  |
 | [T000319](https://topology.pi-base.org/theorems/T000319) | Countable ∧ ¬(Has an isolated point) ∧ $T_1$ ⇒ Meager |  |
@@ -448,7 +403,6 @@ then rerun `lake exe pibase unformalized`.
 | [T000477](https://topology.pi-base.org/theorems/T000477) | Corson compact ⇒ Embeds in a topological $W$-group |  |
 | [T000478](https://topology.pi-base.org/theorems/T000478) | Embeds in a topological $W$-group ⇒ Completely regular |  |
 | [T000479](https://topology.pi-base.org/theorems/T000479) | Embeds in a topological $W$-group ⇒ W-space |  |
-| [T000480](https://topology.pi-base.org/theorems/T000480) | Compact ∧ Connected ∧ $T_2$ ⇒ Continuum |  |
 | [T000484](https://topology.pi-base.org/theorems/T000484) | $\sigma$-connected ⇒ Connected |  |
 | [T000485](https://topology.pi-base.org/theorems/T000485) | Continuum ⇒ $\sigma$-connected |  |
 | [T000486](https://topology.pi-base.org/theorems/T000486) | Weakly locally compact ∧ Connected ∧ Locally connected ∧ $T_2$ ⇒ $\sigma$-connected |  |
@@ -491,8 +445,6 @@ then rerun `lake exe pibase unformalized`.
 | [T000524](https://topology.pi-base.org/theorems/T000524) | Completely metrizable ∧ ¬(Has an isolated point) ∧ ¬(Empty) ⇒ ¬(Cardinality $\lt\mathfrak c$) |  |
 | [T000525](https://topology.pi-base.org/theorems/T000525) | Separable ∧ Corson compact ⇒ Metrizable |  |
 | [T000526](https://topology.pi-base.org/theorems/T000526) | Locally path connected ∧ Locally Hausdorff ⇒ Locally arc connected |  |
-| [T000528](https://topology.pi-base.org/theorems/T000528) | Noetherian ∧ Sober ⇒ Spectral |  |
-| [T000529](https://topology.pi-base.org/theorems/T000529) | Compact ∧ $T_2$ ∧ Totally disconnected ⇒ Stone space |  |
 | [T000530](https://topology.pi-base.org/theorems/T000530) | Spectral ∧ $T_1$ ⇒ Stone space |  |
 | [T000531](https://topology.pi-base.org/theorems/T000531) | Stone space ⇒ Spectral |  |
 | [T000533](https://topology.pi-base.org/theorems/T000533) | Has a countable network ∧ Weakly locally compact ∧ $T_2$ ⇒ Second countable |  |
@@ -673,7 +625,6 @@ then rerun `lake exe pibase unformalized`.
 | [T000712](https://topology.pi-base.org/theorems/T000712) | Pseudometrizable ⇒ Developable |  |
 | [T000713](https://topology.pi-base.org/theorems/T000713) | Collectionwise normal ∧ Developable ⇒ Pseudometrizable |  |
 | [T000714](https://topology.pi-base.org/theorems/T000714) | Lindelöf ∧ Developable ⇒ Second countable |  |
-| [T000717](https://topology.pi-base.org/theorems/T000717) | Developable ∧ $T_3$ ⇒ Moore space |  |
 | [T000718](https://topology.pi-base.org/theorems/T000718) | Countable ∧ $T_1$ ⇒ Has a $G_\delta$-diagonal |  |
 | [T000719](https://topology.pi-base.org/theorems/T000719) | Developable ∧ $T_0$ ⇒ Has a $G_\delta$-diagonal |  |
 | [T000720](https://topology.pi-base.org/theorems/T000720) | Has a $G_\delta$-diagonal ⇒ Has points $G_\delta$ |  |
@@ -703,7 +654,6 @@ then rerun `lake exe pibase unformalized`.
 | [T000744](https://topology.pi-base.org/theorems/T000744) | Hereditarily paracompact ⇒ Paracompact |  |
 | [T000745](https://topology.pi-base.org/theorems/T000745) | Paracompact ∧ Perfectly normal ⇒ Hereditarily paracompact |  |
 | [T000746](https://topology.pi-base.org/theorems/T000746) | $R_1$ ∧ Hereditarily paracompact ⇒ Hereditarily collectionwise normal |  |
-| [T000747](https://topology.pi-base.org/theorems/T000747) | Noetherian ⇒ Hereditarily paracompact |  |
 | [T000748](https://topology.pi-base.org/theorems/T000748) | First countable ⇒ $\alpha_1$ |  |
 | [T000749](https://topology.pi-base.org/theorems/T000749) | Has a generic point ∧ ¬(Has a point with a unique neighborhood) ⇒ ¬(Subparacompact) |  |
 | [T000750](https://topology.pi-base.org/theorems/T000750) | LOTS ⇒ Locally orderable |  |
@@ -758,7 +708,6 @@ then rerun `lake exe pibase unformalized`.
 | [T000799](https://topology.pi-base.org/theorems/T000799) | Has a cofinite topology ∧ Subparacompact ⇒ Countable |  |
 | [T000800](https://topology.pi-base.org/theorems/T000800) | Has a cofinite topology ⇒ $\alpha_1$ |  |
 | [T000801](https://topology.pi-base.org/theorems/T000801) | Second countable ∧ Countable ∧ $R_0$ ⇒ Developable |  |
-| [T000802](https://topology.pi-base.org/theorems/T000802) | Stonean ⇒ Stone space |  |
 | [T000804](https://topology.pi-base.org/theorems/T000804) | Weakly locally compact ∧ Regular ∧ Has countable spread ⇒ Countably tight |  |
 | [T000805](https://topology.pi-base.org/theorems/T000805) | Monotonically normal ⇒ Shrinking |  |
 | [T000806](https://topology.pi-base.org/theorems/T000806) | Compact ∧ Hereditarily Lindelöf ⇒ Sequentially compact |  |
@@ -780,7 +729,6 @@ then rerun `lake exe pibase unformalized`.
 | [T000822](https://topology.pi-base.org/theorems/T000822) | GO-space ⇒ Strongly collectionwise normal |  |
 | [T000823](https://topology.pi-base.org/theorems/T000823) | Compact ∧ Partition topology ⇒ Artinian |  |
 | [T000824](https://topology.pi-base.org/theorems/T000824) | Artinian ∧ $T_1$ ⇒ Finite |  |
-| [T000825](https://topology.pi-base.org/theorems/T000825) | Finite ⇒ Artinian |  |
 | [T000826](https://topology.pi-base.org/theorems/T000826) | Artinian ⇒ Alexandrov |  |
 | [T000827](https://topology.pi-base.org/theorems/T000827) | Artinian ∧ Almost discrete ⇒ Finite |  |
 | [T000828](https://topology.pi-base.org/theorems/T000828) | Artinian ⇒ Weakly countably compact |  |

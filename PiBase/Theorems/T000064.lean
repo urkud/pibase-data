@@ -14,7 +14,8 @@ namespace PiBase
 
 /-- Locally path connected ⇒ Locally connected -/
 @[pibase topology T000064]
-theorem locallyConnectedSpace_of_locallyPathConnectedSpace (X : Type*) [TopologicalSpace X] [LocallyPathConnectedSpace X] :
+theorem locallyConnectedSpace_of_locallyPathConnectedSpace (X : Type*) [TopologicalSpace X]
+    [LocallyPathConnectedSpace X] :
     LocallyConnectedSpace X :=
   inferInstance
 

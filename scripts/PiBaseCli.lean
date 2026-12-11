@@ -246,7 +246,7 @@ def showAtom (uid : String) (value : Bool) : String := s!"{uid}: {value}"
 (as sets of literals about `X`). -/
 def checkTheorem (propOf : Std.HashMap Name String) (r : Record) (type : Expr) :
     MetaM (Option String) := do
-  Meta.forallTelescopeReducing type fun xs body => do
+  Meta.forallTelescope type fun xs body => do
     let some X := xs[0]? | return some "expected `∀ X : Type*, ...`"
     unless (← Meta.inferType X).isSort do return some "expected `∀ X : Type*, ...`"
     let lits (es : Array Expr) : MetaM (Option (Array String)) := do
