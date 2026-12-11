@@ -13,8 +13,9 @@ lake build
 - `PiBase/Spaces/<SpaceName>.lean`: one file per space.
 - `PiBase/Spaces/Common/<Name>.lean`: auxiliary constructions used by several spaces.
 - `PiBase/Theorems/<TheoremName>.lean`: one file per theorem (none yet).
-- `PiBase/Properties.lean`: links π-Base properties to existing Mathlib predicates.
-- `PiBase/Properties/<Name>.lean`: properties that have no Mathlib counterpart.
+- `PiBase/Properties/<Name>.lean`: one file per property that has no Mathlib counterpart.
+- `PiBase/Properties/Common.lean`: covers, networks, selection games, … used to state properties.
+- `PiBase/Properties/MathlibLinks.lean`: links π-Base properties to existing Mathlib predicates.
 - `PiBase/Constructors.lean`: topologies shared by several spaces (particular point, Fort, …).
 - `PiBase/Unformalized.lean`: notes on why some entries are not formalized (yet).
 - `PiBase/Meta.lean`: the `pibase_link` and `pibase_unformalized` commands.
@@ -34,7 +35,7 @@ def SorgenfreyLine := ...
 The attribute also adds a link to the website to the declaration's docstring, so it shows up in
 hovers and in the API docs. Mathlib itself uses the same attribute (e.g. `BaireSpace` is tagged
 with `P000064`), and those tags are picked up too. To link an existing Mathlib declaration
-without changing Mathlib, use `pibase_link P000003 T2Space` (see `PiBase/Properties.lean`).
+without changing Mathlib, use `pibase_link P000003 T2Space` (see `PiBase/Properties/MathlibLinks.lean`).
 Upstream the attribute to Mathlib when possible.
 
 What a linked declaration should be:

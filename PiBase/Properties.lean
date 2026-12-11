@@ -1,59 +1,189 @@
 module
 
-public import Mathlib
-public import PiBase.Meta
-
-/-!
-# π-Base properties that already exist in Mathlib
-
-π-Base properties are formalized as predicates `(X : Type*) → [TopologicalSpace X] → Prop`
-(usually Mathlib classes). Each `pibase_link` line below has been checked against the
-definition on the website. Some caveats:
-
-* π-Base considers the empty space connected and hyperconnected,
-  so these correspond to `PreconnectedSpace` and `PreirreducibleSpace`,
-  not `ConnectedSpace`/`IrreducibleSpace`.
-* "Empty" (P000137) is `IsEmpty`, and "has multiple points" (P000125) is `Nontrivial`.
-* "Has a cofinite topology" (P000222) has no Mathlib counterpart; see
-  `PiBase/Properties/HasCofiniteTopology.lean`.
-* π-Base's "path connected" (P000037) also holds for the empty space,
-  while Mathlib's `PathConnectedSpace` requires nonemptiness, so it is not linked.
-
-These links should eventually move to Mathlib as `@[pibase topology Pxxxxxx]` attributes
-(as was done for `BaireSpace`/P000064), see leanprover-community/mathlib4#47238.
-Once that PR lands, delete this file and rerun `lake exe pibase export`.
--/
-
-pibase_link P000001 T0Space
-pibase_link P000002 T1Space
-pibase_link P000003 T2Space
-pibase_link P000004 T25Space
-pibase_link P000005 T3Space
-pibase_link P000006 T35Space
-pibase_link P000007 T4Space
-pibase_link P000008 T5Space
-pibase_link P000011 RegularSpace
-pibase_link P000012 CompletelyRegularSpace
-pibase_link P000013 NormalSpace
-pibase_link P000014 CompletelyNormalSpace
-pibase_link P000015 PerfectlyNormalSpace
-pibase_link P000016 CompactSpace
-pibase_link P000017 SigmaCompactSpace
-pibase_link P000018 LindelofSpace
-pibase_link P000020 SeqCompactSpace
-pibase_link P000026 TopologicalSpace.SeparableSpace
-pibase_link P000027 SecondCountableTopology
-pibase_link P000028 FirstCountableTopology
-pibase_link P000030 ParacompactSpace
-pibase_link P000036 PreconnectedSpace
-pibase_link P000039 PreirreducibleSpace
-pibase_link P000041 LocallyConnectedSpace
-pibase_link P000047 TotallyDisconnectedSpace
-pibase_link P000048 TotallySeparatedSpace
-pibase_link P000049 ExtremallyDisconnected
-pibase_link P000052 DiscreteTopology
-pibase_link P000053 TopologicalSpace.MetrizableSpace
-pibase_link P000057 Countable
-pibase_link P000125 Nontrivial
-pibase_link P000129 IndiscreteTopology
-pibase_link P000137 IsEmpty
+public import PiBase.Properties.Common
+public import PiBase.Properties.MathlibLinks
+public import PiBase.Properties.AlephSpace
+public import PiBase.Properties.AlephZeroSpace
+public import PiBase.Properties.AlmostDiscreteSpace
+public import PiBase.Properties.Alpha15Space
+public import PiBase.Properties.Alpha1Space
+public import PiBase.Properties.Alpha2Space
+public import PiBase.Properties.Alpha3Space
+public import PiBase.Properties.Alpha4Space
+public import PiBase.Properties.AnticompactSpace
+public import PiBase.Properties.ArcConnectedSpace
+public import PiBase.Properties.ArtinianSpace
+public import PiBase.Properties.BasicallyDisconnectedSpace
+public import PiBase.Properties.BiconnectedSpace
+public import PiBase.Properties.CardinalityEqAlephOne
+public import PiBase.Properties.CardinalityEqContinuum
+public import PiBase.Properties.CardinalityGeFour
+public import PiBase.Properties.CardinalityGeThree
+public import PiBase.Properties.CardinalityLeContinuum
+public import PiBase.Properties.CardinalityLeTwoPowContinuum
+public import PiBase.Properties.CardinalityLtContinuum
+public import PiBase.Properties.CardinalityLtMeasurable
+public import PiBase.Properties.CechCompleteSpace
+public import PiBase.Properties.CollectionwiseNormalSpace
+public import PiBase.Properties.ContinuumSpace
+public import PiBase.Properties.CorsonCompactSpace
+public import PiBase.Properties.CosmicSpace
+public import PiBase.Properties.CountableChainCondition
+public import PiBase.Properties.CountableSetsDiscrete
+public import PiBase.Properties.CountablyInfinite
+public import PiBase.Properties.CountablyManySelfMaps
+public import PiBase.Properties.CountablyMetacompactSpace
+public import PiBase.Properties.CountablyParacompactSpace
+public import PiBase.Properties.CountablyTightSpace
+public import PiBase.Properties.CozeroComplementedSpace
+public import PiBase.Properties.CutPointSpace
+public import PiBase.Properties.CWComplexSpace
+public import PiBase.Properties.DensityLeContinuum
+public import PiBase.Properties.DevelopableSpace
+public import PiBase.Properties.DoorSpace
+public import PiBase.Properties.DowkerSpace
+public import PiBase.Properties.EberleinCompactSpace
+public import PiBase.Properties.EmbeddableInEuclideanSpace
+public import PiBase.Properties.EmbeddableInReal
+public import PiBase.Properties.EmbedsInWGroup
+public import PiBase.Properties.ExhaustibleByCompacts
+public import PiBase.Properties.FixedPointProperty
+public import PiBase.Properties.FullyNormalSpace
+public import PiBase.Properties.FullyT4Space
+public import PiBase.Properties.FunctionallyHausdorffSpace
+public import PiBase.Properties.GDeltaSpace
+public import PiBase.Properties.GOSpace
+public import PiBase.Properties.HasClosedDiscreteSubsetOfSizeContinuum
+public import PiBase.Properties.HasClosedPoint
+public import PiBase.Properties.HasClosedRetracts
+public import PiBase.Properties.HasCoarserSeparableMetrizableTopology
+public import PiBase.Properties.HasCofiniteTopology
+public import PiBase.Properties.HasContractibleOpenBasis
+public import PiBase.Properties.HasCountableExtent
+public import PiBase.Properties.HasCountableKNetwork
+public import PiBase.Properties.HasCountableNetwork
+public import PiBase.Properties.HasCountablePiCharacter
+public import PiBase.Properties.HasCountablePiWeight
+public import PiBase.Properties.HasCountableSpread
+public import PiBase.Properties.HasCutPoint
+public import PiBase.Properties.HasDispersionPoint
+public import PiBase.Properties.HasGDeltaDiagonal
+public import PiBase.Properties.HasGDeltaPoints
+public import PiBase.Properties.HasGenericPoint
+public import PiBase.Properties.HasGroupTopology
+public import PiBase.Properties.HasIsolatedPoint
+public import PiBase.Properties.HasOpenConnectedComponents
+public import PiBase.Properties.HasOpenPathComponents
+public import PiBase.Properties.HasPartitionTopology
+public import PiBase.Properties.HasPointWithUniqueNeighborhood
+public import PiBase.Properties.HasRealTVSTopology
+public import PiBase.Properties.HasSigmaLocallyFiniteBase
+public import PiBase.Properties.HasSigmaLocallyFiniteKNetwork
+public import PiBase.Properties.HasSigmaLocallyFiniteNetwork
+public import PiBase.Properties.HemicompactSpace
+public import PiBase.Properties.HereditarilyCollectionwiseNormalSpace
+public import PiBase.Properties.HereditarilyConnectedSpace
+public import PiBase.Properties.HereditarilyParacompactSpace
+public import PiBase.Properties.HereditarilyRealcompactSpace
+public import PiBase.Properties.HereditarilySeparableSpace
+public import PiBase.Properties.HomogeneousSpace
+public import PiBase.Properties.InjectivelyPathConnectedSpace
+public import PiBase.Properties.K1HausdorffSpace
+public import PiBase.Properties.K3Space
+public import PiBase.Properties.KCSpace
+public import PiBase.Properties.KLindelofSpace
+public import PiBase.Properties.KMengerSpace
+public import PiBase.Properties.KOmega1Space
+public import PiBase.Properties.KOmega3Space
+public import PiBase.Properties.KRothbergerSpace
+public import PiBase.Properties.LC1Space
+public import PiBase.Properties.LocallyArcConnectedSpace
+public import PiBase.Properties.LocallyCountableSpace
+public import PiBase.Properties.LocallyEuclideanHalfLine
+public import PiBase.Properties.LocallyEuclideanHalfSpace
+public import PiBase.Properties.LocallyEuclideanSpace
+public import PiBase.Properties.LocallyFiniteSpace
+public import PiBase.Properties.LocallyHausdorffSpace
+public import PiBase.Properties.LocallyInjectivelyPathConnectedSpace
+public import PiBase.Properties.LocallyMetrizableSpace
+public import PiBase.Properties.LocallyNEuclideanHalfSpace
+public import PiBase.Properties.LocallyNEuclideanSpace
+public import PiBase.Properties.LocallyOneEuclideanSpace
+public import PiBase.Properties.LocallyOrderableSpace
+public import PiBase.Properties.LocallyPseudoMetrizableSpace
+public import PiBase.Properties.LocallyRelativelyCompactSpace
+public import PiBase.Properties.LocallySimplyConnectedSpace
+public import PiBase.Properties.MarkovKMengerSpace
+public import PiBase.Properties.MarkovKRothbergerSpace
+public import PiBase.Properties.MarkovMengerSpace
+public import PiBase.Properties.MarkovRothbergerSpace
+public import PiBase.Properties.MeagerSpace
+public import PiBase.Properties.MengerSpace
+public import PiBase.Properties.MetacompactSpace
+public import PiBase.Properties.MetaLindelofSpace
+public import PiBase.Properties.MonotonicallyNormalSpace
+public import PiBase.Properties.MooreSpace
+public import PiBase.Properties.OmegaLindelofSpace
+public import PiBase.Properties.OmegaMengerSpace
+public import PiBase.Properties.OmegaRothbergerSpace
+public import PiBase.Properties.OrderableSpace
+public import PiBase.Properties.OrdinalSpace
+public import PiBase.Properties.ParaLindelofSpace
+public import PiBase.Properties.PrepathConnectedSpace
+public import PiBase.Properties.PresimplyConnectedSpace
+public import PiBase.Properties.ProximalSpace
+public import PiBase.Properties.PseudocompactSpace
+public import PiBase.Properties.PseudonormalSpace
+public import PiBase.Properties.PseudoradialSpace
+public import PiBase.Properties.PSpace
+public import PiBase.Properties.RadialSpace
+public import PiBase.Properties.RealcompactSpace
+public import PiBase.Properties.RothbergerSpace
+public import PiBase.Properties.ScatteredSpace
+public import PiBase.Properties.SemiHausdorffSpace
+public import PiBase.Properties.SemilocallyContractibleSpace
+public import PiBase.Properties.SemilocallySimplyConnectedSpace
+public import PiBase.Properties.SemimetrizableSpace
+public import PiBase.Properties.SemiregularSpace
+public import PiBase.Properties.SequentiallyDiscreteSpace
+public import PiBase.Properties.ShrinkingSpace
+public import PiBase.Properties.SigmaConnectedSpace
+public import PiBase.Properties.SigmaRelativelyCompactSpace
+public import PiBase.Properties.SigmaSpace
+public import PiBase.Properties.SoberSpace
+public import PiBase.Properties.StoneanSpace
+public import PiBase.Properties.StoneSpace
+public import PiBase.Properties.StrategicKMengerSpace
+public import PiBase.Properties.StrategicKRothbergerSpace
+public import PiBase.Properties.StrategicMengerSpace
+public import PiBase.Properties.StrategicRothbergerSpace
+public import PiBase.Properties.StronglyChoquetSpace
+public import PiBase.Properties.StronglyCollectionwiseNormalSpace
+public import PiBase.Properties.StronglyConnectedSpace
+public import PiBase.Properties.StronglyKCSpace
+public import PiBase.Properties.StronglyParacompactSpace
+public import PiBase.Properties.StronglyZeroDimensionalSpace
+public import PiBase.Properties.SubmetacompactSpace
+public import PiBase.Properties.SubmetrizableSpace
+public import PiBase.Properties.SubparacompactSpace
+public import PiBase.Properties.SymmetrizableSpace
+public import PiBase.Properties.TopologicalManifold
+public import PiBase.Properties.TopologicalManifoldWithBoundary
+public import PiBase.Properties.TorontoSpace
+public import PiBase.Properties.TotallyPathDisconnectedSpace
+public import PiBase.Properties.TwoMarkovMengerSpace
+public import PiBase.Properties.UltraconnectedSpace
+public import PiBase.Properties.UltrametrizableSpace
+public import PiBase.Properties.UltranormalSpace
+public import PiBase.Properties.UltraparacompactSpace
+public import PiBase.Properties.USSpace
+public import PiBase.Properties.WeakHausdorffSpace
+public import PiBase.Properties.WeaklyContractibleSpace
+public import PiBase.Properties.WeaklyCountablyCompactSpace
+public import PiBase.Properties.WeaklyFirstCountableSpace
+public import PiBase.Properties.WeaklyLindelofSpace
+public import PiBase.Properties.WeaklyLocallyContractibleSpace
+public import PiBase.Properties.WeaklyLocallySimplyConnectedSpace
+public import PiBase.Properties.WellBasedSpace
+public import PiBase.Properties.WSpace
+public import PiBase.Properties.ZeroDimensionalSpace

@@ -4,9 +4,10 @@ public import Mathlib
 public import PiBase.Meta
 
 /-!
-# Spaces that are not (yet) formalized
+# Entries that are not (yet) formalized
 
-Each `pibase_unformalized` line records why a π-Base space has no Lean counterpart yet.
+Each `pibase_unformalized` line records why a π-Base space or property has no Lean counterpart
+yet.
 Most of them need a transfinite or choice-based construction, are pure existence results,
 or are elaborate constructions from research papers. We deliberately do not add placeholder
 definitions, to avoid recording an unfaithful topology.
@@ -41,3 +42,8 @@ pibase_unformalized S000180 "elaborate paper construction"
 pibase_unformalized S000183 "defined by a minimality property on a disjoint union"
 pibase_unformalized S000197 "elaborate \"van Douwen line\" construction"
 pibase_unformalized S000216 "requires choices of limit points in βℕ"
+
+-- Properties
+pibase_unformalized P000141 "quantifies over all compact Hausdorff spaces; Mathlib's `CompactlyGeneratedSpace` only uses those in the universe of `X`, and it is not clear that this is equivalent"
+pibase_unformalized P000148 "defined via P000141, see there"
+pibase_unformalized P000171 "quantifies over all compact Hausdorff spaces, as P000141"
