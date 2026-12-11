@@ -12,7 +12,8 @@ lake build
 
 - `PiBase/Spaces/<SpaceName>.lean`: one file per space.
 - `PiBase/Spaces/Common/<Name>.lean`: auxiliary constructions used by several spaces.
-- `PiBase/Theorems/<TheoremName>.lean`: one file per theorem (none yet).
+- `PiBase/Theorems/Txxxxxx.lean`: one file per theorem.
+- `PiBase/Traits/<SpaceName>.lean`: proofs that a space has (or does not have) a property.
 - `PiBase/Properties/<Name>.lean`: one file per property that has no Mathlib counterpart.
 - `PiBase/Properties/Common.lean`: covers, networks, selection games, … used to state properties.
 - `PiBase/Properties/MathlibLinks.lean`: links π-Base properties to existing Mathlib predicates.
@@ -45,6 +46,13 @@ What a linked declaration should be:
 | space `Sxxxxxx` | a type with a `TopologicalSpace` instance |
 | property `Pxxxxxx` | a predicate `(X : Type*) → [TopologicalSpace X] → Prop`, usually a class |
 | theorem `Txxxxxx` | a theorem stating the implication for all topological spaces |
+| trait (`spaces/Sxxxxxx/properties/Pyyyyyy.md`) | a proof of `P S` or `¬P S`, tagged `@[pibase_trait]` |
+
+Theorems and traits are checked against the data: the statement of a theorem tagged
+`@[pibase topology Txxxxxx]` must be `∀ (X : Type*) [TopologicalSpace X], hyps → concl`, where
+the hypotheses and the conclusion are the (linked) properties from the theorem's `if`/`then`. For
+`@[pibase_trait]`, the space and the property are read off the type, and the value must agree
+with the asserted trait, if any.
 
 `lake exe pibase export` writes all links to `lean-links.json`:
 

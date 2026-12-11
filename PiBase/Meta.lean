@@ -27,6 +27,10 @@ This file adds two companion commands:
   Mathlib; once it lands, delete the `pibase_link` line.
 * `pibase_unformalized S000057 "reason"` records why an entry is not formalized (yet).
   These notes are picked up by `lake exe pibase unformalized`.
+* `@[pibase_trait]` marks a proof that a space has (or does not have) a property, i.e., a
+  declaration of type `P S` or `¬P S`, where `S` is linked to a π-Base space and `P` to a
+  π-Base property. `lake exe pibase` reads the space and the property off the type and
+  checks the value against `spaces/S…/properties/P….md`.
 -/
 
 public meta section
@@ -72,5 +76,26 @@ elab_rules : command
   | `(pibase_unformalized $id $reason) => do
     let uid ← liftCoreM id.getPibaseId
     modifyEnv (unformalizedExt.addEntry · { uid, reason := reason.getString })
+
+/-- Environment extension storing all declarations tagged `@[pibase_trait]`. -/
+initialize traitExt : SimplePersistentEnvExtension Name (Array Name) ←
+  registerSimplePersistentEnvExtension {
+    addEntryFn := Array.push
+    addImportedFn := fun arrs => arrs.flatten
+  }
+
+/-- `@[pibase_trait]` marks a declaration of type `P S` or `¬P S` as the formalization of the
+π-Base trait "space `S` has (does not have) property `P`". -/
+initialize registerBuiltinAttribute {
+  name := `pibase_trait
+  descr := "proof that a π-Base space has (or does not have) a π-Base property"
+  applicationTime := .afterCompilation
+  add := fun decl _ kind => do
+    unless kind == .global do throwError "`pibase_trait` must be global"
+    let some info := (← getEnv).find? decl | throwError "unknown declaration {decl}"
+    unless ← Meta.MetaM.run' (Meta.isProp info.type) do
+      throwError "`pibase_trait`: {decl} is not a proof"
+    modifyEnv (traitExt.addEntry · decl)
+}
 
 end PiBase.Meta

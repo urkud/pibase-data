@@ -441,5 +441,261 @@
     "P000243": [{"module":"PiBase.Properties.HasCountablePiWeight","name":"PiBase.HasCountablePiWeight"}],
     "P000244": [{"module":"PiBase.Properties.HasCountablePiCharacter","name":"PiBase.HasCountablePiCharacter"}]
   },
-  "theorems": {}
+  "theorems": {
+    "T000001": [{"module":"PiBase.Theorems.T000001","name":"PiBase.countablyCompactSpace_of_compactSpace"}],
+    "T000003": [{"module":"PiBase.Theorems.T000003","name":"PiBase.countablyCompactSpace_of_seqCompactSpace"}],
+    "T000008": [{"module":"PiBase.Theorems.T000008","name":"PiBase.weaklyLocallyCompactSpace_of_exhaustibleByCompacts"}],
+    "T000025": [{"module":"PiBase.Theorems.T000025","name":"PiBase.locallyNEuclideanSpace_of_topologicalManifold"}],
+    "T000026": [{"module":"PiBase.Theorems.T000026","name":"PiBase.t4Space_of_t2Space_of_exhaustibleByCompacts"}],
+    "T000032": [{"module":"PiBase.Theorems.T000032","name":"PiBase.t2Space_of_t25Space"}],
+    "T000033": [{"module":"PiBase.Theorems.T000033","name":"PiBase.t25Space_of_t3Space"}],
+    "T000035": [{"module":"PiBase.Theorems.T000035","name":"PiBase.regularSpace_of_completelyRegularSpace"}],
+    "T000036": [{"module":"PiBase.Theorems.T000036","name":"PiBase.normalSpace_of_completelyNormalSpace"}],
+    "T000037": [{"module":"PiBase.Theorems.T000037","name":"PiBase.completelyRegularSpace_of_normalSpace_of_r0Space"}],
+    "T000042": [{"module":"PiBase.Theorems.T000042","name":"PiBase.t1Space_of_discreteTopology"}],
+    "T000045": [{"module":"PiBase.Theorems.T000045","name":"PiBase.totallySeparatedSpace_of_extremallyDisconnected_of_t2Space"}],
+    "T000046": [{"module":"PiBase.Theorems.T000046","name":"PiBase.totallyDisconnectedSpace_of_totallySeparatedSpace"}],
+    "T000055": [{"module":"PiBase.Theorems.T000055","name":"PiBase.hasCountableNetwork_of_cosmicSpace"}],
+    "T000058": [{"module":"PiBase.Theorems.T000058","name":"PiBase.compactlyCoherentSpace_of_weaklyLocallyCompactSpace"}],
+    "T000059": [{"module":"PiBase.Theorems.T000059","name":"PiBase.compactlyGeneratedSpace_of_sequentialSpace"}],
+    "T000064": [{"module":"PiBase.Theorems.T000064","name":"PiBase.locallyConnectedSpace_of_locallyPathConnectedSpace"}],
+    "T000077": [{"module":"PiBase.Theorems.T000077","name":"PiBase.metrizableSpace_of_isCompletelyMetrizableSpace"}],
+    "T000078": [{"module":"PiBase.Theorems.T000078","name":"PiBase.preconnectedSpace_of_biconnectedSpace"}],
+    "T000084": [{"module":"PiBase.Theorems.T000084","name":"PiBase.t3Space_of_sigmaSpace"}],
+    "T000085": [{"module":"PiBase.Theorems.T000085","name":"PiBase.isCompletelyMetrizableSpace_of_discreteTopology"}],
+    "T000096": [{"module":"PiBase.Theorems.T000096","name":"PiBase.extremallyDisconnected_of_preirreducibleSpace"}],
+    "T000098": [{"module":"PiBase.Theorems.T000098","name":"PiBase.t1Space_of_t4Space"}],
+    "T000099": [{"module":"PiBase.Theorems.T000099","name":"PiBase.t4Space_of_t1Space_of_normalSpace"}],
+    "T000100": [{"module":"PiBase.Theorems.T000100","name":"PiBase.t1Space_of_t5Space"}],
+    "T000104": [{"module":"PiBase.Theorems.T000104","name":"PiBase.t1Space_of_fullyT4Space"}],
+    "T000112": [{"module":"PiBase.Theorems.T000112","name":"PiBase.t4Space_of_t5Space"}],
+    "T000113": [{"module":"PiBase.Theorems.T000113","name":"PiBase.t35Space_of_t4Space"}],
+    "T000115": [{"module":"PiBase.Theorems.T000115","name":"PiBase.t3Space_of_t35Space"}],
+    "T000116": [{"module":"PiBase.Theorems.T000116","name":"PiBase.hasCountableKNetwork_of_alephZeroSpace"}],
+    "T000118": [{"module":"PiBase.Theorems.T000118","name":"PiBase.t1Space_of_t2Space"}],
+    "T000119": [{"module":"PiBase.Theorems.T000119","name":"PiBase.t0Space_of_t1Space"}],
+    "T000121": [{"module":"PiBase.Theorems.T000121","name":"PiBase.sigmaCompactSpace_of_compactSpace"}],
+    "T000122": [{"module":"PiBase.Theorems.T000122","name":"PiBase.lindelofSpace_of_sigmaCompactSpace"}],
+    "T000136": [{"module":"PiBase.Theorems.T000136","name":"PiBase.baireSpace_of_weaklyLocallyCompactSpace_of_regularSpace"}],
+    "T000146": [{"module":"PiBase.Theorems.T000146","name":"PiBase.regularSpace_of_t3Space"}],
+    "T000147": [{"module":"PiBase.Theorems.T000147","name":"PiBase.hasSigmaLocallyFiniteNetwork_of_sigmaSpace"}],
+    "T000148": [{"module":"PiBase.Theorems.T000148","name":"PiBase.t3Space_of_regularSpace_of_t0Space"}],
+    "T000149": [{"module":"PiBase.Theorems.T000149","name":"PiBase.completelyRegularSpace_of_t35Space"}],
+    "T000152": [{"module":"PiBase.Theorems.T000152","name":"PiBase.t1Space_of_t6Space"}],
+    "T000154": [{"module":"PiBase.Theorems.T000154","name":"PiBase.t5Space_of_t6Space"}],
+    "T000156": [{"module":"PiBase.Theorems.T000156","name":"PiBase.completelyNormalSpace_of_perfectlyNormalSpace"}],
+    "T000157": [{"module":"PiBase.Theorems.T000157","name":"PiBase.t4Space_of_dowkerSpace"}],
+    "T000174": [{"module":"PiBase.Theorems.T000174","name":"PiBase.t0Space_of_soberSpace"}],
+    "T000182": [{"module":"PiBase.Theorems.T000182","name":"PiBase.hasSigmaLocallyFiniteKNetwork_of_alephSpace"}],
+    "T000183": [{"module":"PiBase.Theorems.T000183","name":"PiBase.frechetUrysohnSpace_of_firstCountableTopology"}],
+    "T000184": [{"module":"PiBase.Theorems.T000184","name":"PiBase.sequentialSpace_of_frechetUrysohnSpace"}],
+    "T000187": [{"module":"PiBase.Theorems.T000187","name":"PiBase.countable_of_finite"}],
+    "T000189": [{"module":"PiBase.Theorems.T000189","name":"PiBase.secondCountableTopology_of_finite"}],
+    "T000198": [{"module":"PiBase.Theorems.T000198","name":"PiBase.noetherianSpace_of_finite"}],
+    "T000199": [{"module":"PiBase.Theorems.T000199","name":"PiBase.separableSpace_of_polishSpace"}],
+    "T000200": [{"module":"PiBase.Theorems.T000200","name":"PiBase.isCompletelyMetrizableSpace_of_polishSpace"}],
+    "T000201": [{"module":"PiBase.Theorems.T000201","name":"PiBase.polishSpace_of_separableSpace_of_isCompletelyMetrizableSpace"}],
+    "T000212": [{"module":"PiBase.Theorems.T000212","name":"PiBase.secondCountableTopology_of_countable_of_firstCountableTopology"}],
+    "T000223": [{"module":"PiBase.Theorems.T000223","name":"PiBase.seqCompactSpace_of_countablyCompactSpace_of_sequentialSpace"}],
+    "T000245": [{"module":"PiBase.Theorems.T000245","name":"PiBase.weaklyLocallyCompactSpace_of_locallyCompactSpace"}],
+    "T000246": [{"module":"PiBase.Theorems.T000246","name":"PiBase.locallyCompactSpace_of_weaklyLocallyCompactSpace_of_regularSpace"}],
+    "T000251": [{"module":"PiBase.Theorems.T000251","name":"PiBase.compactSpace_of_indiscreteTopology"}],
+    "T000254": [{"module":"PiBase.Theorems.T000254","name":"PiBase.lindelofSpace_of_hereditarilyLindelofSpace"}],
+    "T000264": [{"module":"PiBase.Theorems.T000264","name":"PiBase.pseudoMetrizableSpace_of_metrizableSpace"}],
+    "T000265": [{"module":"PiBase.Theorems.T000265","name":"PiBase.metrizableSpace_of_pseudoMetrizableSpace_of_t0Space"}],
+    "T000267": [{"module":"PiBase.Theorems.T000267","name":"PiBase.discreteTopology_of_alexandrovDiscrete_of_t1Space"}],
+    "T000268": [{"module":"PiBase.Theorems.T000268","name":"PiBase.perfectlyNormalSpace_of_pseudoMetrizableSpace"}],
+    "T000270": [{"module":"PiBase.Theorems.T000270","name":"PiBase.firstCountableTopology_of_secondCountableTopology"}],
+    "T000281": [{"module":"PiBase.Theorems.T000281","name":"PiBase.r1Space_of_t2Space"}],
+    "T000282": [{"module":"PiBase.Theorems.T000282","name":"PiBase.r1Space_of_regularSpace"}],
+    "T000283": [{"module":"PiBase.Theorems.T000283","name":"PiBase.t2Space_of_r1Space_of_t0Space"}],
+    "T000284": [{"module":"PiBase.Theorems.T000284","name":"PiBase.locallyCompactSpace_of_alexandrovDiscrete"}],
+    "T000285": [{"module":"PiBase.Theorems.T000285","name":"PiBase.firstCountableTopology_of_alexandrovDiscrete"}],
+    "T000286": [{"module":"PiBase.Theorems.T000286","name":"PiBase.r0Space_of_r1Space"}],
+    "T000287": [{"module":"PiBase.Theorems.T000287","name":"PiBase.r0Space_of_t1Space"}],
+    "T000288": [{"module":"PiBase.Theorems.T000288","name":"PiBase.t1Space_of_r0Space_of_t0Space"}],
+    "T000290": [{"module":"PiBase.Theorems.T000290","name":"PiBase.locallyNEuclideanHalfSpace_of_topologicalManifoldWithBoundary"}],
+    "T000325": [{"module":"PiBase.Theorems.T000325","name":"PiBase.compactlyCoherentSpace_of_compactlyGeneratedSpace"}],
+    "T000333": [{"module":"PiBase.Theorems.T000333","name":"PiBase.t2Space_of_topologicalManifoldWithBoundary"}],
+    "T000335": [{"module":"PiBase.Theorems.T000335","name":"PiBase.normalSpace_of_t4Space"}],
+    "T000336": [{"module":"PiBase.Theorems.T000336","name":"PiBase.completelyNormalSpace_of_t5Space"}],
+    "T000337": [{"module":"PiBase.Theorems.T000337","name":"PiBase.fullyNormalSpace_of_fullyT4Space"}],
+    "T000338": [{"module":"PiBase.Theorems.T000338","name":"PiBase.perfectlyNormalSpace_of_t6Space"}],
+    "T000339": [{"module":"PiBase.Theorems.T000339","name":"PiBase.compactSpace_of_spectralSpace"}],
+    "T000340": [{"module":"PiBase.Theorems.T000340","name":"PiBase.secondCountableTopology_of_topologicalManifoldWithBoundary"}],
+    "T000450": [{"module":"PiBase.Theorems.T000450","name":"PiBase.secondCountableTopology_of_indiscreteTopology"}],
+    "T000452": [{"module":"PiBase.Theorems.T000452","name":"PiBase.preconnectedSpace_of_hasCutPoint"}],
+    "T000454": [{"module":"PiBase.Theorems.T000454","name":"PiBase.countable_of_countablyInfinite"}],
+    "T000457": [{"module":"PiBase.Theorems.T000457","name":"PiBase.compactSpace_of_corsonCompactSpace"}],
+    "T000481": [{"module":"PiBase.Theorems.T000481","name":"PiBase.t2Space_of_continuumSpace"}],
+    "T000482": [{"module":"PiBase.Theorems.T000482","name":"PiBase.compactSpace_of_continuumSpace"}],
+    "T000483": [{"module":"PiBase.Theorems.T000483","name":"PiBase.preconnectedSpace_of_continuumSpace"}],
+    "T000519": [{"module":"PiBase.Theorems.T000519","name":"PiBase.quasiSober_of_r1Space"}],
+    "T000527": [{"module":"PiBase.Theorems.T000527","name":"PiBase.locallyCompactSpace_of_spectralSpace"}],
+    "T000532": [{"module":"PiBase.Theorems.T000532","name":"PiBase.totallySeparatedSpace_of_stoneSpace"}],
+    "T000570": [{"module":"PiBase.Theorems.T000570","name":"PiBase.completelyRegularSpace_of_proximalSpace"}],
+    "T000610": [{"module":"PiBase.Theorems.T000610","name":"PiBase.t35Space_of_cechCompleteSpace"}],
+    "T000650": [{"module":"PiBase.Theorems.T000650","name":"PiBase.compactSpace_of_noetherianSpace"}],
+    "T000652": [{"module":"PiBase.Theorems.T000652","name":"PiBase.locallyCompactSpace_of_noetherianSpace"}],
+    "T000715": [{"module":"PiBase.Theorems.T000715","name":"PiBase.developableSpace_of_mooreSpace"}],
+    "T000716": [{"module":"PiBase.Theorems.T000716","name":"PiBase.t3Space_of_mooreSpace"}],
+    "T000803": [{"module":"PiBase.Theorems.T000803","name":"PiBase.extremallyDisconnected_of_stoneanSpace"}]
+  },
+  "traits": {
+    "S000001": {
+      "P000052": [{"module":"PiBase.Traits.DiscreteTwoPoint","name":"PiBase.DiscreteTwoPoint.discreteTopology","value":true}],
+      "P000125": [{"module":"PiBase.Traits.DiscreteTwoPoint","name":"PiBase.DiscreteTwoPoint.nontrivial","value":true}]
+    },
+    "S000002": {
+      "P000052": [{"module":"PiBase.Traits.DiscreteNat","name":"PiBase.DiscreteNat.discreteTopology","value":true}]
+    },
+    "S000003": {
+      "P000052": [{"module":"PiBase.Traits.DiscreteReal","name":"PiBase.DiscreteReal.discreteTopology","value":true}]
+    },
+    "S000004": {
+      "P000125": [{"module":"PiBase.Traits.IndiscreteTwoPoint","name":"PiBase.IndiscreteTwoPoint.nontrivial","value":true}],
+      "P000129": [{"module":"PiBase.Traits.IndiscreteTwoPoint","name":"PiBase.IndiscreteTwoPoint.indiscreteTopology","value":true}]
+    },
+    "S000010": {
+      "P000125": [{"module":"PiBase.Traits.Sierpinski","name":"PiBase.Sierpinski.nontrivial","value":true}]
+    },
+    "S000020": {
+      "P000016": [{"module":"PiBase.Traits.CountableFortSpace","name":"PiBase.CountableFortSpace.compactSpace","value":true}]
+    },
+    "S000021": {
+      "P000003": [{"module":"PiBase.Traits.WeakHilbert","name":"PiBase.WeakHilbert.t2Space","value":true}]
+    },
+    "S000025": {
+      "P000027": [{"module":"PiBase.Traits.EuclideanReal","name":"PiBase.EuclideanReal.secondCountableTopology","value":true}],
+      "P000053": [{"module":"PiBase.Traits.EuclideanReal","name":"PiBase.EuclideanReal.metrizableSpace","value":true}]
+    },
+    "S000026": {
+      "P000016": [{"module":"PiBase.Traits.CantorSpace","name":"PiBase.CantorSpace.compactSpace","value":true}],
+      "P000055": [{"module":"PiBase.Traits.CantorSpace","name":"PiBase.CantorSpace.isCompletelyMetrizableSpace","value":true}]
+    },
+    "S000028": {
+      "P000027": [{"module":"PiBase.Traits.Irrationals","name":"PiBase.Irrationals.secondCountableTopology","value":true}]
+    },
+    "S000029": {
+      "P000016": [{"module":"PiBase.Traits.OnePointRationals","name":"PiBase.OnePointRationals.compactSpace","value":true}]
+    },
+    "S000030": {
+      "P000026": [{"module":"PiBase.Traits.CountableProductReals","name":"PiBase.CountableProductReals.separableSpace","value":true}],
+      "P000042": [{"module":"PiBase.Traits.CountableProductReals","name":"PiBase.CountableProductReals.locallyPathConnectedSpace","value":true}],
+      "P000055": [{"module":"PiBase.Traits.CountableProductReals","name":"PiBase.CountableProductReals.isCompletelyMetrizableSpace","value":true}]
+    },
+    "S000031": {
+      "P000016": [{"module":"PiBase.Traits.SquareOnePointRationals","name":"PiBase.SquareOnePointRationals.compactSpace","value":true}]
+    },
+    "S000032": {
+      "P000016": [{"module":"PiBase.Traits.HilbertCube","name":"PiBase.HilbertCube.compactSpace","value":true}],
+      "P000026": [{"module":"PiBase.Traits.HilbertCube","name":"PiBase.HilbertCube.separableSpace","value":true}],
+      "P000053": [{"module":"PiBase.Traits.HilbertCube","name":"PiBase.HilbertCube.metrizableSpace","value":true}]
+    },
+    "S000054": {
+      "P000011": [{"module":"PiBase.Traits.DoublePointedReals","name":"PiBase.DoublePointedReals.regularSpace","value":true}],
+      "P000027": [{"module":"PiBase.Traits.DoublePointedReals","name":"PiBase.DoublePointedReals.secondCountableTopology","value":true}],
+      "P000199": [{"module":"PiBase.Traits.DoublePointedReals","name":"PiBase.DoublePointedReals.contractibleSpace","value":true}]
+    },
+    "S000079": {
+      "P000006": [{"module":"PiBase.Traits.DeletedTychonoffPlank","name":"PiBase.DeletedTychonoffPlank.t35Space","value":true}]
+    },
+    "S000096": {
+      "P000057": [{"module":"PiBase.Traits.AppertSpace","name":"PiBase.AppertSpace.countable","value":true}]
+    },
+    "S000097": {
+      "P000016": [{"module":"PiBase.Traits.OnePointSequentialFan","name":"PiBase.OnePointSequentialFan.compactSpace","value":true}]
+    },
+    "S000101": {
+      "P000006": [{"module":"PiBase.Traits.ContinuumPowerDiscreteNat","name":"PiBase.ContinuumPowerDiscreteNat.t35Space","value":true}]
+    },
+    "S000102": {
+      "P000055": [{"module":"PiBase.Traits.BaireSpaceContinuum","name":"PiBase.BaireSpaceContinuum.isCompletelyMetrizableSpace","value":true}]
+    },
+    "S000103": {
+      "P000003": [{"module":"PiBase.Traits.TychonoffCubeII","name":"PiBase.TychonoffCubeII.t2Space","value":true}],
+      "P000016": [{"module":"PiBase.Traits.TychonoffCubeII","name":"PiBase.TychonoffCubeII.compactSpace","value":true}]
+    },
+    "S000104": {
+      "P000006": [{"module":"PiBase.Traits.OrdinalOmega1TimesTychonoffCube","name":"PiBase.OrdinalOmega1TimesTychonoffCube.t35Space","value":true}]
+    },
+    "S000105": {
+      "P000003": [{"module":"PiBase.Traits.HellySpace","name":"PiBase.HellySpace.t2Space","value":true}]
+    },
+    "S000108": {
+      "P000016": [{"module":"PiBase.Traits.StoneCechIntegers","name":"PiBase.StoneCechIntegers.compactSpace","value":true}]
+    },
+    "S000139": {
+      "P000042": [{"module":"PiBase.Traits.CountableBouquetCircles","name":"PiBase.CountableBouquetCircles.locallyPathConnectedSpace","value":true}]
+    },
+    "S000144": {
+      "P000078": [{"module":"PiBase.Traits.DiamondPoset","name":"PiBase.DiamondPoset.finite","value":true}]
+    },
+    "S000146": {
+      "P000027": [{"module":"PiBase.Traits.CountableProductRationals","name":"PiBase.CountableProductRationals.secondCountableTopology","value":true}],
+      "P000053": [{"module":"PiBase.Traits.CountableProductRationals","name":"PiBase.CountableProductRationals.metrizableSpace","value":true}]
+    },
+    "S000150": {
+      "P000090": [{"module":"PiBase.Traits.RightClosedRayRatUnit","name":"PiBase.RightClosedRayRatUnit.alexandrovDiscrete","value":true}]
+    },
+    "S000158": {
+      "P000016": [{"module":"PiBase.Traits.UnitInterval","name":"PiBase.UnitInterval.compactSpace","value":true}],
+      "P000125": [{"module":"PiBase.Traits.UnitInterval","name":"PiBase.UnitInterval.nontrivial","value":true}]
+    },
+    "S000163": {
+      "P000137": [{"module":"PiBase.Traits.EmptySpace","name":"PiBase.EmptySpace.isEmpty","value":true}]
+    },
+    "S000165": {
+      "P000016": [{"module":"PiBase.Traits.OnePointArensFort","name":"PiBase.OnePointArensFort.compactSpace","value":true}]
+    },
+    "S000170": {
+      "P000003": [{"module":"PiBase.Traits.Circle","name":"PiBase.Circle.t2Space","value":true}]
+    },
+    "S000176": {
+      "P000027": [{"module":"PiBase.Traits.EuclideanPlane","name":"PiBase.EuclideanPlane.secondCountableTopology","value":true}],
+      "P000053": [{"module":"PiBase.Traits.EuclideanPlane","name":"PiBase.EuclideanPlane.metrizableSpace","value":true}]
+    },
+    "S000181": {
+      "P000006": [{"module":"PiBase.Traits.SigmaProductOmega1","name":"PiBase.SigmaProductOmega1.t35Space","value":true}]
+    },
+    "S000184": {
+      "P000078": [{"module":"PiBase.Traits.SumTwoIndiscreteTwo","name":"PiBase.SumTwoIndiscreteTwo.finite","value":true}]
+    },
+    "S000185": {
+      "P000016": [{"module":"PiBase.Traits.OnePointMetricFan","name":"PiBase.OnePointMetricFan.compactSpace","value":true}]
+    },
+    "S000189": {
+      "P000052": [{"module":"PiBase.Traits.DiscreteThree","name":"PiBase.DiscreteThree.discreteTopology","value":true}]
+    },
+    "S000190": {
+      "P000129": [{"module":"PiBase.Traits.IndiscreteThree","name":"PiBase.IndiscreteThree.indiscreteTopology","value":true}]
+    },
+    "S000193": {
+      "P000129": [{"module":"PiBase.Traits.IndiscreteNat","name":"PiBase.IndiscreteNat.indiscreteTopology","value":true}]
+    },
+    "S000194": {
+      "P000129": [{"module":"PiBase.Traits.IndiscreteReal","name":"PiBase.IndiscreteReal.indiscreteTopology","value":true}]
+    },
+    "S000200": {
+      "P000090": [{"module":"PiBase.Traits.RightRayNat","name":"PiBase.RightRayNat.alexandrovDiscrete","value":true}]
+    },
+    "S000209": {
+      "P000016": [{"module":"PiBase.Traits.CircleTwoOrigins","name":"PiBase.CircleTwoOrigins.compactSpace","value":true}]
+    },
+    "S000210": {
+      "P000125": [{"module":"PiBase.Traits.IntervalIco01","name":"PiBase.IntervalIco01.nontrivial","value":true}]
+    },
+    "S000213": {
+      "P000078": [{"module":"PiBase.Traits.Pseudocircle","name":"PiBase.Pseudocircle.finite","value":true}]
+    },
+    "S000218": {
+      "P000006": [{"module":"PiBase.Traits.ProductOmega1Omega1Plus1","name":"PiBase.ProductOmega1Omega1Plus1.t35Space","value":true}]
+    },
+    "S000219": {
+      "P000052": [{"module":"PiBase.Traits.DiscreteSize2c","name":"PiBase.DiscreteSize2c.discreteTopology","value":true}]
+    },
+    "S000220": {
+      "P000090": [{"module":"PiBase.Traits.RightClosedRayOmega1","name":"PiBase.RightClosedRayOmega1.alexandrovDiscrete","value":true}]
+    }
+  }
 }
