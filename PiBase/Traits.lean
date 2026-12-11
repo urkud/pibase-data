@@ -21,6 +21,7 @@ public import PiBase.Traits.DoublePointedReals
 public import PiBase.Traits.EmptySpace
 public import PiBase.Traits.EuclideanPlane
 public import PiBase.Traits.EuclideanReal
+public import PiBase.Traits.ExcludedPointThree
 public import PiBase.Traits.HellySpace
 public import PiBase.Traits.HilbertCube
 public import PiBase.Traits.IndiscreteNat
@@ -29,11 +30,13 @@ public import PiBase.Traits.IndiscreteThree
 public import PiBase.Traits.IndiscreteTwoPoint
 public import PiBase.Traits.IntervalIco01
 public import PiBase.Traits.Irrationals
+public import PiBase.Traits.OddEven
 public import PiBase.Traits.OnePointArensFort
 public import PiBase.Traits.OnePointMetricFan
 public import PiBase.Traits.OnePointRationals
 public import PiBase.Traits.OnePointSequentialFan
 public import PiBase.Traits.OrdinalOmega1TimesTychonoffCube
+public import PiBase.Traits.ParticularPointNat
 public import PiBase.Traits.ParticularPointThree
 public import PiBase.Traits.ProductOmega1Omega1Plus1
 public import PiBase.Traits.Pseudocircle
