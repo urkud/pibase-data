@@ -596,17 +596,26 @@
   "traits": {
     "S000001": {
       "P000052": [{"module":"PiBase.Traits.DiscreteTwoPoint","name":"PiBase.DiscreteTwoPoint.discreteTopology","value":true}],
-      "P000125": [{"module":"PiBase.Traits.DiscreteTwoPoint","name":"PiBase.DiscreteTwoPoint.nontrivial","value":true}]
+      "P000125": [{"module":"PiBase.Traits.DiscreteTwoPoint","name":"PiBase.DiscreteTwoPoint.nontrivial","value":true}],
+      "P000175": [{"module":"PiBase.Traits.DiscreteTwoPoint","name":"PiBase.DiscreteTwoPoint.not_cardinalityGeThree","value":false}]
     },
     "S000002": {
-      "P000052": [{"module":"PiBase.Traits.DiscreteNat","name":"PiBase.DiscreteNat.discreteTopology","value":true}]
+      "P000052": [{"module":"PiBase.Traits.DiscreteNat","name":"PiBase.DiscreteNat.discreteTopology","value":true}],
+      "P000181": [{"module":"PiBase.Traits.DiscreteNat","name":"PiBase.DiscreteNat.countablyInfinite","value":true}]
     },
     "S000003": {
-      "P000052": [{"module":"PiBase.Traits.DiscreteReal","name":"PiBase.DiscreteReal.discreteTopology","value":true}]
+      "P000052": [{"module":"PiBase.Traits.DiscreteReal","name":"PiBase.DiscreteReal.discreteTopology","value":true}],
+      "P000065": [{"module":"PiBase.Traits.DiscreteReal","name":"PiBase.DiscreteReal.cardinalityEqContinuum","value":true}]
     },
     "S000004": {
       "P000125": [{"module":"PiBase.Traits.IndiscreteTwoPoint","name":"PiBase.IndiscreteTwoPoint.nontrivial","value":true}],
-      "P000129": [{"module":"PiBase.Traits.IndiscreteTwoPoint","name":"PiBase.IndiscreteTwoPoint.indiscreteTopology","value":true}]
+      "P000129": [{"module":"PiBase.Traits.IndiscreteTwoPoint","name":"PiBase.IndiscreteTwoPoint.indiscreteTopology","value":true}],
+      "P000175": [{"module":"PiBase.Traits.IndiscreteTwoPoint","name":"PiBase.IndiscreteTwoPoint.not_cardinalityGeThree","value":false}]
+    },
+    "S000007": {
+      "P000040": [{"module":"PiBase.Traits.ParticularPointThree","name":"PiBase.ParticularPointThree.not_ultraconnectedSpace","value":false}],
+      "P000175": [{"module":"PiBase.Traits.ParticularPointThree","name":"PiBase.ParticularPointThree.cardinalityGeThree","value":true}],
+      "P000176": [{"module":"PiBase.Traits.ParticularPointThree","name":"PiBase.ParticularPointThree.not_cardinalityGeFour","value":false}]
     },
     "S000010": {
       "P000125": [{"module":"PiBase.Traits.Sierpinski","name":"PiBase.Sierpinski.nontrivial","value":true}]

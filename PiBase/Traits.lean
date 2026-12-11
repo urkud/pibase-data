@@ -34,6 +34,7 @@ public import PiBase.Traits.OnePointMetricFan
 public import PiBase.Traits.OnePointRationals
 public import PiBase.Traits.OnePointSequentialFan
 public import PiBase.Traits.OrdinalOmega1TimesTychonoffCube
+public import PiBase.Traits.ParticularPointThree
 public import PiBase.Traits.ProductOmega1Omega1Plus1
 public import PiBase.Traits.Pseudocircle
 public import PiBase.Traits.RightClosedRayOmega1

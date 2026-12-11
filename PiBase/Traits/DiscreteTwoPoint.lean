@@ -2,6 +2,7 @@ module
 
 public import Mathlib
 public import PiBase.Meta
+public import PiBase.Properties
 public import PiBase.Spaces.DiscreteTwoPoint
 
 /-!
@@ -23,5 +24,12 @@ theorem discreteTopology : DiscreteTopology DiscreteTwoPoint :=
 @[pibase_trait]
 theorem nontrivial : Nontrivial DiscreteTwoPoint :=
   inferInstance
+
+/-- S000001 has P000175 false. -/
+@[pibase_trait]
+theorem not_cardinalityGeThree : ¬CardinalityGeThree DiscreteTwoPoint := by
+  rintro ⟨h⟩
+  simp [DiscreteTwoPoint] at h
+  norm_num at h
 
 end PiBase.DiscreteTwoPoint

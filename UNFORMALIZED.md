@@ -11,7 +11,7 @@ then rerun `lake exe pibase unformalized`.
 | spaces | 195 | 222 |
 | properties | 243 | 243 |
 | theorems | 150 | 906 |
-| traits (asserted) | 61 | 2102 |
+| traits (asserted) | 68 | 2102 |
 
 ## Spaces (27)
 
@@ -811,19 +811,15 @@ then rerun `lake exe pibase unformalized`.
 | [T000905](https://topology.pi-base.org/theorems/T000905) | $R_1$ ∧ Compact ∧ Countably tight ⇒ Has countable $\pi$-character |  |
 | [T000906](https://topology.pi-base.org/theorems/T000906) | $\aleph$-space ∧ First countable ⇒ Metrizable |  |
 
-## Asserted traits (2041)
+## Asserted traits (2034)
 
 Traits asserted in `spaces/S…/properties/` without a `@[pibase_trait]` proof.
 
 | space | name | properties (value) |
 |---|---|---|
-| [S000001](https://topology.pi-base.org/spaces/S000001) | Discrete topology on $\{0,1\}$ | P000175 (false) |
-| [S000002](https://topology.pi-base.org/spaces/S000002) | Discrete topology on $\omega$ | P000181 |
-| [S000003](https://topology.pi-base.org/spaces/S000003) | Discrete topology on $\mathbb R$ | P000065 |
-| [S000004](https://topology.pi-base.org/spaces/S000004) | Indiscrete topology on $\{0,1\}$ | P000175 (false) |
 | [S000005](https://topology.pi-base.org/spaces/S000005) | Odd-Even Topology | P000002 (false), P000022 (false), P000087, P000094, P000181 |
 | [S000006](https://topology.pi-base.org/spaces/S000006) | Deleted integer topology on $\mathbb R\setminus\mathbb Z$ | P000022 (false), P000027, P000043, P000065, P000087, P000185 |
-| [S000007](https://topology.pi-base.org/spaces/S000007) | Particular point topology on a three-point set | P000040 (false), P000045, P000126, P000175, P000176 (false) |
+| [S000007](https://topology.pi-base.org/spaces/S000007) | Particular point topology on a three-point set | P000045, P000126 |
 | [S000008](https://topology.pi-base.org/spaces/S000008) | Particular point topology on a countably infinite set | P000021 (false), P000033 (false), P000045, P000089, P000090, P000126, P000181, P000205 (false) |
 | [S000009](https://topology.pi-base.org/spaces/S000009) | Particular point topology on $\mathbb R$ | P000033 (false), P000045, P000065, P000089, P000090, P000126, P000205 (false), P000227 |
 | [S000010](https://topology.pi-base.org/spaces/S000010) | Sierpinski space | P000175 (false), P000196, P000201, P000203 |
