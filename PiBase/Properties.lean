@@ -13,6 +13,9 @@ definition on the website. Some caveats:
 * π-Base considers the empty space connected and hyperconnected,
   so these correspond to `PreconnectedSpace` and `PreirreducibleSpace`,
   not `ConnectedSpace`/`IrreducibleSpace`.
+* "Empty" (P000137) is `IsEmpty`, and "has multiple points" (P000125) is `Nontrivial`.
+* "Has a cofinite topology" (P000222) has no Mathlib counterpart; see
+  `PiBase/Properties/HasCofiniteTopology.lean`.
 * π-Base's "path connected" (P000037) also holds for the empty space,
   while Mathlib's `PathConnectedSpace` requires nonemptiness, so it is not linked.
 
@@ -51,3 +54,6 @@ pibase_link P000049 ExtremallyDisconnected
 pibase_link P000052 DiscreteTopology
 pibase_link P000053 TopologicalSpace.MetrizableSpace
 pibase_link P000057 Countable
+pibase_link P000125 Nontrivial
+pibase_link P000129 IndiscreteTopology
+pibase_link P000137 IsEmpty

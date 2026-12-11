@@ -227,7 +227,11 @@
     "P000052": [{"module":"Mathlib.Topology.Order","name":"DiscreteTopology"}],
     "P000053": [{"module":"Mathlib.Topology.Metrizable.Basic","name":"TopologicalSpace.MetrizableSpace"}],
     "P000057": [{"module":"Mathlib.Basic.Countable.Defs","name":"Countable"}],
-    "P000064": [{"module":"Mathlib.Topology.Defs.Basic","name":"BaireSpace"}]
+    "P000064": [{"module":"Mathlib.Topology.Defs.Basic","name":"BaireSpace"}],
+    "P000125": [{"module":"Mathlib.Basic.Nontrivial.Defs","name":"Nontrivial"}],
+    "P000129": [{"module":"Mathlib.Topology.Order","name":"IndiscreteTopology"}],
+    "P000137": [{"module":"Mathlib.Basic.IsEmpty.Defs","name":"IsEmpty"}],
+    "P000222": [{"module":"PiBase.Properties.HasCofiniteTopology","name":"PiBase.HasCofiniteTopology"}]
   },
   "theorems": {}
 }

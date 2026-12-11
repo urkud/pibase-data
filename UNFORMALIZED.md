@@ -9,7 +9,7 @@ then rerun `lake exe pibase unformalized`.
 | kind | formalized | total |
 |---|---|---|
 | spaces | 195 | 222 |
-| properties | 31 | 243 |
+| properties | 35 | 243 |
 | theorems | 0 | 906 |
 
 ## Spaces (27)
@@ -44,7 +44,7 @@ then rerun `lake exe pibase unformalized`.
 | [S000197](https://topology.pi-base.org/spaces/S000197) | Rudin's nonmetrizable manifold | elaborate "van Douwen line" construction |
 | [S000216](https://topology.pi-base.org/spaces/S000216) | Katětov's non-normal subspace of $\beta\mathbb{N}$ | requires choices of limit points in βℕ |
 
-## Properties (212)
+## Properties (208)
 
 | uid | name | notes |
 |---|---|---|
@@ -141,11 +141,9 @@ then rerun `lake exe pibase unformalized`.
 | [P000122](https://topology.pi-base.org/properties/P000122) | Locally Euclidean |  |
 | [P000123](https://topology.pi-base.org/properties/P000123) | Locally $n$-Euclidean |  |
 | [P000124](https://topology.pi-base.org/properties/P000124) | Topological $n$-manifold |  |
-| [P000125](https://topology.pi-base.org/properties/P000125) | Has multiple points |  |
 | [P000126](https://topology.pi-base.org/properties/P000126) | Door |  |
 | [P000127](https://topology.pi-base.org/properties/P000127) | Dowker |  |
 | [P000128](https://topology.pi-base.org/properties/P000128) | $k$-Lindelöf |  |
-| [P000129](https://topology.pi-base.org/properties/P000129) | Indiscrete |  |
 | [P000130](https://topology.pi-base.org/properties/P000130) | Locally compact |  |
 | [P000131](https://topology.pi-base.org/properties/P000131) | Hereditarily Lindelöf |  |
 | [P000132](https://topology.pi-base.org/properties/P000132) | $G_\delta$ space |  |
@@ -153,7 +151,6 @@ then rerun `lake exe pibase unformalized`.
 | [P000134](https://topology.pi-base.org/properties/P000134) | $R_1$ |  |
 | [P000135](https://topology.pi-base.org/properties/P000135) | $R_0$ |  |
 | [P000136](https://topology.pi-base.org/properties/P000136) | Anticompact |  |
-| [P000137](https://topology.pi-base.org/properties/P000137) | Empty |  |
 | [P000138](https://topology.pi-base.org/properties/P000138) | Countably-many continuous self-maps |  |
 | [P000139](https://topology.pi-base.org/properties/P000139) | Has an isolated point |  |
 | [P000140](https://topology.pi-base.org/properties/P000140) | $k_1$-space |  |
@@ -237,7 +234,6 @@ then rerun `lake exe pibase unformalized`.
 | [P000218](https://topology.pi-base.org/properties/P000218) | Ultranormal |  |
 | [P000219](https://topology.pi-base.org/properties/P000219) | Toronto |  |
 | [P000220](https://topology.pi-base.org/properties/P000220) | Ultrametrizable |  |
-| [P000222](https://topology.pi-base.org/properties/P000222) | Has a cofinite topology |  |
 | [P000223](https://topology.pi-base.org/properties/P000223) | Locally contractible |  |
 | [P000224](https://topology.pi-base.org/properties/P000224) | Weakly locally contractible |  |
 | [P000225](https://topology.pi-base.org/properties/P000225) | $LC$ |  |
