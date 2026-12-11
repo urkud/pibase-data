@@ -16,6 +16,10 @@ to the Lean formalization.
   (default: `lean-links.json`) is out of date.
 * `lake exe pibase unformalized [FILE]` writes a Markdown report of all spaces, properties,
   theorems and asserted traits without a Lean counterpart (default: `UNFORMALIZED.md`).
+* `lake exe pibase stub Txxxxxx` writes `PiBase/Theorems/Txxxxxx.lean` with the statement of the
+  theorem and a `sorry` proof, and adds it to `PiBase/Theorems.lean`.
+* `lake exe pibase stub Sxxxxxx Pxxxxxx [true|false]` adds a `sorry` proof of the trait (by
+  default, with the value asserted by π-Base) to `PiBase/Traits/<Space>.lean`.
 
 All commands must be run from the repository root, after `lake build`.
 
@@ -180,6 +184,7 @@ structure Link where
   module : Name
   /-- Optional comment from the attribute. -/
   comment : String
+  deriving Inhabited
 
 /-- Import `PiBase` (and, transitively, Mathlib). -/
 unsafe def loadEnv : IO Environment := do
@@ -437,6 +442,145 @@ def unformalizedMd (spaces props thms : Array Record) (linked : Std.HashSet Stri
 
 /-! ### Main -/
 
+/-! ### Stubs -/
+
+/-- The `lowerCamelCase` form of the last component of a declaration name, used to name
+theorems: `T2Space ↦ t2Space`, `CGWHSpace ↦ cgwhSpace`, `Finite ↦ finite`. -/
+def lowerIdent (n : Name) : String :=
+  let cs := (match n with | .str _ s => s | _ => "").toList
+  let pre := cs.takeWhile fun c => c.isUpper || c.isDigit
+  let rest := cs.drop pre.length
+  if pre.length > 1 && (rest.head?.map Char.isLower).getD false then
+    String.ofList (pre.dropLast.map Char.toLower ++ [pre.getLast!] ++ rest)
+  else
+    String.ofList (pre.map Char.toLower ++ rest)
+
+/-- A declaration name as written inside `namespace PiBase`. -/
+def shortName (n : Name) : String :=
+  (n.replacePrefix `PiBase .anonymous).toString
+
+/-- Greedy word wrap: the first line starts with `pre`, the others with `ind`. -/
+def wrap (pre ind : String) (words : List String) (width : Nat := 100) : String := Id.run do
+  let mut out := pre
+  let mut line := pre
+  let mut first := pre.isEmpty
+  for w in words do
+    if !first && line.length + 1 + w.length > width then
+      out := out ++ "\n" ++ ind ++ w
+      line := ind ++ w
+    else
+      let sep := if first then "" else " "
+      out := out ++ sep ++ w
+      line := line ++ sep ++ w
+    first := false
+  return out
+
+/-- Add `public import mod` to a hub file, keeping the imports sorted. -/
+def addToHub (hub : System.FilePath) (mod : Name) : IO Unit := do
+  let lines := (← IO.FS.lines hub).toList
+  let isImport (l : String) := l.startsWith "public import "
+  let pre := lines.takeWhile (!isImport ·)
+  let imps := (lines.drop pre.length).takeWhile isImport
+  let post := lines.drop (pre.length + imps.length)
+  let new := s!"public import {mod}"
+  if imps.contains new then return
+  let imps := (imps.toArray.push new).qsort (· < ·) |>.toList
+  IO.FS.writeFile hub ("\n".intercalate (pre ++ imps ++ post) ++ "\n")
+
+/-- The modules to import for a set of declarations (`Mathlib` first, then this project's
+modules). -/
+def importsFor (mods : Array Name) : String :=
+  let own := mods.filter (·.getRoot == `PiBase) |>.toList.eraseDups.toArray.qsort
+    (·.toString < ·.toString)
+  String.join (("Mathlib" :: own.toList.map toString).map (s!"public import {·}\n"))
+
+/-- Write `PiBase/Theorems/<uid>.lean`, with the statement of the π-Base theorem `r` and a
+`sorry` proof, and add it to `PiBase/Theorems.lean`. -/
+def stubTheorem (env : Environment) (ls : Array Link) (props : Array Record) (r : Record) :
+    IO UInt32 := do
+  let file : System.FilePath := "PiBase" / "Theorems" / s!"{r.uid}.lean"
+  if ← file.pathExists then
+    IO.eprintln s!"error: {file} already exists"; return 1
+  let declOf (p : String) : Option Link := ls.find? (·.uid == p)
+  let pname (p : String) : String := (props.find? (·.uid == p)).map (·.name) |>.getD p
+  let mut missing := #[]
+  for a in r.hyps ++ r.concls do
+    if (declOf a.property).isNone then missing := missing.push a.property
+  unless missing.isEmpty do
+    IO.eprintln s!"error: properties {", ".intercalate missing.toList} are not formalized"
+    return 1
+  let link (a : Atom) := (declOf a.property).get!
+  let lit (a : Atom) := (if a.value then "" else "¬") ++ s!"{shortName (link a).decl} X"
+  let words (a : Atom) := (if a.value then "" else "¬") ++ pname a.property
+  let mut name := "_of_".intercalate <| (r.concls ++ r.hyps).toList.map fun a =>
+    (if a.value then "" else "not_") ++ lowerIdent (link a).decl
+  if env.contains (`PiBase ++ name.toName) then name := s!"{name}_{r.uid}"
+  let mut binders := #["(X : Type*)", "[TopologicalSpace X]"]
+  let mut i := 0
+  for a in r.hyps do
+    if a.value then
+      binders := binders.push s!"[{shortName (link a).decl} X]"
+    else
+      binders := binders.push s!"(h{if i == 0 then "" else toString i} : {lit a})"
+      i := i + 1
+  let sig := wrap s!"theorem {name}" "    " binders.toList (width := 98)
+  let stmt := " ∧ ".intercalate (r.hyps.toList.map words) ++ " ⇒ " ++
+    " ∧ ".intercalate (r.concls.toList.map words)
+  let words' := stmt.splitOn " "
+  let content := "module\n\n" ++ importsFor ((r.hyps ++ r.concls).map (link · |>.module)) ++
+    "\n/-!\n" ++ wrap "#" "  " (s!"{r.uid}:" :: words') ++ "\n-/\n\n" ++
+    "@[expose] public section\n\nopen Set Filter Topology TopologicalSpace\n\n" ++
+    "namespace PiBase\n\n" ++ wrap "/--" "" (words' ++ ["-/"]) ++ "\n" ++
+    s!"@[pibase topology {r.uid}]\n{sig} :\n    {" ∧ ".intercalate (r.concls.toList.map lit)} := by\n" ++
+    "  sorry\n\nend PiBase\n"
+  IO.FS.writeFile file content
+  addToHub ("PiBase" / "Theorems.lean") (`PiBase.Theorems ++ r.uid.toName)
+  IO.println s!"Wrote {file}"
+  return 0
+
+/-- Add a `sorry` proof of the trait `space`/`property` (with the asserted value, unless
+`value?` is given) to `PiBase/Traits/<Space>.lean`, creating the file if needed. -/
+def stubTrait (env : Environment) (ls : Array Link) (asserted : Array Trait)
+    (space property : String) (value? : Option Bool) : IO UInt32 := do
+  let some sl := ls.find? (·.uid == space)
+    | IO.eprintln s!"error: space {space} is not formalized"; return 1
+  let some pl := ls.find? (·.uid == property)
+    | IO.eprintln s!"error: property {property} is not formalized"; return 1
+  let asserted? := (asserted.find? fun t => t.space == space && t.property == property).map
+    (·.value)
+  let some value := value? <|> asserted?
+    | IO.eprintln s!"error: π-Base does not assert {property} for {space}; \
+        pass `true` or `false`"; return 1
+  let short := shortName sl.decl
+  let ns := sl.decl
+  let name := (if value then "" else "not_") ++ lowerIdent pl.decl
+  if env.contains (ns ++ name.toName) then
+    IO.eprintln s!"error: {ns ++ name.toName} already exists"; return 1
+  let file : System.FilePath := "PiBase" / "Traits" / s!"{short}.lean"
+  let content ← if ← file.pathExists then IO.FS.readFile file else
+    addToHub ("PiBase" / "Traits.lean") (`PiBase.Traits ++ short.toName)
+    pure <| "module\n\npublic import Mathlib\npublic import PiBase.Meta\n" ++
+      s!"public import {sl.module}\n\n/-!\n# Traits of `{short}` ({space})\n-/\n\n" ++
+      "@[expose] public section\n\nopen Set Filter Topology TopologicalSpace\n\n" ++
+      s!"namespace {ns}\n\nend {ns}\n"
+  -- import the property's module, unless it is already (transitively) imported
+  let mut content := content
+  let imp := s!"public import {pl.module}\n"
+  if pl.module.getRoot == `PiBase && !(content.contains imp) &&
+      !(content.contains "public import PiBase.Properties\n") then
+    content := content.replace "public import PiBase.Meta\n" ("public import PiBase.Meta\n" ++ imp)
+  let endNs := s!"end {ns}\n"
+  unless content.endsWith endNs do
+    IO.eprintln s!"error: {file} does not end with `{endNs.trimAscii}`"; return 1
+  let ty := s!"{if value then "" else "¬"}{shortName pl.decl} {short}"
+  let head := s!"theorem {name} :"
+  let sig := if head.length + ty.length + 9 > 100 then s!"{head}\n    {ty}" else s!"{head} {ty}"
+  let decl := s!"/-- {space} has {property}{if value then "" else " false"}. -/\n" ++
+    s!"@[pibase_trait]\n{sig} := by\n  sorry\n\n"
+  IO.FS.writeFile file ((content.dropEnd endNs.length).toString ++ decl ++ endNs)
+  IO.println s!"Wrote {file}"
+  return 0
+
 /-- Shared setup for all subcommands. -/
 unsafe def withData (k : Environment → Array Link → Std.HashMap String String →
     Array Record → Array Record → Array Record → Array Trait → Array TraitLink → IO UInt32) :
@@ -487,8 +631,24 @@ unsafe def main (args : List String) : IO UInt32 := do
       IO.FS.writeFile file (unformalizedMd spaces props thms linked ns asserted trs)
       IO.println s!"Wrote {file}"
       return 0
+  | ["stub", uid] =>
+    withData fun env ls _ _ props thms _ _ => do
+      let some r := thms.find? (·.uid == uid)
+        | IO.eprintln s!"error: no theorem {uid}"; return 1
+      stubTheorem env ls props r
+  | "stub" :: space :: property :: rest =>
+    let value? : Option (Option Bool) := match rest with
+      | [] => some none
+      | ["true"] => some (some true)
+      | ["false"] => some (some false)
+      | _ => none
+    let some value? := value?
+      | IO.eprintln "usage: lake exe pibase stub SPACE PROPERTY [true|false]"; return 2
+    withData fun env ls _ _ _ _ asserted _ => stubTrait env ls asserted space property value?
   | _ =>
-    IO.eprintln "usage: lake exe pibase (export | check | unformalized) [FILE]"
+    IO.eprintln <| "usage: lake exe pibase (export | check | unformalized) [FILE]\n" ++
+      "       lake exe pibase stub THEOREM\n" ++
+      "       lake exe pibase stub SPACE PROPERTY [true|false]"
     return 2
 
 end PiBase.Cli

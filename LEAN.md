@@ -88,3 +88,16 @@ copy its contents into the front matter, if that's preferred).
 `lake exe pibase unformalized` regenerates [`UNFORMALIZED.md`](UNFORMALIZED.md), which lists every
 space, property and theorem without a linked Lean declaration, together with the notes from
 `PiBase/Unformalized.lean`.
+
+## Starting a new theorem or trait
+
+```sh
+lake exe pibase stub T000004              # writes PiBase/Theorems/T000004.lean
+lake exe pibase stub S000007 P000045      # adds a trait to PiBase/Traits/ParticularPointThree.lean
+lake exe pibase stub S000007 P000045 true # same, for a trait that π-Base does not assert
+```
+
+The stub has the statement checked by `lake exe pibase check`, the imports it needs, and a `sorry`
+proof; new files are added to `PiBase/Theorems.lean` or `PiBase/Traits.lean`. All properties
+involved must already be formalized. After replacing the `sorry`, run `lake build` and
+`lake exe pibase export`.
