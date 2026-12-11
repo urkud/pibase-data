@@ -23,6 +23,7 @@ public import PiBase.Properties.CardinalityLeContinuum
 public import PiBase.Properties.CardinalityLeTwoPowContinuum
 public import PiBase.Properties.CardinalityLtContinuum
 public import PiBase.Properties.CardinalityLtMeasurable
+public import PiBase.Properties.CGWHSpace
 public import PiBase.Properties.CechCompleteSpace
 public import PiBase.Properties.CollectionwiseNormalSpace
 public import PiBase.Properties.ContinuumSpace
@@ -89,6 +90,7 @@ public import PiBase.Properties.HereditarilySeparableSpace
 public import PiBase.Properties.HomogeneousSpace
 public import PiBase.Properties.InjectivelyPathConnectedSpace
 public import PiBase.Properties.K1HausdorffSpace
+public import PiBase.Properties.K2HausdorffSpace
 public import PiBase.Properties.K3Space
 public import PiBase.Properties.KCSpace
 public import PiBase.Properties.KLindelofSpace

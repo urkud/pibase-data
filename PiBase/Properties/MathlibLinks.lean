@@ -21,6 +21,9 @@ definition on the website. Some caveats:
 * "Locally contractible" (P000223) asks for a base of contractible open sets; Mathlib's
   `LocallyContractibleSpace` is π-Base's "$LC$" (P000225).
 
+* "$k_2$-space" (P000141) quantifies over all compact Hausdorff spaces; π-Base does not care
+  about universes, so we link `CompactlyGeneratedSpace`, which uses those in the universe of `X`.
+
 Properties without a Mathlib counterpart are defined in the other files of
 `PiBase/Properties/`.
 
@@ -81,6 +84,7 @@ pibase_link P000131 HereditarilyLindelofSpace
 pibase_link P000134 R1Space
 pibase_link P000135 R0Space
 pibase_link P000140 CompactlyCoherentSpace
+pibase_link P000141 CompactlyGeneratedSpace
 pibase_link P000192 QuasiSober
 pibase_link P000199 ContractibleSpace
 pibase_link P000208 TopologicalSpace.NoetherianSpace

@@ -9,7 +9,7 @@ then rerun `lake exe pibase unformalized`.
 | kind | formalized | total |
 |---|---|---|
 | spaces | 195 | 222 |
-| properties | 240 | 243 |
+| properties | 243 | 243 |
 | theorems | 0 | 906 |
 
 ## Spaces (27)
@@ -44,13 +44,10 @@ then rerun `lake exe pibase unformalized`.
 | [S000197](https://topology.pi-base.org/spaces/S000197) | Rudin's nonmetrizable manifold | elaborate "van Douwen line" construction |
 | [S000216](https://topology.pi-base.org/spaces/S000216) | Katětov's non-normal subspace of $\beta\mathbb{N}$ | requires choices of limit points in βℕ |
 
-## Properties (3)
+## Properties (0)
 
 | uid | name | notes |
 |---|---|---|
-| [P000141](https://topology.pi-base.org/properties/P000141) | $k_2$-space | quantifies over all compact Hausdorff spaces; Mathlib's `CompactlyGeneratedSpace` only uses those in the universe of `X`, and it is not clear that this is equivalent |
-| [P000148](https://topology.pi-base.org/properties/P000148) | CGWH | defined via P000141, see there |
-| [P000171](https://topology.pi-base.org/properties/P000171) | $k_2$-Hausdorff | quantifies over all compact Hausdorff spaces, as P000141 |
 
 ## Theorems (906)
 

@@ -42,8 +42,3 @@ pibase_unformalized S000180 "elaborate paper construction"
 pibase_unformalized S000183 "defined by a minimality property on a disjoint union"
 pibase_unformalized S000197 "elaborate \"van Douwen line\" construction"
 pibase_unformalized S000216 "requires choices of limit points in βℕ"
-
--- Properties
-pibase_unformalized P000141 "quantifies over all compact Hausdorff spaces; Mathlib's `CompactlyGeneratedSpace` only uses those in the universe of `X`, and it is not clear that this is equivalent"
-pibase_unformalized P000148 "defined via P000141, see there"
-pibase_unformalized P000171 "quantifies over all compact Hausdorff spaces, as P000141"
