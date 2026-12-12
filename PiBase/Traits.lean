@@ -17,6 +17,7 @@ public import PiBase.Traits.CountableProductReals
 public import PiBase.Traits.DeletedTychonoffPlank
 public import PiBase.Traits.DiamondPoset
 public import PiBase.Traits.DiscreteNat
+public import PiBase.Traits.DiscreteRationalExtension
 public import PiBase.Traits.DiscreteReal
 public import PiBase.Traits.DiscreteSize2c
 public import PiBase.Traits.DiscreteThree
@@ -47,6 +48,7 @@ public import PiBase.Traits.IntervalIco01
 public import PiBase.Traits.Irrationals
 public import PiBase.Traits.KhalimskyLine
 public import PiBase.Traits.Kirch
+public import PiBase.Traits.MichaelLine
 public import PiBase.Traits.NestedInterval
 public import PiBase.Traits.OddEven
 public import PiBase.Traits.OnePointArensFort
@@ -59,6 +61,8 @@ public import PiBase.Traits.OrdinalOmegaPlusOmegaPlusOne
 public import PiBase.Traits.OverlappingInterval
 public import PiBase.Traits.ParticularPointNat
 public import PiBase.Traits.ParticularPointThree
+public import PiBase.Traits.PointedIrrationalExtension
+public import PiBase.Traits.PointedRationalExtension
 public import PiBase.Traits.ProductOmega1Omega1Plus1
 public import PiBase.Traits.Pseudocircle
 public import PiBase.Traits.RationalFocalPoint
