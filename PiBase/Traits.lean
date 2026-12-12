@@ -23,6 +23,7 @@ public import PiBase.Traits.DiscreteSize2c
 public import PiBase.Traits.DiscreteThree
 public import PiBase.Traits.DiscreteTwoPoint
 public import PiBase.Traits.Divisor
+public import PiBase.Traits.DoubleOriginPlane
 public import PiBase.Traits.DoublePointedCocountableReal
 public import PiBase.Traits.DoublePointedReals
 public import PiBase.Traits.EitherOr
@@ -65,6 +66,7 @@ public import PiBase.Traits.PointedIrrationalExtension
 public import PiBase.Traits.PointedRationalExtension
 public import PiBase.Traits.ProductOmega1Omega1Plus1
 public import PiBase.Traits.Pseudocircle
+public import PiBase.Traits.RationalExtensionPlane
 public import PiBase.Traits.RationalFocalPoint
 public import PiBase.Traits.RationalNumbers
 public import PiBase.Traits.RightClosedRayOmega1
@@ -77,6 +79,7 @@ public import PiBase.Traits.SmirnovDeletedSequence
 public import PiBase.Traits.SquareOnePointRationals
 public import PiBase.Traits.StoneCechIntegers
 public import PiBase.Traits.SumTwoIndiscreteTwo
+public import PiBase.Traits.Telophase
 public import PiBase.Traits.TychonoffCubeII
 public import PiBase.Traits.UnitInterval
 public import PiBase.Traits.WeakHilbert

@@ -103,3 +103,10 @@ The stub has the statement checked by `lake exe pibase check`, the imports it ne
 proof; new files are added to `PiBase/Theorems.lean` or `PiBase/Traits.lean`. All properties
 involved must already be formalized. After replacing the `sorry`, run `lake build` and
 `lake exe pibase export`.
+
+## Ported proofs
+
+Some theorem proofs are ported or adapted from
+[pibase-lean](https://github.com/felixpernegger/pibase-lean) by Felix Pernegger and
+contributors, licensed under Apache-2.0. Each such theorem says so in its docstring, with a
+link to the original file at the commit it was ported from.
