@@ -35,8 +35,10 @@ public import PiBase.Traits.IndiscreteNat
 public import PiBase.Traits.IndiscreteReal
 public import PiBase.Traits.IndiscreteThree
 public import PiBase.Traits.IndiscreteTwoPoint
+public import PiBase.Traits.InterlockingInterval
 public import PiBase.Traits.IntervalIco01
 public import PiBase.Traits.Irrationals
+public import PiBase.Traits.NestedInterval
 public import PiBase.Traits.OddEven
 public import PiBase.Traits.OnePointArensFort
 public import PiBase.Traits.OnePointMetricFan
@@ -45,6 +47,7 @@ public import PiBase.Traits.OnePointSequentialFan
 public import PiBase.Traits.OrdinalOmega1TimesTychonoffCube
 public import PiBase.Traits.OrdinalOmegaPlusOmega
 public import PiBase.Traits.OrdinalOmegaPlusOmegaPlusOne
+public import PiBase.Traits.OverlappingInterval
 public import PiBase.Traits.ParticularPointNat
 public import PiBase.Traits.ParticularPointThree
 public import PiBase.Traits.ProductOmega1Omega1Plus1
@@ -53,6 +56,7 @@ public import PiBase.Traits.RationalNumbers
 public import PiBase.Traits.RightClosedRayOmega1
 public import PiBase.Traits.RightClosedRayRatUnit
 public import PiBase.Traits.RightRayNat
+public import PiBase.Traits.RightRayReal
 public import PiBase.Traits.Sierpinski
 public import PiBase.Traits.SigmaProductOmega1
 public import PiBase.Traits.SquareOnePointRationals

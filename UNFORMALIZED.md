@@ -10,8 +10,8 @@ then rerun `lake exe pibase unformalized`.
 |---|---|---|
 | spaces | 195 | 222 |
 | properties | 243 | 243 |
-| theorems | 311 | 906 |
-| traits (asserted) | 175 | 2102 |
+| theorems | 368 | 906 |
+| traits (asserted) | 219 | 2102 |
 
 ## Spaces (27)
 
@@ -50,7 +50,7 @@ then rerun `lake exe pibase unformalized`.
 | uid | name | notes |
 |---|---|---|
 
-## Theorems (595)
+## Theorems (538)
 
 | uid | statement | notes |
 |---|---|---|
@@ -128,66 +128,9 @@ then rerun `lake exe pibase unformalized`.
 | [T000279](https://topology.pi-base.org/theorems/T000279) | Hemicompact ∧ First countable ⇒ Weakly locally compact |  |
 | [T000353](https://topology.pi-base.org/theorems/T000353) | Strategic Menger ⇒ $\omega$-Menger |  |
 | [T000355](https://topology.pi-base.org/theorems/T000355) | Strategically Rothberger ⇒ $\omega$-Rothberger |  |
-| [T000362](https://topology.pi-base.org/theorems/T000362) | $\omega$-Menger ⇒ Menger |  |
-| [T000363](https://topology.pi-base.org/theorems/T000363) | $T_1$ ∧ Markov Rothberger ⇒ Countable |  |
-| [T000364](https://topology.pi-base.org/theorems/T000364) | $k$-Lindelöf ⇒ $\omega$-Lindelöf |  |
-| [T000365](https://topology.pi-base.org/theorems/T000365) | Markov $k$-Rothberger ⇒ Strategically $k$-Rothberger |  |
-| [T000366](https://topology.pi-base.org/theorems/T000366) | Strategically $k$-Rothberger ⇒ $k$-Rothberger |  |
-| [T000367](https://topology.pi-base.org/theorems/T000367) | Markov $k$-Menger ⇒ Strategically $k$-Menger |  |
-| [T000368](https://topology.pi-base.org/theorems/T000368) | Strategically $k$-Menger ⇒ $k$-Menger |  |
-| [T000369](https://topology.pi-base.org/theorems/T000369) | $k$-Menger ⇒ $k$-Lindelöf |  |
-| [T000370](https://topology.pi-base.org/theorems/T000370) | $k$-Rothberger ⇒ $k$-Menger |  |
-| [T000371](https://topology.pi-base.org/theorems/T000371) | Strategically $k$-Rothberger ⇒ Strategically $k$-Menger |  |
-| [T000372](https://topology.pi-base.org/theorems/T000372) | Markov $k$-Rothberger ⇒ Markov $k$-Menger |  |
-| [T000373](https://topology.pi-base.org/theorems/T000373) | Hemicompact ⇒ Markov $k$-Rothberger |  |
-| [T000374](https://topology.pi-base.org/theorems/T000374) | $T_1$ ∧ First countable ∧ $k$-Menger ⇒ Hemicompact |  |
-| [T000375](https://topology.pi-base.org/theorems/T000375) | $k$-Menger ⇒ $\omega$-Menger |  |
-| [T000376](https://topology.pi-base.org/theorems/T000376) | Has a $\sigma$-locally finite network ∧ Lindelöf ⇒ Has a countable network |  |
-| [T000377](https://topology.pi-base.org/theorems/T000377) | Anticompact ∧ $\omega$-Lindelöf ⇒ $k$-Lindelöf |  |
-| [T000378](https://topology.pi-base.org/theorems/T000378) | Anticompact ∧ $\omega$-Menger ⇒ $k$-Menger |  |
 | [T000379](https://topology.pi-base.org/theorems/T000379) | Anticompact ∧ Strategically Rothberger ⇒ Strategically $k$-Rothberger |  |
-| [T000380](https://topology.pi-base.org/theorems/T000380) | Anticompact ∧ $\omega$-Rothberger ⇒ $k$-Rothberger |  |
-| [T000381](https://topology.pi-base.org/theorems/T000381) | $R_0$ ∧ Markov $k$-Rothberger ⇒ Hemicompact |  |
 | [T000382](https://topology.pi-base.org/theorems/T000382) | $T_4$ ∧ Submetacompact ∧ Cardinality less than every measurable cardinal ⇒ Realcompact |  |
-| [T000383](https://topology.pi-base.org/theorems/T000383) | Cardinality $\leq 2^{\mathfrak c}$ ⇒ Cardinality less than every measurable cardinal |  |
-| [T000384](https://topology.pi-base.org/theorems/T000384) | $T_3$ ∧ Lindelöf ⇒ Realcompact |  |
-| [T000385](https://topology.pi-base.org/theorems/T000385) | Realcompact ⇒ $T_{3 \frac{1}{2}}$ |  |
-| [T000386](https://topology.pi-base.org/theorems/T000386) | Pseudocompact ∧ Realcompact ⇒ Compact |  |
-| [T000387](https://topology.pi-base.org/theorems/T000387) | Has a $\sigma$-locally finite $k$-network ∧ Lindelöf ⇒ Has a countable $k$-network |  |
-| [T000388](https://topology.pi-base.org/theorems/T000388) | $G_\delta$ space ⇒ Countably metacompact |  |
-| [T000389](https://topology.pi-base.org/theorems/T000389) | Countably metacompact ∧ Normal ⇒ Countably paracompact |  |
-| [T000390](https://topology.pi-base.org/theorems/T000390) | Cardinality $\leq\mathfrak c$ ⇒ Cardinality $\leq 2^{\mathfrak c}$ |  |
-| [T000391](https://topology.pi-base.org/theorems/T000391) | Cardinality $\leq\mathfrak c$ ∧ ¬(Cardinality $\lt\mathfrak c$) ⇒ Cardinality $=\mathfrak c$ |  |
-| [T000392](https://topology.pi-base.org/theorems/T000392) | Regular ∧ Markov $k$-Menger ⇒ Hemicompact |  |
-| [T000393](https://topology.pi-base.org/theorems/T000393) | Extremally disconnected ∧ Semiregular ⇒ Zero dimensional |  |
-| [T000394](https://topology.pi-base.org/theorems/T000394) | Metrizable ∧ Realcompact ⇒ Cardinality less than every measurable cardinal |  |
-| [T000395](https://topology.pi-base.org/theorems/T000395) | P-space ∧ Lindelöf ∧ $T_2$ ⇒ Normal |  |
-| [T000396](https://topology.pi-base.org/theorems/T000396) | P-space ∧ Functionally Hausdorff ⇒ Totally separated |  |
-| [T000397](https://topology.pi-base.org/theorems/T000397) | Countable sets are discrete ∧ Countably compact ⇒ Finite |  |
-| [T000398](https://topology.pi-base.org/theorems/T000398) | P-space ∧ $T_3$ ∧ Pseudocompact ⇒ Finite |  |
 | [T000399](https://topology.pi-base.org/theorems/T000399) | Ordinal space ⇒ Cozero complemented |  |
-| [T000400](https://topology.pi-base.org/theorems/T000400) | Connected ∧ Strongly zero-dimensional ⇒ Strongly connected |  |
-| [T000401](https://topology.pi-base.org/theorems/T000401) | Normal ⇒ Pseudonormal |  |
-| [T000402](https://topology.pi-base.org/theorems/T000402) | $T_1$ ∧ Pseudonormal ⇒ Regular |  |
-| [T000403](https://topology.pi-base.org/theorems/T000403) | Regular ∧ P-space ⇒ Pseudonormal |  |
-| [T000404](https://topology.pi-base.org/theorems/T000404) | Sequential ∧ US ∧ Density $\leq\mathfrak c$ ⇒ Cardinality $\leq\mathfrak c$ |  |
-| [T000405](https://topology.pi-base.org/theorems/T000405) | $T_2$ ∧ Lindelöf ∧ First countable ⇒ Cardinality $\leq\mathfrak c$ |  |
-| [T000406](https://topology.pi-base.org/theorems/T000406) | Pseudonormal ∧ Countable ⇒ Normal |  |
-| [T000407](https://topology.pi-base.org/theorems/T000407) | Metrizable ⇒ Submetrizable |  |
-| [T000408](https://topology.pi-base.org/theorems/T000408) | Submetrizable ⇒ Functionally Hausdorff |  |
-| [T000409](https://topology.pi-base.org/theorems/T000409) | Separable ∧ Submetrizable ⇒ Has a coarser separable metrizable topology |  |
-| [T000410](https://topology.pi-base.org/theorems/T000410) | Has a coarser separable metrizable topology ⇒ Submetrizable |  |
-| [T000411](https://topology.pi-base.org/theorems/T000411) | Discrete ∧ Cardinality $\leq\mathfrak c$ ⇒ Has a coarser separable metrizable topology |  |
-| [T000412](https://topology.pi-base.org/theorems/T000412) | Has a coarser separable metrizable topology ⇒ Cardinality $\leq\mathfrak c$ |  |
-| [T000413](https://topology.pi-base.org/theorems/T000413) | Anticompact ∧ $T_1$ ⇒ Sequentially discrete |  |
-| [T000414](https://topology.pi-base.org/theorems/T000414) | Sequentially discrete ⇒ US |  |
-| [T000415](https://topology.pi-base.org/theorems/T000415) | P-space ∧ $T_1$ ⇒ Countable sets are discrete |  |
-| [T000416](https://topology.pi-base.org/theorems/T000416) | Sequential ∧ Sequentially discrete ⇒ Discrete |  |
-| [T000417](https://topology.pi-base.org/theorems/T000417) | Separable ∧ Countable sets are discrete ⇒ Countable |  |
-| [T000418](https://topology.pi-base.org/theorems/T000418) | Countably tight ∧ Countable sets are discrete ⇒ Discrete |  |
-| [T000419](https://topology.pi-base.org/theorems/T000419) | Semi-Hausdorff ⇒ $T_1$ |  |
-| [T000420](https://topology.pi-base.org/theorems/T000420) | $T_2$ ⇒ Semi-Hausdorff |  |
-| [T000421](https://topology.pi-base.org/theorems/T000421) | $T_1$ ∧ Semiregular ⇒ Semi-Hausdorff |  |
 | [T000422](https://topology.pi-base.org/theorems/T000422) | Semi-Hausdorff ∧ Has multiple points ⇒ ¬(Hyperconnected) |  |
 | [T000423](https://topology.pi-base.org/theorems/T000423) | Weakly locally compact ∧ $k_1$-Hausdorff ⇒ $T_2$ |  |
 | [T000424](https://topology.pi-base.org/theorems/T000424) | $k_1$-Hausdorff ⇒ KC |  |
@@ -650,7 +593,7 @@ then rerun `lake exe pibase unformalized`.
 | [T000905](https://topology.pi-base.org/theorems/T000905) | $R_1$ ∧ Compact ∧ Countably tight ⇒ Has countable $\pi$-character |  |
 | [T000906](https://topology.pi-base.org/theorems/T000906) | $\aleph$-space ∧ First countable ⇒ Metrizable |  |
 
-## Asserted traits (1927)
+## Asserted traits (1883)
 
 Traits asserted in `spaces/S…/properties/` without a `@[pibase_trait]` proof.
 
@@ -676,11 +619,7 @@ Traits asserted in `spaces/S…/properties/` without a `@[pibase_trait]` proof.
 | [S000039](https://topology.pi-base.org/spaces/S000039) | Closed long ray | P000016, P000036, P000037 (false), P000046 (false), P000061, P000065, P000103 (false), P000133, P000174, P000215 (false) |
 | [S000040](https://topology.pi-base.org/spaces/S000040) | Altered long ray | P000009, P000020, P000029 (false), P000037 (false), P000041 (false), P000046 (false), P000056 (false), P000062, P000065, P000081 (false), P000117 (false), P000120, P000204, P000205 (false) |
 | [S000041](https://topology.pi-base.org/spaces/S000041) | Lexicographically ordered unit square $[0,1]^2$ | P000016, P000028, P000036, P000037 (false), P000046 (false), P000061 (false), P000076 (false), P000133 |
-| [S000042](https://topology.pi-base.org/spaces/S000042) | Right ray topology on the reals | P000001, P000027, P000038, P000043, P000056, P000065, P000086, P000089 (false), P000130, P000152, P000196 |
 | [S000043](https://topology.pi-base.org/spaces/S000043) | Sorgenfrey line | P000026, P000050, P000063 (false), P000065, P000066 (false), P000076 (false), P000086, P000102 (false), P000149 (false), P000154, P000166, P000182 (false), P000206 |
-| [S000044](https://topology.pi-base.org/spaces/S000044) | Nested interval topology | P000027, P000033 (false), P000038, P000043, P000065, P000139 (false), P000196, P000226 |
-| [S000045](https://topology.pi-base.org/spaces/S000045) | Overlapping interval topology | P000013 (false), P000016, P000027, P000038, P000043, P000073, P000075 (false), P000089, P000130, P000139 (false), P000152, P000201, P000216 (false) |
-| [S000046](https://topology.pi-base.org/spaces/S000046) | Interlocking interval topology | P000027, P000031, P000032 (false), P000038, P000039, P000043, P000056, P000065, P000086 (false), P000090, P000165, P000199 |
 | [S000047](https://topology.pi-base.org/spaces/S000047) | Countable sum of Sierpinski spaces | P000001, P000002 (false), P000014, P000021 (false), P000024, P000049, P000094, P000126 (false), P000146, P000181, P000216 |
 | [S000048](https://topology.pi-base.org/spaces/S000048) | Cofinite topology on $\omega$ extended by a non-open generic point | P000001, P000013 (false), P000027, P000042, P000044 (false), P000138 (false), P000139 (false), P000181, P000192, P000201, P000208 |
 | [S000049](https://topology.pi-base.org/spaces/S000049) | Divisor topology | P000001, P000010 (false), P000014 (false), P000039 (false), P000040, P000089 (false), P000094, P000181, P000199, P000226 (false) |
