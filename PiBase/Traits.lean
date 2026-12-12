@@ -10,6 +10,7 @@ public import PiBase.Traits.CofiniteNat
 public import PiBase.Traits.CofiniteReal
 public import PiBase.Traits.ContinuumPowerDiscreteNat
 public import PiBase.Traits.CountableBouquetCircles
+public import PiBase.Traits.CountableComplementExtension
 public import PiBase.Traits.CountableFortSpace
 public import PiBase.Traits.CountableProductRationals
 public import PiBase.Traits.CountableProductReals
@@ -35,7 +36,9 @@ public import PiBase.Traits.Golomb
 public import PiBase.Traits.HellySpace
 public import PiBase.Traits.HilbertCube
 public import PiBase.Traits.HjalmarEkdal
+public import PiBase.Traits.IndiscreteIrrationalExtension
 public import PiBase.Traits.IndiscreteNat
+public import PiBase.Traits.IndiscreteRationalExtension
 public import PiBase.Traits.IndiscreteReal
 public import PiBase.Traits.IndiscreteThree
 public import PiBase.Traits.IndiscreteTwoPoint
@@ -66,6 +69,7 @@ public import PiBase.Traits.RightRayNat
 public import PiBase.Traits.RightRayReal
 public import PiBase.Traits.Sierpinski
 public import PiBase.Traits.SigmaProductOmega1
+public import PiBase.Traits.SmirnovDeletedSequence
 public import PiBase.Traits.SquareOnePointRationals
 public import PiBase.Traits.StoneCechIntegers
 public import PiBase.Traits.SumTwoIndiscreteTwo

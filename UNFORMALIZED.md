@@ -10,8 +10,8 @@ then rerun `lake exe pibase unformalized`.
 |---|---|---|
 | spaces | 195 | 222 |
 | properties | 243 | 243 |
-| theorems | 482 | 906 |
-| traits (asserted) | 306 | 2102 |
+| theorems | 541 | 906 |
+| traits (asserted) | 356 | 2102 |
 
 ## Spaces (27)
 
@@ -50,7 +50,7 @@ then rerun `lake exe pibase unformalized`.
 | uid | name | notes |
 |---|---|---|
 
-## Theorems (424)
+## Theorems (365)
 
 | uid | statement | notes |
 |---|---|---|
@@ -137,66 +137,7 @@ then rerun `lake exe pibase unformalized`.
 | [T000476](https://topology.pi-base.org/theorems/T000476) | $T_2$ ∧ Compact ∧ Embeds in a topological $W$-group ⇒ Corson compact |  |
 | [T000536](https://topology.pi-base.org/theorems/T000536) | Locally Euclidean ∧ Connected ⇒ Locally $n$-Euclidean |  |
 | [T000545](https://topology.pi-base.org/theorems/T000545) | Submetacompact ∧ Normal ⇒ Shrinking |  |
-| [T000555](https://topology.pi-base.org/theorems/T000555) | Hyperconnected ∧ Ultraconnected ∧ Cardinality $\geq 4$ ⇒ ¬(Biconnected) |  |
-| [T000556](https://topology.pi-base.org/theorems/T000556) | Ultraparacompact ∧ Connected ∧ ¬(Empty) ⇒ Has a point with a unique neighborhood |  |
-| [T000557](https://topology.pi-base.org/theorems/T000557) | $T_0$ ∧ Alexandrov ∧ Second countable ⇒ Countable |  |
-| [T000558](https://topology.pi-base.org/theorems/T000558) | Has a cut point ⇒ Cardinality $\geq 3$ |  |
-| [T000559](https://topology.pi-base.org/theorems/T000559) | Has countable extent ∧ Discrete ⇒ Countable |  |
-| [T000560](https://topology.pi-base.org/theorems/T000560) | Hereditarily separable ⇒ Has countable spread |  |
-| [T000561](https://topology.pi-base.org/theorems/T000561) | Has countable spread ⇒ Has countable extent |  |
-| [T000562](https://topology.pi-base.org/theorems/T000562) | Lindelöf ⇒ Has countable extent |  |
-| [T000563](https://topology.pi-base.org/theorems/T000563) | Has countable spread ⇒ Countable chain condition |  |
-| [T000564](https://topology.pi-base.org/theorems/T000564) | Locally finite ⇒ Locally countable |  |
-| [T000565](https://topology.pi-base.org/theorems/T000565) | Locally finite ⇒ Alexandrov |  |
-| [T000566](https://topology.pi-base.org/theorems/T000566) | Hereditarily connected ⇒ Has countable spread |  |
-| [T000567](https://topology.pi-base.org/theorems/T000567) | Hereditarily connected ∧ Locally finite ⇒ Countable |  |
-| [T000568](https://topology.pi-base.org/theorems/T000568) | Door ∧ Hyperconnected ⇒ Anticompact |  |
-| [T000569](https://topology.pi-base.org/theorems/T000569) | Weakly countably compact ⇒ Has countable extent |  |
-| [T000571](https://topology.pi-base.org/theorems/T000571) | Almost discrete ⇒ ¬(Discrete) |  |
-| [T000572](https://topology.pi-base.org/theorems/T000572) | Almost discrete ⇒ Door |  |
-| [T000573](https://topology.pi-base.org/theorems/T000573) | Almost discrete ⇒ Scattered |  |
-| [T000574](https://topology.pi-base.org/theorems/T000574) | Almost discrete ⇒ Ultraparacompact |  |
-| [T000575](https://topology.pi-base.org/theorems/T000575) | Almost discrete ⇒ Hereditarily collectionwise normal |  |
-| [T000576](https://topology.pi-base.org/theorems/T000576) | Door ∧ Ultraconnected ∧ Has multiple points ⇒ Almost discrete |  |
-| [T000577](https://topology.pi-base.org/theorems/T000577) | Door ∧ $T_2$ ∧ ¬(Discrete) ⇒ Almost discrete |  |
-| [T000578](https://topology.pi-base.org/theorems/T000578) | Almost discrete ∧ Connected ⇒ Has a dispersion point |  |
-| [T000579](https://topology.pi-base.org/theorems/T000579) | Has a dispersion point ∧ Cardinality $\geq 3$ ⇒ Has a cut point |  |
-| [T000580](https://topology.pi-base.org/theorems/T000580) | W-space ∧ Locally countable ⇒ First countable |  |
-| [T000581](https://topology.pi-base.org/theorems/T000581) | W-space ∧ Regular ∧ Separable ⇒ First countable |  |
 | [T000582](https://topology.pi-base.org/theorems/T000582) | W-space ∧ $T_2$ ∧ Has countable spread ⇒ Has points $G_\delta$ |  |
-| [T000583](https://topology.pi-base.org/theorems/T000583) | Contractible ⇒ Simply connected |  |
-| [T000584](https://topology.pi-base.org/theorems/T000584) | Contractible ⇒ ¬(Empty) |  |
-| [T000585](https://topology.pi-base.org/theorems/T000585) | Hereditarily connected ∧ ¬(Empty) ⇒ Contractible |  |
-| [T000586](https://topology.pi-base.org/theorems/T000586) | Metacompact ⇒ Meta-Lindelöf |  |
-| [T000587](https://topology.pi-base.org/theorems/T000587) | Lindelöf ⇒ Meta-Lindelöf |  |
-| [T000588](https://topology.pi-base.org/theorems/T000588) | Connected ∧ LOTS ∧ Cardinality $\geq 3$ ⇒ Has a cut point |  |
-| [T000589](https://topology.pi-base.org/theorems/T000589) | Indiscrete ⇒ Simply connected |  |
-| [T000590](https://topology.pi-base.org/theorems/T000590) | Simply connected ⇒ Path connected |  |
-| [T000591](https://topology.pi-base.org/theorems/T000591) | Has a generic point ⇒ Contractible |  |
-| [T000592](https://topology.pi-base.org/theorems/T000592) | Has a generic point ⇒ Separable |  |
-| [T000593](https://topology.pi-base.org/theorems/T000593) | Has a generic point ⇒ Hyperconnected |  |
-| [T000594](https://topology.pi-base.org/theorems/T000594) | Quasi-sober ∧ Hyperconnected ∧ ¬(Empty) ⇒ Has a generic point |  |
-| [T000595](https://topology.pi-base.org/theorems/T000595) | Has a generic point ∧ $R_0$ ⇒ Indiscrete |  |
-| [T000596](https://topology.pi-base.org/theorems/T000596) | Has a generic point ∧ Homogeneous ⇒ Indiscrete |  |
-| [T000597](https://topology.pi-base.org/theorems/T000597) | Hyperconnected ∧ Has an isolated point ⇒ Has a generic point |  |
-| [T000598](https://topology.pi-base.org/theorems/T000598) | Has a point with a unique neighborhood ⇒ Ultraconnected |  |
-| [T000599](https://topology.pi-base.org/theorems/T000599) | Has a point with a unique neighborhood ⇒ Ultraparacompact |  |
-| [T000600](https://topology.pi-base.org/theorems/T000600) | Has a point with a unique neighborhood ⇒ Sequentially compact |  |
-| [T000601](https://topology.pi-base.org/theorems/T000601) | Has a point with a unique neighborhood ⇒ Contractible |  |
-| [T000602](https://topology.pi-base.org/theorems/T000602) | Path connected ∧ Has a dispersion point ∧ ¬(Has a generic point) ⇒ Has a point with a unique neighborhood |  |
-| [T000603](https://topology.pi-base.org/theorems/T000603) | Separable ⇒ Density $\leq\mathfrak c$ |  |
-| [T000604](https://topology.pi-base.org/theorems/T000604) | Cardinality $\leq\mathfrak c$ ⇒ Density $\leq\mathfrak c$ |  |
-| [T000605](https://topology.pi-base.org/theorems/T000605) | Almost discrete ⇒ Sober |  |
-| [T000606](https://topology.pi-base.org/theorems/T000606) | Almost discrete ∧ Compact ⇒ Spectral |  |
-| [T000607](https://topology.pi-base.org/theorems/T000607) | Almost discrete ∧ $T_1$ ⇒ Strongly KC |  |
-| [T000608](https://topology.pi-base.org/theorems/T000608) | Totally disconnected ⇒ Sober |  |
-| [T000609](https://topology.pi-base.org/theorems/T000609) | Has a generic point ∧ $T_0$ ∧ Alexandrov ⇒ Has an isolated point |  |
-| [T000611](https://topology.pi-base.org/theorems/T000611) | Embeddable in $\mathbb R$ ∧ Connected ∧ ¬(Empty) ⇒ Contractible |  |
-| [T000612](https://topology.pi-base.org/theorems/T000612) | Alexandrov ∧ Lindelöf ⇒ Markov Rothberger |  |
-| [T000613](https://topology.pi-base.org/theorems/T000613) | Has a point with a unique neighborhood ⇒ Markov Rothberger |  |
-| [T000614](https://topology.pi-base.org/theorems/T000614) | Radial ∧ Has points $G_\delta$ ⇒ Fréchet Urysohn |  |
-| [T000615](https://topology.pi-base.org/theorems/T000615) | Developable ∧ $T_0$ ⇒ Semimetrizable |  |
-| [T000616](https://topology.pi-base.org/theorems/T000616) | Semimetrizable ⇒ First countable |  |
 | [T000617](https://topology.pi-base.org/theorems/T000617) | Has a generic point ⇒ Strongly Choquet |  |
 | [T000618](https://topology.pi-base.org/theorems/T000618) | Ultraconnected ∧ Has a cut point ⇒ Has a closed point |  |
 | [T000619](https://topology.pi-base.org/theorems/T000619) | Hyperconnected ∧ Has a cut point ⇒ Has an isolated point |  |
@@ -479,7 +420,7 @@ then rerun `lake exe pibase unformalized`.
 | [T000905](https://topology.pi-base.org/theorems/T000905) | $R_1$ ∧ Compact ∧ Countably tight ⇒ Has countable $\pi$-character |  |
 | [T000906](https://topology.pi-base.org/theorems/T000906) | $\aleph$-space ∧ First countable ⇒ Metrizable |  |
 
-## Asserted traits (1796)
+## Asserted traits (1746)
 
 Traits asserted in `spaces/S…/properties/` without a `@[pibase_trait]` proof.
 
@@ -506,11 +447,8 @@ Traits asserted in `spaces/S…/properties/` without a `@[pibase_trait]` proof.
 | [S000040](https://topology.pi-base.org/spaces/S000040) | Altered long ray | P000009, P000020, P000029 (false), P000037 (false), P000041 (false), P000046 (false), P000056 (false), P000062, P000065, P000081 (false), P000117 (false), P000120, P000204, P000205 (false) |
 | [S000041](https://topology.pi-base.org/spaces/S000041) | Lexicographically ordered unit square $[0,1]^2$ | P000016, P000028, P000036, P000037 (false), P000046 (false), P000061 (false), P000076 (false), P000133 |
 | [S000043](https://topology.pi-base.org/spaces/S000043) | Sorgenfrey line | P000026, P000050, P000063 (false), P000065, P000066 (false), P000076 (false), P000086, P000102 (false), P000149 (false), P000154, P000166, P000182 (false), P000206 |
-| [S000055](https://topology.pi-base.org/spaces/S000055) | Countable complement extension topology on the real numbers | P000010 (false), P000018, P000028 (false), P000036, P000065, P000068 (false), P000166, P000168 |
-| [S000056](https://topology.pi-base.org/spaces/S000056) | Smirnov's deleted sequence topology | P000010 (false), P000017, P000022 (false), P000037 (false), P000041 (false), P000046 (false), P000061, P000068 (false), P000089 (false), P000110, P000120, P000166, P000189, P000205, P000206 |
 | [S000057](https://topology.pi-base.org/spaces/S000057) | Rational sequence topology | P000024, P000026, P000051, P000065, P000085 (false), P000093, P000110, P000117, P000120, P000166, P000227 |
-| [S000058](https://topology.pi-base.org/spaces/S000058) | Indiscrete rational extension of $\mathbb R$ | P000010 (false), P000022 (false), P000027, P000041 (false), P000044 (false), P000046, P000056, P000066 (false), P000086 (false), P000089 (false), P000110, P000144 (false), P000166, P000189 (false), P000205 |
-| [S000059](https://topology.pi-base.org/spaces/S000059) | Indiscrete irrational extension of $\mathbb R$ | P000010 (false), P000017 (false), P000022 (false), P000027, P000031, P000036, P000041 (false), P000044 (false), P000046, P000068 (false), P000071, P000082 (false), P000166 |
+| [S000058](https://topology.pi-base.org/spaces/S000058) | Indiscrete rational extension of $\mathbb R$ | P000066 (false) |
 | [S000060](https://topology.pi-base.org/spaces/S000060) | Pointed rational extension of $\mathbb{R}$ | P000010 (false), P000022 (false), P000026, P000044 (false), P000056, P000082, P000086, P000089 (false), P000093, P000110, P000118, P000166, P000189 (false), P000205, P000227 |
 | [S000061](https://topology.pi-base.org/spaces/S000061) | Pointed irrational extension of $\mathbb R$ | P000010 (false), P000022 (false), P000027, P000033 (false), P000044 (false), P000046, P000068 (false), P000071, P000086, P000089 (false), P000120, P000166, P000205, P000206 |
 | [S000062](https://topology.pi-base.org/spaces/S000062) | Discrete rational extension of $\mathbb R$ | P000003, P000027, P000050, P000065, P000066 (false), P000139, P000206 |
