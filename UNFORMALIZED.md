@@ -10,8 +10,8 @@ then rerun `lake exe pibase unformalized`.
 |---|---|---|
 | spaces | 195 | 222 |
 | properties | 243 | 243 |
-| theorems | 252 | 906 |
-| traits (asserted) | 133 | 2102 |
+| theorems | 253 | 906 |
+| traits (asserted) | 134 | 2102 |
 
 ## Spaces (27)
 
@@ -50,7 +50,7 @@ then rerun `lake exe pibase unformalized`.
 | uid | name | notes |
 |---|---|---|
 
-## Theorems (654)
+## Theorems (653)
 
 | uid | statement | notes |
 |---|---|---|
@@ -121,7 +121,6 @@ then rerun `lake exe pibase unformalized`.
 | [T000202](https://topology.pi-base.org/theorems/T000202) | Locally pseudometrizable ∧ $R_1$ ∧ Paracompact ⇒ Pseudometrizable |  |
 | [T000203](https://topology.pi-base.org/theorems/T000203) | GO-space ∧ Locally connected ⇒ Weakly locally compact |  |
 | [T000239](https://topology.pi-base.org/theorems/T000239) | Compact ∧ Connected ∧ Locally connected ∧ Metrizable ⇒ Injectively path connected |  |
-| [T000240](https://topology.pi-base.org/theorems/T000240) | Path connected ∧ Weak Hausdorff ⇒ Arc connected |  |
 | [T000273](https://topology.pi-base.org/theorems/T000273) | GO-space ⇒ $T_5$ |  |
 | [T000275](https://topology.pi-base.org/theorems/T000275) | LOTS ∧ Connected ∧ Separable ⇒ Second countable |  |
 | [T000277](https://topology.pi-base.org/theorems/T000277) | GO-space ∧ Countable chain condition ⇒ Hereditarily Lindelöf |  |
@@ -709,7 +708,7 @@ then rerun `lake exe pibase unformalized`.
 | [T000905](https://topology.pi-base.org/theorems/T000905) | $R_1$ ∧ Compact ∧ Countably tight ⇒ Has countable $\pi$-character |  |
 | [T000906](https://topology.pi-base.org/theorems/T000906) | $\aleph$-space ∧ First countable ⇒ Metrizable |  |
 
-## Asserted traits (1969)
+## Asserted traits (1968)
 
 Traits asserted in `spaces/S…/properties/` without a `@[pibase_trait]` proof.
 
@@ -717,7 +716,6 @@ Traits asserted in `spaces/S…/properties/` without a `@[pibase_trait]` proof.
 |---|---|---|
 | [S000006](https://topology.pi-base.org/spaces/S000006) | Deleted integer topology on $\mathbb R\setminus\mathbb Z$ | P000022 (false), P000027, P000043, P000065, P000087, P000185 |
 | [S000009](https://topology.pi-base.org/spaces/S000009) | Particular point topology on $\mathbb R$ | P000033 (false), P000045, P000065, P000089, P000090, P000126, P000205 (false), P000227 |
-| [S000016](https://topology.pi-base.org/spaces/S000016) | Cofinite topology on $\mathbb R$ | P000104 |
 | [S000017](https://topology.pi-base.org/spaces/S000017) | Cocountable topology on $\mathbb R$ | P000033 (false), P000039, P000044 (false), P000065, P000071 (false), P000086, P000089 (false), P000101 (false), P000126 (false), P000131, P000151, P000168, P000172, P000189, P000206, P000219 |
 | [S000018](https://topology.pi-base.org/spaces/S000018) | Double pointed cocountable topology on $\mathbb R$ | P000002 (false), P000026 (false), P000033 (false), P000037 (false), P000039, P000065, P000071 (false), P000086, P000131, P000135, P000136, P000147, P000151, P000165 (false), P000172, P000189, P000206, P000229 |
 | [S000019](https://topology.pi-base.org/spaces/S000019) | Compact Complement Topology for the Euclidean Real Numbers | P000016, P000039, P000043, P000056, P000068 (false), P000086, P000089 (false), P000095, P000096 (false), P000101 (false), P000110, P000130, P000142 (false), P000199, P000208 (false) |

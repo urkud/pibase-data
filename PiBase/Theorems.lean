@@ -172,6 +172,7 @@ public import PiBase.Theorems.T000235
 public import PiBase.Theorems.T000236
 public import PiBase.Theorems.T000237
 public import PiBase.Theorems.T000238
+public import PiBase.Theorems.T000240
 public import PiBase.Theorems.T000241
 public import PiBase.Theorems.T000242
 public import PiBase.Theorems.T000243
