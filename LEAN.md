@@ -16,6 +16,8 @@ lake build
 - `PiBase/Traits/<SpaceName>.lean`: proofs that a space has (or does not have) a property.
 - `PiBase/Properties/<Name>.lean`: one file per property that has no Mathlib counterpart.
 - `PiBase/Properties/Common.lean`: covers, networks, selection games, … used to state properties.
+- `PiBase/Lemmas/<Topic>.lean`: general lemmas shared by several theorem or trait proofs (public,
+  in `namespace PiBase`). Put a helper here instead of copying it into a second file.
 - `PiBase/Properties/MathlibLinks.lean`: links π-Base properties to existing Mathlib predicates.
 - `PiBase/Constructors.lean`: topologies shared by several spaces (particular point, Fort, …).
 - `PiBase/Unformalized.lean`: notes on why some entries are not formalized (yet).
