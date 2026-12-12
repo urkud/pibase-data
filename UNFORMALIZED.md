@@ -10,8 +10,8 @@ then rerun `lake exe pibase unformalized`.
 |---|---|---|
 | spaces | 195 | 222 |
 | properties | 243 | 243 |
-| theorems | 193 | 906 |
-| traits (asserted) | 91 | 2102 |
+| theorems | 252 | 906 |
+| traits (asserted) | 133 | 2102 |
 
 ## Spaces (27)
 
@@ -50,7 +50,7 @@ then rerun `lake exe pibase unformalized`.
 | uid | name | notes |
 |---|---|---|
 
-## Theorems (713)
+## Theorems (654)
 
 | uid | statement | notes |
 |---|---|---|
@@ -120,72 +120,13 @@ then rerun `lake exe pibase unformalized`.
 | [T000196](https://topology.pi-base.org/theorems/T000196) | Weakly locally compact ∧ $T_2$ ⇒ Čech complete |  |
 | [T000202](https://topology.pi-base.org/theorems/T000202) | Locally pseudometrizable ∧ $R_1$ ∧ Paracompact ⇒ Pseudometrizable |  |
 | [T000203](https://topology.pi-base.org/theorems/T000203) | GO-space ∧ Locally connected ⇒ Weakly locally compact |  |
-| [T000207](https://topology.pi-base.org/theorems/T000207) | Sequential ⇒ Pseudoradial |  |
-| [T000208](https://topology.pi-base.org/theorems/T000208) | Indiscrete ∧ Has multiple points ⇒ ¬(Has an isolated point) |  |
-| [T000209](https://topology.pi-base.org/theorems/T000209) | Has an isolated point ∧ Homogeneous ⇒ Discrete |  |
-| [T000210](https://topology.pi-base.org/theorems/T000210) | Locally countable ∧ Pseudoradial ⇒ Sequential |  |
-| [T000211](https://topology.pi-base.org/theorems/T000211) | Countably tight ∧ Radial ⇒ Fréchet Urysohn |  |
-| [T000213](https://topology.pi-base.org/theorems/T000213) | Collectionwise normal ⇒ Normal |  |
-| [T000214](https://topology.pi-base.org/theorems/T000214) | Fully normal ⇒ Strongly collectionwise normal |  |
-| [T000215](https://topology.pi-base.org/theorems/T000215) | Corson compact ⇒ Fréchet Urysohn |  |
-| [T000216](https://topology.pi-base.org/theorems/T000216) | GO-space ⇒ Radial |  |
-| [T000217](https://topology.pi-base.org/theorems/T000217) | Countably tight ∧ Well-based ⇒ First countable |  |
-| [T000218](https://topology.pi-base.org/theorems/T000218) | Discrete ⇒ Locally finite |  |
-| [T000219](https://topology.pi-base.org/theorems/T000219) | Metrizable ∧ Compact ⇒ Eberlein compact |  |
-| [T000220](https://topology.pi-base.org/theorems/T000220) | Eberlein compact ⇒ Corson compact |  |
-| [T000221](https://topology.pi-base.org/theorems/T000221) | Countable sets are discrete ⇒ $T_1$ |  |
-| [T000222](https://topology.pi-base.org/theorems/T000222) | Countable sets are discrete ⇒ Anticompact |  |
-| [T000224](https://topology.pi-base.org/theorems/T000224) | Weakly locally compact ∧ Regular ⇒ Locally relatively compact |  |
-| [T000225](https://topology.pi-base.org/theorems/T000225) | First countable ∧ P-space ⇒ Alexandrov |  |
-| [T000226](https://topology.pi-base.org/theorems/T000226) | US ⇒ $T_1$ |  |
-| [T000227](https://topology.pi-base.org/theorems/T000227) | KC ⇒ Weak Hausdorff |  |
-| [T000228](https://topology.pi-base.org/theorems/T000228) | $T_2$ ⇒ $k_1$-Hausdorff |  |
-| [T000229](https://topology.pi-base.org/theorems/T000229) | Weak Hausdorff ⇒ $k_2$-Hausdorff |  |
-| [T000230](https://topology.pi-base.org/theorems/T000230) | First countable ∧ US ⇒ $T_2$ |  |
-| [T000231](https://topology.pi-base.org/theorems/T000231) | Embeddable in $\mathbb R$ ⇒ Embeddable into Euclidean space |  |
-| [T000232](https://topology.pi-base.org/theorems/T000232) | Totally path disconnected ∧ Embeddable in $\mathbb R$ ⇒ Zero dimensional |  |
-| [T000233](https://topology.pi-base.org/theorems/T000233) | Connected ∧ Embeddable in $\mathbb R$ ⇒ Locally path connected |  |
-| [T000234](https://topology.pi-base.org/theorems/T000234) | Strongly KC ⇒ KC |  |
-| [T000235](https://topology.pi-base.org/theorems/T000235) | Sequential ∧ US ⇒ Strongly KC |  |
-| [T000236](https://topology.pi-base.org/theorems/T000236) | GO-space ∧ Countably tight ⇒ First countable |  |
-| [T000237](https://topology.pi-base.org/theorems/T000237) | Hemicompact ⇒ $\sigma$-compact |  |
-| [T000238](https://topology.pi-base.org/theorems/T000238) | Countable ⇒ Locally countable |  |
 | [T000239](https://topology.pi-base.org/theorems/T000239) | Compact ∧ Connected ∧ Locally connected ∧ Metrizable ⇒ Injectively path connected |  |
 | [T000240](https://topology.pi-base.org/theorems/T000240) | Path connected ∧ Weak Hausdorff ⇒ Arc connected |  |
-| [T000241](https://topology.pi-base.org/theorems/T000241) | $\aleph_0$-space ⇒ Cosmic |  |
-| [T000242](https://topology.pi-base.org/theorems/T000242) | Cosmic ⇒ $\sigma$-space |  |
-| [T000243](https://topology.pi-base.org/theorems/T000243) | $\aleph_0$-space ⇒ $\aleph$-space |  |
-| [T000244](https://topology.pi-base.org/theorems/T000244) | $\aleph$-space ⇒ $\sigma$-space |  |
-| [T000247](https://topology.pi-base.org/theorems/T000247) | Discrete ∧ Indiscrete ⇒ ¬(Has multiple points) |  |
-| [T000248](https://topology.pi-base.org/theorems/T000248) | ¬(Has multiple points) ⇒ Discrete |  |
-| [T000249](https://topology.pi-base.org/theorems/T000249) | ¬(Has multiple points) ⇒ Indiscrete |  |
-| [T000250](https://topology.pi-base.org/theorems/T000250) | ¬(Finite) ⇒ Has multiple points |  |
-| [T000252](https://topology.pi-base.org/theorems/T000252) | Partition topology ⇒ Pseudometrizable |  |
-| [T000253](https://topology.pi-base.org/theorems/T000253) | Has multiple points ∧ $T_0$ ⇒ ¬(Indiscrete) |  |
-| [T000255](https://topology.pi-base.org/theorems/T000255) | Lindelöf ∧ $G_\delta$ space ⇒ Hereditarily Lindelöf |  |
-| [T000256](https://topology.pi-base.org/theorems/T000256) | Perfectly normal ⇒ $G_\delta$ space |  |
-| [T000257](https://topology.pi-base.org/theorems/T000257) | Normal ∧ $G_\delta$ space ⇒ Perfectly normal |  |
-| [T000258](https://topology.pi-base.org/theorems/T000258) | Regular ∧ Hereditarily Lindelöf ⇒ Perfectly normal |  |
-| [T000259](https://topology.pi-base.org/theorems/T000259) | Countable ⇒ Has a countable network |  |
-| [T000260](https://topology.pi-base.org/theorems/T000260) | Has a countable network ⇒ Hereditarily Lindelöf |  |
-| [T000261](https://topology.pi-base.org/theorems/T000261) | Countable ∧ $R_0$ ⇒ $G_\delta$ space |  |
-| [T000262](https://topology.pi-base.org/theorems/T000262) | $R_1$ ∧ Hyperconnected ⇒ Indiscrete |  |
-| [T000263](https://topology.pi-base.org/theorems/T000263) | Hereditarily Lindelöf ∧ Scattered ⇒ Countable |  |
-| [T000266](https://topology.pi-base.org/theorems/T000266) | Finite ⇒ Locally finite |  |
-| [T000269](https://topology.pi-base.org/theorems/T000269) | Weakly locally compact ∧ $T_2$ ∧ Totally disconnected ⇒ Zero dimensional |  |
-| [T000271](https://topology.pi-base.org/theorems/T000271) | Second countable ⇒ Has a countable $k$-network |  |
-| [T000272](https://topology.pi-base.org/theorems/T000272) | Second countable ⇒ $k$-Lindelöf |  |
 | [T000273](https://topology.pi-base.org/theorems/T000273) | GO-space ⇒ $T_5$ |  |
-| [T000274](https://topology.pi-base.org/theorems/T000274) | Discrete ⇒ LOTS |  |
 | [T000275](https://topology.pi-base.org/theorems/T000275) | LOTS ∧ Connected ∧ Separable ⇒ Second countable |  |
-| [T000276](https://topology.pi-base.org/theorems/T000276) | Hereditarily Lindelöf ⇒ Has countable spread |  |
 | [T000277](https://topology.pi-base.org/theorems/T000277) | GO-space ∧ Countable chain condition ⇒ Hereditarily Lindelöf |  |
 | [T000278](https://topology.pi-base.org/theorems/T000278) | GO-space ∧ Countable chain condition ⇒ First countable |  |
 | [T000279](https://topology.pi-base.org/theorems/T000279) | Hemicompact ∧ First countable ⇒ Weakly locally compact |  |
-| [T000280](https://topology.pi-base.org/theorems/T000280) | Locally countable ∧ $T_1$ ⇒ Totally path disconnected |  |
-| [T000289](https://topology.pi-base.org/theorems/T000289) | $G_\delta$ space ⇒ $R_0$ |  |
-| [T000291](https://topology.pi-base.org/theorems/T000291) | Anticompact ∧ Countable ⇒ Hemicompact |  |
-| [T000292](https://topology.pi-base.org/theorems/T000292) | Anticompact ∧ $k_1$-space ⇒ Locally finite |  |
 | [T000293](https://topology.pi-base.org/theorems/T000293) | Locally finite ⇒ Anticompact |  |
 | [T000294](https://topology.pi-base.org/theorems/T000294) | GO-space ∧ Separable ⇒ Hereditarily separable |  |
 | [T000295](https://topology.pi-base.org/theorems/T000295) | Has multiple points ⇒ ¬(Empty) |  |
@@ -768,7 +709,7 @@ then rerun `lake exe pibase unformalized`.
 | [T000905](https://topology.pi-base.org/theorems/T000905) | $R_1$ ∧ Compact ∧ Countably tight ⇒ Has countable $\pi$-character |  |
 | [T000906](https://topology.pi-base.org/theorems/T000906) | $\aleph$-space ∧ First countable ⇒ Metrizable |  |
 
-## Asserted traits (2011)
+## Asserted traits (1969)
 
 Traits asserted in `spaces/S…/properties/` without a `@[pibase_trait]` proof.
 
@@ -776,15 +717,10 @@ Traits asserted in `spaces/S…/properties/` without a `@[pibase_trait]` proof.
 |---|---|---|
 | [S000006](https://topology.pi-base.org/spaces/S000006) | Deleted integer topology on $\mathbb R\setminus\mathbb Z$ | P000022 (false), P000027, P000043, P000065, P000087, P000185 |
 | [S000009](https://topology.pi-base.org/spaces/S000009) | Particular point topology on $\mathbb R$ | P000033 (false), P000045, P000065, P000089, P000090, P000126, P000205 (false), P000227 |
-| [S000012](https://topology.pi-base.org/spaces/S000012) | Excluded Point Topology on a Countably Infinite Set | P000089, P000090, P000181, P000203 |
-| [S000013](https://topology.pi-base.org/spaces/S000013) | Excluded point topology on $\mathbb R$ | P000029 (false), P000065, P000089, P000090, P000203 |
-| [S000014](https://topology.pi-base.org/spaces/S000014) | Either-Or Topology | P000016, P000029 (false), P000036 (false), P000043 (false), P000049 (false), P000065, P000090, P000203 |
-| [S000015](https://topology.pi-base.org/spaces/S000015) | Cofinite topology on $\omega$ | P000138 (false), P000181, P000222 |
-| [S000016](https://topology.pi-base.org/spaces/S000016) | Cofinite topology on $\mathbb R$ | P000038, P000043, P000065, P000095 (false), P000096 (false), P000104, P000151, P000182, P000191 (false), P000199, P000206, P000222 |
+| [S000016](https://topology.pi-base.org/spaces/S000016) | Cofinite topology on $\mathbb R$ | P000104 |
 | [S000017](https://topology.pi-base.org/spaces/S000017) | Cocountable topology on $\mathbb R$ | P000033 (false), P000039, P000044 (false), P000065, P000071 (false), P000086, P000089 (false), P000101 (false), P000126 (false), P000131, P000151, P000168, P000172, P000189, P000206, P000219 |
 | [S000018](https://topology.pi-base.org/spaces/S000018) | Double pointed cocountable topology on $\mathbb R$ | P000002 (false), P000026 (false), P000033 (false), P000037 (false), P000039, P000065, P000071 (false), P000086, P000131, P000135, P000136, P000147, P000151, P000165 (false), P000172, P000189, P000206, P000229 |
 | [S000019](https://topology.pi-base.org/spaces/S000019) | Compact Complement Topology for the Euclidean Real Numbers | P000016, P000039, P000043, P000056, P000068 (false), P000086, P000089 (false), P000095, P000096 (false), P000101 (false), P000110, P000130, P000142 (false), P000199, P000208 (false) |
-| [S000020](https://topology.pi-base.org/spaces/S000020) | Fort space on a countably infinite set | P000181, P000190, P000203 |
 | [S000021](https://topology.pi-base.org/spaces/S000021) | Weak topology on separable Hilbert space | P000012, P000023 (false), P000026, P000043, P000065, P000068 (false), P000109 (false), P000111, P000140 (false), P000179, P000204 (false), P000214 (false), P000238 |
 | [S000022](https://topology.pi-base.org/spaces/S000022) | Fortissimo space on $\mathbb R$ | P000002, P000029 (false), P000065, P000147, P000151, P000172, P000203 |
 | [S000023](https://topology.pi-base.org/spaces/S000023) | Arens-Fort Space | P000003, P000049 (false), P000136, P000181, P000203 |
@@ -797,8 +733,6 @@ Traits asserted in `spaces/S…/properties/` without a `@[pibase_trait]` proof.
 | [S000030](https://topology.pi-base.org/spaces/S000030) | Countable product of reals $\mathbb R^\omega$ | P000066 (false), P000184 (false), P000204 (false), P000238 |
 | [S000031](https://topology.pi-base.org/spaces/S000031) | Square of one-point compactification of $\mathbb Q$ | P000041 (false), P000044 (false), P000057, P000073, P000084 (false), P000086 (false), P000089, P000101 (false), P000130 (false), P000138 (false), P000143, P000169 (false), P000183, P000204 (false), P000214 (false), P000216 (false) |
 | [S000032](https://topology.pi-base.org/spaces/S000032) | Hilbert cube $[0,1]^\omega$ | P000038, P000043, P000086, P000089, P000120 (false), P000184 (false), P000199 |
-| [S000033](https://topology.pi-base.org/spaces/S000033) | Ordinal space $\omega+\omega$ | P000016 (false), P000057, P000190, P000203 |
-| [S000034](https://topology.pi-base.org/spaces/S000034) | Ordinal space $\omega+\omega+1$ | P000016, P000126 (false), P000181, P000190 |
 | [S000035](https://topology.pi-base.org/spaces/S000035) | Ordinal space $\omega_1$ | P000019, P000062 (false), P000076, P000082, P000093, P000114, P000186, P000190 |
 | [S000036](https://topology.pi-base.org/spaces/S000036) | Ordinal space $\omega_1+1$ | P000016, P000103 (false), P000114, P000151, P000190 |
 | [S000037](https://topology.pi-base.org/spaces/S000037) | $\omega_1+1$ with endpoint doubled | P000020, P000029 (false), P000051, P000061, P000085 (false), P000099, P000101 (false), P000114, P000115 (false), P000120, P000130, P000151, P000169 (false), P000174, P000216 (false), P000217 |

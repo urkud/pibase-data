@@ -5,6 +5,8 @@ public import PiBase.Traits.BaireSpaceContinuum
 public import PiBase.Traits.CantorSpace
 public import PiBase.Traits.Circle
 public import PiBase.Traits.CircleTwoOrigins
+public import PiBase.Traits.CofiniteNat
+public import PiBase.Traits.CofiniteReal
 public import PiBase.Traits.ContinuumPowerDiscreteNat
 public import PiBase.Traits.CountableBouquetCircles
 public import PiBase.Traits.CountableFortSpace
@@ -18,9 +20,12 @@ public import PiBase.Traits.DiscreteSize2c
 public import PiBase.Traits.DiscreteThree
 public import PiBase.Traits.DiscreteTwoPoint
 public import PiBase.Traits.DoublePointedReals
+public import PiBase.Traits.EitherOr
 public import PiBase.Traits.EmptySpace
 public import PiBase.Traits.EuclideanPlane
 public import PiBase.Traits.EuclideanReal
+public import PiBase.Traits.ExcludedPointNat
+public import PiBase.Traits.ExcludedPointReal
 public import PiBase.Traits.ExcludedPointThree
 public import PiBase.Traits.HellySpace
 public import PiBase.Traits.HilbertCube
@@ -36,6 +41,8 @@ public import PiBase.Traits.OnePointMetricFan
 public import PiBase.Traits.OnePointRationals
 public import PiBase.Traits.OnePointSequentialFan
 public import PiBase.Traits.OrdinalOmega1TimesTychonoffCube
+public import PiBase.Traits.OrdinalOmegaPlusOmega
+public import PiBase.Traits.OrdinalOmegaPlusOmegaPlusOne
 public import PiBase.Traits.ParticularPointNat
 public import PiBase.Traits.ParticularPointThree
 public import PiBase.Traits.ProductOmega1Omega1Plus1

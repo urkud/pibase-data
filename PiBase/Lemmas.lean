@@ -1,3 +1,6 @@
 module
 
 public import PiBase.Lemmas.Connected
+public import PiBase.Lemmas.ExcludedPoint
+public import PiBase.Lemmas.Network
+public import PiBase.Lemmas.Transfinite
