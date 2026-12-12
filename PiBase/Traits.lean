@@ -31,6 +31,7 @@ public import PiBase.Traits.ExcludedPointNat
 public import PiBase.Traits.ExcludedPointReal
 public import PiBase.Traits.ExcludedPointThree
 public import PiBase.Traits.GenericPointCofinite
+public import PiBase.Traits.Golomb
 public import PiBase.Traits.HellySpace
 public import PiBase.Traits.HilbertCube
 public import PiBase.Traits.HjalmarEkdal
@@ -41,6 +42,8 @@ public import PiBase.Traits.IndiscreteTwoPoint
 public import PiBase.Traits.InterlockingInterval
 public import PiBase.Traits.IntervalIco01
 public import PiBase.Traits.Irrationals
+public import PiBase.Traits.KhalimskyLine
+public import PiBase.Traits.Kirch
 public import PiBase.Traits.NestedInterval
 public import PiBase.Traits.OddEven
 public import PiBase.Traits.OnePointArensFort
