@@ -14,6 +14,8 @@ public import PiBase.Traits.CountableComplementExtension
 public import PiBase.Traits.CountableFortSpace
 public import PiBase.Traits.CountableProductRationals
 public import PiBase.Traits.CountableProductReals
+public import PiBase.Traits.DeletedDiameter
+public import PiBase.Traits.DeletedRadius
 public import PiBase.Traits.DeletedTychonoffPlank
 public import PiBase.Traits.DiamondPoset
 public import PiBase.Traits.DiscreteNat
@@ -35,6 +37,7 @@ public import PiBase.Traits.ExcludedPointReal
 public import PiBase.Traits.ExcludedPointThree
 public import PiBase.Traits.GenericPointCofinite
 public import PiBase.Traits.Golomb
+public import PiBase.Traits.HalfDisc
 public import PiBase.Traits.HellySpace
 public import PiBase.Traits.HilbertCube
 public import PiBase.Traits.HjalmarEkdal
@@ -46,6 +49,7 @@ public import PiBase.Traits.IndiscreteThree
 public import PiBase.Traits.IndiscreteTwoPoint
 public import PiBase.Traits.InterlockingInterval
 public import PiBase.Traits.IntervalIco01
+public import PiBase.Traits.IrrationalSlope
 public import PiBase.Traits.Irrationals
 public import PiBase.Traits.KhalimskyLine
 public import PiBase.Traits.Kirch

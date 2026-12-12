@@ -91,6 +91,9 @@ copy its contents into the front matter, if that's preferred).
 space, property and theorem without a linked Lean declaration, together with the notes from
 `PiBase/Unformalized.lean`.
 
+See also [`MISSING_DEPENDENCIES.md`](MISSING_DEPENDENCIES.md) (hand-maintained) for the larger
+missing results that block already-attempted theorems and traits.
+
 ## Starting a new theorem or trait
 
 ```sh
