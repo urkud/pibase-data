@@ -10,8 +10,8 @@ then rerun `lake exe pibase unformalized`.
 |---|---|---|
 | spaces | 195 | 222 |
 | properties | 243 | 243 |
-| theorems | 368 | 906 |
-| traits (asserted) | 219 | 2102 |
+| theorems | 424 | 906 |
+| traits (asserted) | 264 | 2102 |
 
 ## Spaces (27)
 
@@ -50,7 +50,7 @@ then rerun `lake exe pibase unformalized`.
 | uid | name | notes |
 |---|---|---|
 
-## Theorems (538)
+## Theorems (482)
 
 | uid | statement | notes |
 |---|---|---|
@@ -131,66 +131,10 @@ then rerun `lake exe pibase unformalized`.
 | [T000379](https://topology.pi-base.org/theorems/T000379) | Anticompact ∧ Strategically Rothberger ⇒ Strategically $k$-Rothberger |  |
 | [T000382](https://topology.pi-base.org/theorems/T000382) | $T_4$ ∧ Submetacompact ∧ Cardinality less than every measurable cardinal ⇒ Realcompact |  |
 | [T000399](https://topology.pi-base.org/theorems/T000399) | Ordinal space ⇒ Cozero complemented |  |
-| [T000422](https://topology.pi-base.org/theorems/T000422) | Semi-Hausdorff ∧ Has multiple points ⇒ ¬(Hyperconnected) |  |
-| [T000423](https://topology.pi-base.org/theorems/T000423) | Weakly locally compact ∧ $k_1$-Hausdorff ⇒ $T_2$ |  |
-| [T000424](https://topology.pi-base.org/theorems/T000424) | $k_1$-Hausdorff ⇒ KC |  |
-| [T000425](https://topology.pi-base.org/theorems/T000425) | $k_2$-Hausdorff ⇒ US |  |
-| [T000426](https://topology.pi-base.org/theorems/T000426) | $T_1$ ∧ Has a dispersion point ⇒ Totally path disconnected |  |
-| [T000427](https://topology.pi-base.org/theorems/T000427) | Exhaustible by compacts ∧ KC ⇒ Paracompact |  |
-| [T000428](https://topology.pi-base.org/theorems/T000428) | Cardinality $\geq 3$ ⇒ Has multiple points |  |
-| [T000429](https://topology.pi-base.org/theorems/T000429) | Connected ∧ ¬(Cardinality $\geq 3$) ∧ ¬(Empty) ⇒ Has a dispersion point |  |
-| [T000430](https://topology.pi-base.org/theorems/T000430) | Cardinality $\geq 4$ ⇒ Cardinality $\geq 3$ |  |
-| [T000431](https://topology.pi-base.org/theorems/T000431) | ¬(Finite) ⇒ Cardinality $\geq 4$ |  |
-| [T000432](https://topology.pi-base.org/theorems/T000432) | Biconnected ∧ Alexandrov ∧ Cardinality $\geq 4$ ⇒ Has a dispersion point |  |
-| [T000433](https://topology.pi-base.org/theorems/T000433) | Connected ∧ ¬(Cardinality $\geq 4$) ⇒ Biconnected |  |
-| [T000434](https://topology.pi-base.org/theorems/T000434) | Hemicompact ∧ $k_1$-space ⇒ $k_{\omega,1}$-space |  |
-| [T000435](https://topology.pi-base.org/theorems/T000435) | Locally Hausdorff ∧ Locally compact ⇒ $k_3$-space |  |
-| [T000436](https://topology.pi-base.org/theorems/T000436) | Locally Hausdorff ∧ $k_2$-space ⇒ $k_3$-space |  |
-| [T000437](https://topology.pi-base.org/theorems/T000437) | Discrete ⇒ Locally $n$-Euclidean |  |
-| [T000438](https://topology.pi-base.org/theorems/T000438) | Locally an $n$-Euclidean half-space ∧ Has an isolated point ⇒ Discrete |  |
-| [T000439](https://topology.pi-base.org/theorems/T000439) | Compact ∧ Countable ⇒ Sequentially compact |  |
-| [T000440](https://topology.pi-base.org/theorems/T000440) | Hereditarily separable ⇒ Separable |  |
-| [T000441](https://topology.pi-base.org/theorems/T000441) | Hereditarily separable ⇒ Countably tight |  |
-| [T000442](https://topology.pi-base.org/theorems/T000442) | $\sigma$-compact ∧ KC ⇒ Metacompact |  |
-| [T000443](https://topology.pi-base.org/theorems/T000443) | Fixed point property ⇒ Connected |  |
-| [T000444](https://topology.pi-base.org/theorems/T000444) | Has a group topology ∧ Has multiple points ⇒ ¬(Fixed point property) |  |
-| [T000445](https://topology.pi-base.org/theorems/T000445) | Compact ∧ Connected ∧ LOTS ∧ ¬(Empty) ⇒ Fixed point property |  |
-| [T000446](https://topology.pi-base.org/theorems/T000446) | Fixed point property ⇒ ¬(Empty) |  |
-| [T000447](https://topology.pi-base.org/theorems/T000447) | Fixed point property ⇒ $T_0$ |  |
-| [T000448](https://topology.pi-base.org/theorems/T000448) | Indiscrete ⇒ Partition topology |  |
-| [T000449](https://topology.pi-base.org/theorems/T000449) | Has a dispersion point ∧ Cardinality $\geq 3$ ⇒ $T_0$ |  |
-| [T000451](https://topology.pi-base.org/theorems/T000451) | Indiscrete ∧ ¬(Cardinality $\lt\mathfrak c$) ⇒ Locally injectively path connected |  |
-| [T000453](https://topology.pi-base.org/theorems/T000453) | Normal ∧ Paracompact ⇒ Fully normal |  |
-| [T000455](https://topology.pi-base.org/theorems/T000455) | Countably infinite ⇒ ¬(Finite) |  |
-| [T000456](https://topology.pi-base.org/theorems/T000456) | Countable ∧ ¬(Finite) ⇒ Countably infinite |  |
-| [T000458](https://topology.pi-base.org/theorems/T000458) | Corson compact ⇒ $T_2$ |  |
-| [T000459](https://topology.pi-base.org/theorems/T000459) | Embeddable into Euclidean space ⇒ Second countable |  |
-| [T000460](https://topology.pi-base.org/theorems/T000460) | Embeddable into Euclidean space ⇒ Metrizable |  |
 | [T000461](https://topology.pi-base.org/theorems/T000461) | Topological $n$-manifold ⇒ Embeddable into Euclidean space |  |
 | [T000462](https://topology.pi-base.org/theorems/T000462) | Ultraparacompact ∧ Metrizable ⇒ LOTS |  |
 | [T000463](https://topology.pi-base.org/theorems/T000463) | GO-space ∧ Second countable ⇒ Embeddable in $\mathbb R$ |  |
-| [T000464](https://topology.pi-base.org/theorems/T000464) | Strongly zero-dimensional ∧ Completely regular ⇒ Zero dimensional |  |
-| [T000465](https://topology.pi-base.org/theorems/T000465) | GO-space ∧ Totally disconnected ⇒ Ultranormal |  |
-| [T000466](https://topology.pi-base.org/theorems/T000466) | Alexandrov ∧ $R_0$ ⇒ Partition topology |  |
-| [T000467](https://topology.pi-base.org/theorems/T000467) | Partition topology ⇒ Alexandrov |  |
-| [T000468](https://topology.pi-base.org/theorems/T000468) | Partition topology ∧ Connected ⇒ Indiscrete |  |
-| [T000469](https://topology.pi-base.org/theorems/T000469) | Partition topology ⇒ Ultraparacompact |  |
-| [T000470](https://topology.pi-base.org/theorems/T000470) | Partition topology ∧ Homogeneous ∧ ¬(Empty) ⇒ Has a group topology |  |
-| [T000471](https://topology.pi-base.org/theorems/T000471) | Has a group topology ∧ W-space ⇒ Embeds in a topological $W$-group |  |
-| [T000472](https://topology.pi-base.org/theorems/T000472) | Separable ∧ Metrizable ⇒ Embeds in a topological $W$-group |  |
-| [T000473](https://topology.pi-base.org/theorems/T000473) | First countable ⇒ W-space |  |
-| [T000474](https://topology.pi-base.org/theorems/T000474) | W-space ⇒ Fréchet Urysohn |  |
-| [T000475](https://topology.pi-base.org/theorems/T000475) | Proximal ⇒ W-space |  |
 | [T000476](https://topology.pi-base.org/theorems/T000476) | $T_2$ ∧ Compact ∧ Embeds in a topological $W$-group ⇒ Corson compact |  |
-| [T000477](https://topology.pi-base.org/theorems/T000477) | Corson compact ⇒ Embeds in a topological $W$-group |  |
-| [T000478](https://topology.pi-base.org/theorems/T000478) | Embeds in a topological $W$-group ⇒ Completely regular |  |
-| [T000479](https://topology.pi-base.org/theorems/T000479) | Embeds in a topological $W$-group ⇒ W-space |  |
-| [T000484](https://topology.pi-base.org/theorems/T000484) | $\sigma$-connected ⇒ Connected |  |
-| [T000485](https://topology.pi-base.org/theorems/T000485) | Continuum ⇒ $\sigma$-connected |  |
-| [T000486](https://topology.pi-base.org/theorems/T000486) | Weakly locally compact ∧ Connected ∧ Locally connected ∧ $T_2$ ⇒ $\sigma$-connected |  |
-| [T000487](https://topology.pi-base.org/theorems/T000487) | Countable ∧ $R_0$ ∧ ¬(Indiscrete) ⇒ ¬($\sigma$-connected) |  |
-| [T000488](https://topology.pi-base.org/theorems/T000488) | GO-space ∧ Countably compact ⇒ Sequentially compact |  |
-| [T000489](https://topology.pi-base.org/theorems/T000489) | Ordinal space ⇒ LOTS |  |
 | [T000490](https://topology.pi-base.org/theorems/T000490) | Ordinal space ⇒ Weakly locally compact |  |
 | [T000491](https://topology.pi-base.org/theorems/T000491) | Ordinal space ⇒ Scattered |  |
 | [T000492](https://topology.pi-base.org/theorems/T000492) | Ordinal space ⇒ Well-based |  |
@@ -593,7 +537,7 @@ then rerun `lake exe pibase unformalized`.
 | [T000905](https://topology.pi-base.org/theorems/T000905) | $R_1$ ∧ Compact ∧ Countably tight ⇒ Has countable $\pi$-character |  |
 | [T000906](https://topology.pi-base.org/theorems/T000906) | $\aleph$-space ∧ First countable ⇒ Metrizable |  |
 
-## Asserted traits (1883)
+## Asserted traits (1838)
 
 Traits asserted in `spaces/S…/properties/` without a `@[pibase_trait]` proof.
 
@@ -620,10 +564,6 @@ Traits asserted in `spaces/S…/properties/` without a `@[pibase_trait]` proof.
 | [S000040](https://topology.pi-base.org/spaces/S000040) | Altered long ray | P000009, P000020, P000029 (false), P000037 (false), P000041 (false), P000046 (false), P000056 (false), P000062, P000065, P000081 (false), P000117 (false), P000120, P000204, P000205 (false) |
 | [S000041](https://topology.pi-base.org/spaces/S000041) | Lexicographically ordered unit square $[0,1]^2$ | P000016, P000028, P000036, P000037 (false), P000046 (false), P000061 (false), P000076 (false), P000133 |
 | [S000043](https://topology.pi-base.org/spaces/S000043) | Sorgenfrey line | P000026, P000050, P000063 (false), P000065, P000066 (false), P000076 (false), P000086, P000102 (false), P000149 (false), P000154, P000166, P000182 (false), P000206 |
-| [S000047](https://topology.pi-base.org/spaces/S000047) | Countable sum of Sierpinski spaces | P000001, P000002 (false), P000014, P000021 (false), P000024, P000049, P000094, P000126 (false), P000146, P000181, P000216 |
-| [S000048](https://topology.pi-base.org/spaces/S000048) | Cofinite topology on $\omega$ extended by a non-open generic point | P000001, P000013 (false), P000027, P000042, P000044 (false), P000138 (false), P000139 (false), P000181, P000192, P000201, P000208 |
-| [S000049](https://topology.pi-base.org/spaces/S000049) | Divisor topology | P000001, P000010 (false), P000014 (false), P000039 (false), P000040, P000089 (false), P000094, P000181, P000199, P000226 (false) |
-| [S000050](https://topology.pi-base.org/spaces/S000050) | $\mathbb Q$ extended by a focal point | P000010, P000014, P000027, P000041 (false), P000045, P000056, P000089, P000130 (false), P000138 (false), P000181, P000192, P000202, P000216 |
 | [S000051](https://topology.pi-base.org/spaces/S000051) | Khalimsky line | P000010, P000021 (false), P000024, P000089 (false), P000094, P000145, P000181, P000199, P000205 |
 | [S000052](https://topology.pi-base.org/spaces/S000052) | Relatively prime integer topology | P000003, P000004 (false), P000010, P000027, P000041 (false), P000044 (false), P000060, P000082 (false), P000086 (false), P000089 (false), P000138 (false), P000181, P000204 (false) |
 | [S000053](https://topology.pi-base.org/spaces/S000053) | Prime integer topology | P000003, P000004 (false), P000010 (false), P000027, P000041, P000044 (false), P000060, P000086 (false), P000089 (false), P000138 (false), P000181, P000204 (false) |

@@ -20,6 +20,7 @@ public import PiBase.Traits.DiscreteReal
 public import PiBase.Traits.DiscreteSize2c
 public import PiBase.Traits.DiscreteThree
 public import PiBase.Traits.DiscreteTwoPoint
+public import PiBase.Traits.Divisor
 public import PiBase.Traits.DoublePointedCocountableReal
 public import PiBase.Traits.DoublePointedReals
 public import PiBase.Traits.EitherOr
@@ -29,8 +30,10 @@ public import PiBase.Traits.EuclideanReal
 public import PiBase.Traits.ExcludedPointNat
 public import PiBase.Traits.ExcludedPointReal
 public import PiBase.Traits.ExcludedPointThree
+public import PiBase.Traits.GenericPointCofinite
 public import PiBase.Traits.HellySpace
 public import PiBase.Traits.HilbertCube
+public import PiBase.Traits.HjalmarEkdal
 public import PiBase.Traits.IndiscreteNat
 public import PiBase.Traits.IndiscreteReal
 public import PiBase.Traits.IndiscreteThree
@@ -52,6 +55,7 @@ public import PiBase.Traits.ParticularPointNat
 public import PiBase.Traits.ParticularPointThree
 public import PiBase.Traits.ProductOmega1Omega1Plus1
 public import PiBase.Traits.Pseudocircle
+public import PiBase.Traits.RationalFocalPoint
 public import PiBase.Traits.RationalNumbers
 public import PiBase.Traits.RightClosedRayOmega1
 public import PiBase.Traits.RightClosedRayRatUnit
