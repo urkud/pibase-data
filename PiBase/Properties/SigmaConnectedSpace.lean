@@ -16,7 +16,7 @@ namespace PiBase
 closed sets. -/
 @[pibase topology P000189]
 class SigmaConnectedSpace (X : Type*) [TopologicalSpace X] : Prop where
-  subsingleton : ∀ F : ℕ → Set X, (∀ n, IsClosed (F n)) → Pairwise fun i j ↦ Disjoint (F i) (F j) →
-    ⋃ n, F n = univ → {n | (F n).Nonempty}.Subsingleton
+  subsingleton : ∀ F : ℕ → Set X, (∀ n, IsClosed (F n)) →
+    (Pairwise fun i j ↦ Disjoint (F i) (F j)) → ⋃ n, F n = univ → {n | (F n).Nonempty}.Subsingleton
 
 end PiBase

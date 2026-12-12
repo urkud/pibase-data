@@ -5,6 +5,7 @@ public import PiBase.Traits.BaireSpaceContinuum
 public import PiBase.Traits.CantorSpace
 public import PiBase.Traits.Circle
 public import PiBase.Traits.CircleTwoOrigins
+public import PiBase.Traits.CocountableReal
 public import PiBase.Traits.CofiniteNat
 public import PiBase.Traits.CofiniteReal
 public import PiBase.Traits.ContinuumPowerDiscreteNat
@@ -19,6 +20,7 @@ public import PiBase.Traits.DiscreteReal
 public import PiBase.Traits.DiscreteSize2c
 public import PiBase.Traits.DiscreteThree
 public import PiBase.Traits.DiscreteTwoPoint
+public import PiBase.Traits.DoublePointedCocountableReal
 public import PiBase.Traits.DoublePointedReals
 public import PiBase.Traits.EitherOr
 public import PiBase.Traits.EmptySpace
@@ -47,6 +49,7 @@ public import PiBase.Traits.ParticularPointNat
 public import PiBase.Traits.ParticularPointThree
 public import PiBase.Traits.ProductOmega1Omega1Plus1
 public import PiBase.Traits.Pseudocircle
+public import PiBase.Traits.RationalNumbers
 public import PiBase.Traits.RightClosedRayOmega1
 public import PiBase.Traits.RightClosedRayRatUnit
 public import PiBase.Traits.RightRayNat

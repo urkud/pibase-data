@@ -18,7 +18,7 @@ infinitely many `n`. -/
 @[pibase topology P000211]
 class Alpha15Space (X : Type*) [TopologicalSpace X] : Prop where
   exists_set : ∀ (x : X) (S : ℕ → Set X), (∀ n, ConvergesTo (S n) x) →
-    Pairwise fun i j ↦ Disjoint (S i) (S j) →
+    (Pairwise fun i j ↦ Disjoint (S i) (S j)) →
     ∃ T ⊆ ⋃ n, S n, ConvergesTo T x ∧ {n | (S n \ T).Finite}.Infinite
 
 end PiBase
